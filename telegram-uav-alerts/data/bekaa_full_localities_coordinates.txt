@@ -1,0 +1,177 @@
+# RED ALERT LEBANON - Bekaa localities coordinates
+# Source: UNHCR Operational Data Portal, LEBANON: Dataset with list of Localities (villages, known places and cities) in Lebanon_v5, published 24 July 2015.
+# Filter: Governorate = Bekaa. Count: 171 localities.
+# Format: Arabic aliases | English aliases | lat, lon | district | governorate | pcode
+# Note: Arabic aliases include official Arabic names plus generated variants with/without leading ال for parser normalization; do not give added ال variant higher score than exact name.
+
+- عيحا / العيحا | Aaiha / Aayha | 33.499098, 35.876269 | Rachaya / راشيا | Bekaa / البقاع | LBN23001
+- عقبة راشيّا / العقبة راشيّا | Aaqbe / Aaqabet Rachaya | 33.505064, 35.821100 | Rachaya / راشيا | Bekaa / البقاع | LBN23002
+- عز العرب / العز العرب / عقبة راشيّا / العقبة راشيّا | Aaz el Aarab / Aaqabet Rachaya | 33.518732, 35.802211 | Rachaya / راشيا | Bekaa / البقاع | LBN23003
+- عين عرب / العين عرب | Ain Aarab / Aain Aarab Rachaiya | 33.576367, 35.873328 | Rachaya / راشيا | Bekaa / البقاع | LBN23004
+- عين عطا / العين عطا | Ain Aata / Aain Aata | 33.436650, 35.778528 | Rachaya / راشيا | Bekaa / البقاع | LBN23005
+- عين حرشة / العين حرشة | Ain Hircha / Aain Rouha | 33.456667, 35.783258 | Rachaya / راشيا | Bekaa / البقاع | LBN23006
+- عيتا الفخار / العيتا الفخار | Aita el Foukhar / Aayta El-Foukhar | 33.640036, 35.904108 | Rachaya / راشيا | Bekaa / البقاع | LBN23007
+- بكا / البكا | Bakka | 33.593836, 35.923903 | Rachaya / راشيا | Bekaa / البقاع | LBN23008
+- بكيفا راشيا / البكيفا راشيا | Bakkifa / Bakkifac Rachaya | 33.493269, 35.818622 | Rachaya / راشيا | Bekaa / البقاع | LBN23009
+- بيادر العدس / البيادر العدس / عيتا الفخار / العيتا الفخار | Bayader el Aadas / Aayta El-Foukhar | 33.635510, 35.871970 | Rachaya / راشيا | Bekaa / البقاع | LBN23010
+- بيت لهيا / البيت لهيا | Beit Lahia | 33.483511, 35.801275 | Rachaya / راشيا | Bekaa / البقاع | LBN23011
+- بيرة راشّيا / البيرة راشّيا | Bire rachaya / Biret Rachaiya | 33.585652, 35.819001 | Rachaya / راشيا | Bekaa / البقاع | LBN23012
+- ضهر الاحمر / الضهر الاحمر | Dahr el Ahmar / Dahr El-Ahmar | 33.527897, 35.837903 | Rachaya / راشيا | Bekaa / البقاع | LBN23013
+- دير العشاير / الدير العشاير | Deir el Aachayer / Deir El-Aachayer | 33.556925, 36.010558 | Rachaya / راشيا | Bekaa / البقاع | LBN23014
+- الفقعة / فقعة / راشيّا الوادي / الراشيّا الوادي | El Faqaa / Rachaiya | 33.457083, 35.817411 | Rachaya / راشيا | Bekaa / البقاع | LBN23015
+- نبي صفا / النبي صفا | En Nabi Safa / Nabi Safa | 33.495686, 35.747524 | Rachaya / راشيا | Bekaa / البقاع | LBN23016
+- حلوة / الحلوة | Haloua / Helouet Rachaiya | 33.610561, 35.998300 | Rachaya / راشيا | Bekaa / البقاع | LBN23017
+- حوش القنعبة / الحوش القنعبة | Haouch El Qinnabeh / Haouch El Qinnabeh Rachaiya / Haouch El Qinnabe Rachaiya | 33.476133, 35.754153 | Rachaya / راشيا | Bekaa / البقاع | LBN23018
+- حارة الكواسبة / الحارة الكواسبة / راشيّا الوادي / الراشيّا الوادي | Haret el Kaouasbe / Rachaiya | 33.499095, 35.844163 | Rachaya / راشيا | Bekaa / البقاع | LBN23019
+- جب فرح / الجب فرح / عقبة راشيّا / العقبة راشيّا | Jebb Farah / Aaqabet Rachaya | 33.517053, 35.790660 | Rachaya / راشيا | Bekaa / البقاع | LBN23020
+- كوكبا / الكوكبا | Kaoukaba / Kaoukaba Bou Arab | 33.529328, 35.780797 | Rachaya / راشيا | Bekaa / البقاع | LBN23021
+- كفر دنيس / الكفر دنيس | Kfar Danis / Kfar Denis | 33.549544, 35.852242 | Rachaya / راشيا | Bekaa / البقاع | LBN23022
+- كفر مشكي / الكفر مشكي | Kfar Mechki / Kfar Lichki | 33.516878, 35.766653 | Rachaya / راشيا | Bekaa / البقاع | LBN23023
+- كفرقوق / الكفرقوق | Kfar Qouq | 33.532422, 35.892028 | Rachaya / راشيا | Bekaa / البقاع | LBN23024
+- خربة روحا / الخربة روحا | Khirbet Rouha | 33.571842, 35.852183 | Rachaya / راشيا | Bekaa / البقاع | LBN23025
+- مجدل بلهيص / المجدل بلهيص | Majdal Balhis / Majdel Balhis | 33.538683, 35.745519 | Rachaya / راشيا | Bekaa / البقاع | LBN23026
+- مرج السماح / المرج السماح / راشيّا الوادي / الراشيّا الوادي | Marj es Simah / Rachaiya | 33.504250, 35.796650 | Rachaya / راشيا | Bekaa / البقاع | LBN23027
+- مزرعة عزِي / المزرعة عزِي / بيرة راشّيا / البيرة راشّيا | Mazraat Aazzi / Biret Rachaiya | 33.608418, 35.841982 | Rachaya / راشيا | Bekaa / البقاع | LBN23028
+- مزرعة عين قنية / المزرعة عين قنية / مدوخا / المدوخا | Mazraat Ain Qeniye / Mdoukha | 33.618371, 35.903239 | Rachaya / راشيا | Bekaa / البقاع | LBN23029
+- مزرعة دير العشاير / المزرعة دير العشاير | Mazraat Deir el Aachaiyer / litige | 33.576532, 36.007584 | Rachaya / راشيا | Bekaa / البقاع | LBN23031
+- مزرعة القليون / المزرعة القليون / ينطا / الينطا | Mazraat el Qalioun / Yanta | 33.605218, 35.909299 | Rachaya / راشيا | Bekaa / البقاع | LBN23032
+- مزرعة جعفر / المزرعة جعفر / حوش القنعبة / الحوش القنعبة | Mazraat Jaafar / Haouch El Qinnabeh Rachaiya / Haouch El Qinnabe Rachaiya | 33.469714, 35.769392 | Rachaya / راشيا | Bekaa / البقاع | LBN23033
+- مزرعة الشميسة / المزرعة الشميسة / كفر مشكي / الكفر مشكي | Mazret Al Chmis / Kfar Lichki | 33.516119, 35.732211 | Rachaya / راشيا | Bekaa / البقاع | LBN23034
+- مدوخا / المدوخا | Mdoukha | 33.606181, 35.876297 | Rachaya / راشيا | Bekaa / البقاع | LBN23035
+- محيدثه / المحيدثه | Mhaidse / Mhaiydseh Rachaiya / Mhaiydse Rachaiya | 33.556508, 35.810808 | Rachaya / راشيا | Bekaa / البقاع | LBN23036
+- قنعبة / القنعبة / حوش القنعبة / الحوش القنعبة | Qnaabe / Haouch El Qinnabeh Rachaiya / Haouch El Qinnabe Rachaiya | 33.478769, 35.771839 | Rachaya / راشيا | Bekaa / البقاع | LBN23037
+- راشيّا الوادي / الراشيّا الوادي | Rachaiya | 33.499143, 35.837823 | Rachaya / راشيا | Bekaa / البقاع | LBN23038
+- الرافد راشيا / رافد راشيا | Rafid / Rafid Rachaiya | 33.572203, 35.816322 | Rachaya / راشيا | Bekaa / البقاع | LBN23039
+- مزرعة سلساتا / المزرعة سلساتا | Selsata Mazraat Dier el Aachayer / Selsata (Mazraat Deir El-Aachaiyer) | 33.580803, 35.991164 | Rachaya / راشيا | Bekaa / البقاع | LBN23030
+- تنورة / التنورة | Tannoura | 33.474261, 35.802131 | Rachaya / راشيا | Bekaa / البقاع | LBN23040
+- ينطا / الينطا | Yanta | 33.603556, 35.943605 | Rachaya / راشيا | Bekaa / البقاع | LBN23041
+- عميق / العميق | Aammiq / Aammiq BG | 33.712324, 35.760853 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24001
+- عانا / العانا | Aana | 33.693711, 35.752317 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24002
+- عين التينة بقاع الغربي / العين التينة بقاع الغربي | Ain et Tine West Bekaa / Aain Et-Tineh BG / Aain Et-Tine BG | 33.502197, 35.641608 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24003
+- عين زبدة / العين زبدة | Ain Zebde / Aain Zebdeh / Aain Zebde | 33.622406, 35.700269 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24004
+- عيتنيت / العيتنيت | Aitanit / Aaytanit | 33.561264, 35.669955 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24005
+- الوقف بقاع الغربي / وقف بقاع الغربي | Al-Wakf / Ouaqf BG | 33.736032, 35.842091 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24014
+- بعلول / البعلول | Baaloul / Baaloul BG | 33.589742, 35.748439 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24006
+- باب مارع / الباب مارع | Bab Maraa / Bab Mareaa | 33.582897, 35.679775 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24007
+- شبرقية عميق / الشبرقية عميق | Chebreqiyet Aammiq / Chebrqiyet Aammiq | 33.701675, 35.822444 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24008
+- دكوة / الدكوة | Dakoue / Dakoueh | 33.692497, 35.876464 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24009
+- دير عين الجوزة / الدير عين الجوزة | Deir Ain ej Jaouze / Deir Aain Ej-Jaouzeh / Deir Aain Ej-Jaouze | 33.595344, 35.690947 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24010
+- دير طحنيش / الدير طحنيش | Deir Tahnich / Deir Tahniche | 33.701918, 35.757130 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24011
+- الجزيرة / جزيرة | El Jezire / Jazira BG | 33.725168, 35.851421 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24012
+- المرج / مرج | El Marj / Marj BG | 33.761664, 35.882819 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24013
+- غزة / الغزة | Ghazze / Ghazzeh | 33.669450, 35.824214 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24015
+- حمارة / الحمارة | Hammara / Manara (Hammara) BG | 33.648244, 35.885911 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24030
+- حريمة الصغرى / الحريمة الصغرى | Harime es Soughra / Harimeh Es-Soughra / Harime Es-Soughra | 33.731100, 35.874300 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24046
+- حوش عميق / الحوش عميق / عميق / العميق | Houch Aammiq / Aammiq BG | 33.717008, 35.782619 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24016
+- حوش الحريمة / الحوش الحريمة | Houch el Harime / Haouch El-Harime | 33.719528, 35.854914 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24017
+- حوش السعلوك / الحوش السعلوك / عميق / العميق | Houch es Saalouk / Aammiq BG | 33.735081, 35.780425 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24018
+- جب جنين / الجب جنين | Joub Jannine / Joubb Jannine | 33.627761, 35.781800 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24020
+- كفريا بقاع الغربي / الكفريا بقاع الغربي | Kafraiya West Bekaa / Kafraiya BG | 33.666800, 35.730308 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24021
+- كامد اللوز / الكامد اللوز | Kamed el Laouz / Kamed El-Laouz | 33.620014, 35.821708 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24022
+- الخيارة / خيارة | Khiara | 33.689853, 35.847636 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24023
+- خيارة العتيقة / الخيارة العتيقة | Khiara el Aatiqa / Khiara El-Aatiqa | 33.715641, 35.831987 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24024
+- خربة قنافار / الخربة قنافار | Khirbet Qanafar | 33.643225, 35.716633 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24025
+- لالا / اللالا | Lala | 33.598275, 35.761692 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24026
+- لبايا / اللبايا | Libbaya / Libbaya BG | 33.481300, 35.725600 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24027
+- لوسيا / اللوسيا | Loussia / Loussa | 33.441164, 35.648442 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24028
+- مشغرة / المشغرة | Machgara / Machghara | 33.533631, 35.655767 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24029
+- المنصورة / منصورة | Mansoura / Mansoura BG | 33.681189, 35.814633 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24031
+- ميدون / الميدون | Meidoun / Maydoun | 33.469411, 35.639856 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24032
+- نبع الخريزات / النبع الخريزات / خربة قنافار / الخربة قنافار | Nabaa el Khraizat / Khirbet Qanafar | 33.630476, 35.724164 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24033
+- القرعون / قرعون | Qaraoun / Qaraaoun | 33.562675, 35.724044 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24034
+- قلايا / القلايا | Qillaya / Qelaya | 33.437453, 35.655622 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24035
+- روضة إسطبل / الروضة إسطبل | Raouda Istabl / Raouda (Istabel) | 33.748297, 35.878644 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24019
+- صغبين / الصغبين | Saghbine | 33.610883, 35.697639 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24036
+- سحمر / السحمر | Sohmor | 33.519753, 35.685286 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24037
+- صويري / الصويري | Souairi | 33.686675, 35.912131 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24038
+- سلطان يعقوب أراضي / السلطان يعقوب أراضي | Soultan Yaaqoub Aradi / Soltan Yacoub el Aradi | 33.675055, 35.865794 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24047
+- سلطان يعقوب الفوقا / السلطان يعقوب الفوقا | Soultane Yaaqoub el Faouqa / Soultan Yaacoub Faouqa | 33.645761, 35.861967 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24039
+- سلطان يعقوب التحتا / السلطان يعقوب التحتا / سلطان يعقوب الفوقا / السلطان يعقوب الفوقا | Soultane Yaaqoub el Tahta / Soultan Yaacoub Faouqa | 33.642694, 35.841053 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24040
+- تل الزعزع / التل الزعزع / الخيارة / خيارة | Tall ez Zaazeaa / Khiara | 33.673253, 35.853267 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24041
+- تل زنوب / التل زنوب | Tall Znoub | 33.661247, 35.778689 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24042
+- تل زنوب جديدة / التل زنوب جديدة / تل زنوب / التل زنوب | Tall Znoub ej Jdide / Tall Znoub | 33.671693, 35.766387 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24043
+- يحمر بقاع الغربي / اليحمر بقاع الغربي | Yohmor West Bekaa / Yohmor BG | 33.486181, 35.669444 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24044
+- زلايا / الزلايا | Zellaya / Zilaya | 33.459461, 35.668258 | West Bekaa / البقاع الغربي | Bekaa / البقاع | LBN24045
+- علي النهري / العلي النهري | Aali en Nahri / Aali En-Nahri | 33.856214, 36.026761 | Zahle / زحلة | Bekaa / البقاع | LBN25001
+- ابلح / الابلح | Ablah | 33.867303, 35.963458 | Zahle / زحلة | Bekaa / البقاع | LBN25003
+- عين الغميقة / العين الغميقة / الرمطانية / رمطانية | Ain el Ghmiqa / Mazraat Er-Remtaniyeh / Mazraat Er-Remtaniye | 33.836185, 35.812660 | Zahle / زحلة | Bekaa / البقاع | LBN25004
+- عين كفر زبد / العين كفر زبد | Ain Kfar Zabad / Aain Kfar Zabad | 33.795761, 36.005205 | Zahle / زحلة | Bekaa / البقاع | LBN25005
+- الفاعور / فاعور / كفر زبد / الكفر زبد | Al Faour / Kfarzabad | 33.781062, 35.970692 | Zahle / زحلة | Bekaa / البقاع | LBN25019
+- عنجر / العنجر | Anjar / Aanjar (Haouch Moussa) | 33.726425, 35.934633 | Zahle / زحلة | Bekaa / البقاع | LBN25002
+- بر الياس / البر الياس | Bar Elias / Barr Elias | 33.776369, 35.903289 | Zahle / زحلة | Bekaa / البقاع | LBN25006
+- البياضة / بياضة / جديتا / الجديتا | Bayyadat / Jdita | 33.819147, 35.839396 | Zahle / زحلة | Bekaa / البقاع | LBN25007
+- بربارة زحلة / البربارة زحلة | Berbara zahle / Zahleh El-Berbara / Zahle El-Berbara | 33.851311, 35.897416 | Zahle / زحلة | Bekaa / البقاع | LBN25008
+- بوارج / البوارج | Bouarej | 33.820294, 35.815536 | Zahle / زحلة | Bekaa / البقاع | LBN25009
+- شمسين / الشمسين / عنجر / العنجر | Chamssine / Aanjar (Haouch Moussa) | 33.743805, 35.955608 | Zahle / زحلة | Bekaa / البقاع | LBN25011
+- شبرقية تابت / الشبرقية تابت | Chebrqiyet Tabet | 33.777539, 35.871119 | Zahle / زحلة | Bekaa / البقاع | LBN25010
+- شتورا / الشتورا | Chtaura | 33.815182, 35.852206 | Zahle / زحلة | Bekaa / البقاع | LBN25012
+- ضهر الحرف / الضهر الحرف / تويتي / التويتي | Dahr al Harf / Touaite Zahleh / Touaite Zahle | 33.864603, 35.824975 | Zahle / زحلة | Bekaa / البقاع | LBN25013
+- ضهر البلايط / الضهر البلايط / جديتا / الجديتا | Dahr Blait / Jdita | 33.826966, 35.842515 | Zahle / زحلة | Bekaa / البقاع | LBN25014
+- ضهر الصوان / الضهر الصوان / جديتا / الجديتا | Dahr es Souane / Jdita | 33.815420, 35.843199 | Zahle / زحلة | Bekaa / البقاع | LBN25015
+- دلهميه / الدلهميه | Dalhamiye / Dalhamiyet Zahleh / Dalhamiyet Zahle | 33.817114, 35.957547 | Zahle / زغرتا | Bekaa / البقاع | LBN25016
+- دير الغزال / الدير الغزال | Deir el Ghazal / Deir El-Ghazal | 33.824456, 36.033628 | Zahle / زحلة | Bekaa / البقاع | LBN25017
+- دير زنون / الدير زنون / بر الياس / البر الياس | Deir Zenoun / Barr Elias | 33.757320, 35.909981 | Zahle / زحلة | Bekaa / البقاع | LBN25018
+- الرمطانية / رمطانية | Er Ramtaniye / Mazraat Er-Remtaniyeh / Mazraat Er-Remtaniye | 33.837416, 35.825616 | Zahle / زحلة | Bekaa / البقاع | LBN25020
+- سريج / السريج / مريجات / المريجات | Es Sraij / Mrayjat Zahleh / Mrayjat Zahle | 33.801833, 35.820920 | Zahle / زحلة | Bekaa / البقاع | LBN25021
+- فرزل / الفرزل | Fourzol | 33.874744, 35.942459 | Zahle / زحلة | Bekaa / البقاع | LBN25022
+- حقل حمانا / الحقل حمانا / تويتي / التويتي | Hakl Hammana / Touaite Zahleh / Touaite Zahle | 33.874275, 35.837567 | Zahle / زحلة | Bekaa / البقاع | LBN25024
+- حوش الدبس / الحوش الدبس / قيصر / القيصر | Haouch ed Dibs / Haouch Qayssar | 33.762392, 35.812306 | Zahle / زحلة | Bekaa / البقاع | LBN25025
+- حوش مندره / الحوش مندره | Haouch el Mendara / Haouch Mandara | 33.782936, 35.856869 | Zahle / زحلة | Bekaa / البقاع | LBN25026
+- زحلة حوش الامراء أراضي / الزحلة حوش الامراء أراضي | Haouch el Oumara Aradi / Zahlé Haouch El-Oumara Aradi / Zahle Haouch El-Oumara Aradi | 33.815508, 35.916237 | Zahle / زحلة | Bekaa / البقاع | LBN25027
+- حوش الصيادي / الحوش الصيادي | Haouch el Sayade / Haouch Es-Siyadeh / Haouch Es-Siyade | 33.765933, 35.824830 | Zahle / زحلة | Bekaa / البقاع | LBN25028
+- حوش موسى عنجر / الحوش موسى عنجر / عنجر / العنجر | Haouch Moussa Anjar / Aanjar (Haouch Moussa) | 33.742000, 35.929000 | Zahle / زحلة | Bekaa / البقاع | LBN25077
+- حارة الفيكاني / الحارة الفيكاني / رعيت / الرعيت | Haret el Fikani / Raait | 33.848850, 36.027706 | Zahle / زحلة | Bekaa / البقاع | LBN25023
+- حزرتا / الحزرتا | Hazerta | 33.879119, 35.866789 | Zahle / زحلة | Bekaa / البقاع | LBN25029
+- حشمش / الحشمش | Hechmech / Hoshmosh | 33.823508, 36.019556 | Zahle / زحلة | Bekaa / البقاع | LBN25030
+- حوش الغنم / الحوش الغنم | Houch El-Ghanam / Haouch El-Ghanam | 33.869853, 36.027747 | Zahle / زحلة | Bekaa / البقاع | LBN25031
+- حوش الزراعنة / الحوش الزراعنة | Houch ez Zaraane / Zahleh Haouch Ez-Zaraane / Zahle Haouch Ez-Zaraane | 33.846086, 35.909081 | Zahle / زحلة | Bekaa / البقاع | LBN25032
+- حوش حالا / الحوش حالا | Houch Hala / Haouch Hala | 33.848808, 35.993858 | Zahle / زحلة | Bekaa / البقاع | LBN25033
+- جديتا / الجديتا | Jdita | 33.824272, 35.836967 | Zahle / زحلة | Bekaa / البقاع | LBN25034
+- جلالا / الجلالا / شتورا / الشتورا | Jlala / Chtaura | 33.819025, 35.859533 | Zahle / زحلة | Bekaa / البقاع | LBN25035
+- كرك نوح / الكرك نوح / زحلة معلقة أراضي / الزحلة معلقة أراضي | Karak Nouh / Zahleh El-Maallaqa / Zahle El-Maallaqa | 33.849525, 35.922750 | Zahle / زحلة | Bekaa / البقاع | LBN25036
+- كفر زبد / الكفر زبد | Kfar Zabad / Kfarzabad | 33.785647, 35.993633 | Zahle / زحلة | Bekaa / البقاع | LBN25037
+- قوسايا / القوسايا | Koussaya / Qoussaya | 33.812922, 36.024111 | Zahle / زحلة | Bekaa / البقاع | LBN25038
+- كسارة / الكسارة | Ksara | 33.827861, 35.891978 | Zahle / زحلة | Bekaa / البقاع | LBN25039
+- مدينة الصناعية / المدينة الصناعية | MADINAT AL SINA'IYAT / Zahleh Maallaqa Aradi / Zahle Maallaqa Aradi | 33.837169, 35.915128 | Zahle / زحلة | Bekaa / البقاع | LBN25041
+- مجدل عنجر / المجدل عنجر | Majdel Anjar / Majdel Aanjar | 33.709475, 35.904975 | Zahle / زحلة | Bekaa / البقاع | LBN25042
+- مار الياس زحلة / المار الياس زحلة | Mar Elias Zahle / Zahlé Mar Elias / Zahle Mar Elias | 33.844807, 35.896988 | Zahle / زحلة | Bekaa / البقاع | LBN25043
+- المصنع زحلة / مصنع زحلة / مجدل عنجر / المجدل عنجر | Masnaa Zahle / Majdel Aanjar | 33.703072, 35.923697 | Zahle / زحلة | Bekaa / البقاع | LBN25044
+- مسا / المسا | Massa | 33.850678, 36.066525 | Zahle / زحلة | Bekaa / البقاع | LBN25045
+- مزرعة المحقان / المزرعة المحقان / مزرعة زحلة / المزرعة زحلة | Mazraat el Mehqane / Mzaraat Zahleh / Mzaraat Zahle | 33.768994, 35.801750 | Zahle / زحلة | Bekaa / البقاع | LBN25046
+- مزرعة زحلة / المزرعة زحلة | Mazraat Zahle / Mzaraat Zahlé / Mzaraat Zahle | 33.767123, 35.805394 | Zahle / زحلة | Bekaa / البقاع | LBN25076
+- مكسة / المكسة | Meksi / Makseh / Makse | 33.810422, 35.831047 | Zahle / زحلة | Bekaa / البقاع | LBN25047
+- مريجات / المريجات | Mreijat / Mrayjat Zahleh / Mrayjat Zahle | 33.808658, 35.817072 | Zahle / زحلة | Bekaa / البقاع | LBN25048
+- نعصات / النعصات / جديتا / الجديتا | Naassate / Jdita | 33.810584, 35.844424 | Zahle / زحلة | Bekaa / البقاع | LBN25051
+- نبي ايلا / النبي ايلا | Nabi Aila / Nabi Ayla | 33.881472, 35.953718 | Zahle / زحلة | Bekaa / البقاع | LBN25049
+- ناصرية رزق / الناصرية رزق | Nasriyet Rizq / Nasriyet Rizk | 33.863031, 36.059808 | Zahle / زحلة | Bekaa / البقاع | LBN25052
+- ناصرية زحلة / الناصرية زحلة | Nasriyet Zahle / Nasriyet Zahleh | 33.762168, 35.857199 | Zahle / زحلة | Bekaa / البقاع | LBN25050
+- نيحا زحلة / النيحا زحلة | Niha zahle / Niha Zahleh / Niha Zahle | 33.890583, 35.974089 | Zahle / زحلة | Bekaa / البقاع | LBN25053
+- وادي الدلم / الوادي الدلم | Ouadi ed Deloum / Ouadi Ed-Delm | 33.802263, 35.794937 | Zahle / زحلة | Bekaa / البقاع | LBN25054
+- وادي العرايش / الوادي العرايش | Ouadi el Aarayech / Ouadi El-Aarayech | 33.862186, 35.890380 | Zahle / زحلة | Bekaa / البقاع | LBN25055
+- قاع الريم / القاع الريم | Qaa er Rim / Qaa Er-Rim | 33.884181, 35.874222 | Zahle / زحلة | Bekaa / البقاع | LBN25056
+- قب الياس / القب الياس | Qabb Elias | 33.794317, 35.820272 | Zahle / زحلة | Bekaa / البقاع | LBN25057
+- قرقود / القرقود / تربل / التربل | Qarqoud / Terbol Zahleh / Terbol Zahle | 33.795327, 35.974264 | Zahle / زحلة | Bekaa / البقاع | LBN25058
+- قيصر / القيصر | Qeisser / Haouch Qayssar | 33.765639, 35.810820 | Zahle / زحلة | Bekaa / البقاع | LBN25059
+- قمّل / القمّل / زحلة أراضي / الزحلة أراضي | Qommol / Zahleh Aradi / Zahle Aradi | 33.845286, 35.857905 | Zahle / زحلة | Bekaa / البقاع | LBN25060
+- رعيت / الرعيت | Raait | 33.830967, 36.044972 | Zahle / زحلة | Bekaa / البقاع | LBN25061
+- راس العين زحلة / الراس العين زحلة / وادي الدلم / الوادي الدلم | Ras el Ain Zahle / Ouadi Ed-Delm | 33.796813, 35.809222 | Zahle / زحلة | Bekaa / البقاع | LBN25062
+- الراسية / راسية | Rassiyeh / Zahleh Er-Rassiyeh / Zahle Er-Rassiyé | 33.848362, 35.891571 | Zahle / زحلة | Bekaa / البقاع | LBN25063
+- رياق / الرياق | Rayak / Riyaq | 33.849169, 36.011158 | Zahle / زحلة | Bekaa / البقاع | LBN25064
+- سعدنايل / السعدنايل | Saadnayel | 33.820453, 35.881872 | Zahle / زحلة | Bekaa / البقاع | LBN25065
+- صحرة القش / الصحرة القش / قب الياس / القب الياس | Sahret el Qach / Qabb Elias | 33.787849, 35.816725 | Zahle / زحلة | Bekaa / البقاع | LBN25066
+- تعلبايا / التعلبايا | Taalabaya / Taalbaya | 33.816305, 35.862906 | Zahle / زحلة | Bekaa / البقاع | LBN25067
+- تعنايل / التعنايل | Taanayel | 33.801117, 35.868714 | Zahle / زحلة | Bekaa / البقاع | LBN25068
+- تل الاخضر / التل الاخضر | Tall el Akhdar / Tell El-Akhdar | 33.734342, 35.825461 | Zahle / زحلة | Bekaa / البقاع | LBN25070
+- تشفلك اده حوش / التشفلك اده حوش | Tcheflik Eddeh Haouch / Tcheflik Eddé Haouch / Tcheflik Edde Haouch | 33.752047, 35.802912 | Zahle / زحلة | Bekaa / البقاع | LBN25078
+- تشفلك قيقانو / التشفلك قيقانو | Tcheflik Qiqano | 33.757174, 35.827897 | Zahle / زحلة | Bekaa / البقاع | LBN25079
+- تل شيحا / التل شيحا | Tell Chiha / Zahleh Haouch El-Oumara / Zahle Haouch El-Oumara | 33.841142, 35.906778 | Zahle / زحلة | Bekaa / البقاع | LBN25071
+- تل العمارة / التل العمارة | Tell el Aamara / Haouch El-Aamara | 33.854192, 35.981689 | Zahle / زحلة | Bekaa / البقاع | LBN25069
+- تربل / التربل | Terbol / Terbol Zahleh / Terbol Zahle | 33.817830, 35.982728 | Zahle / زحلة | Bekaa / البقاع | LBN25072
+- تويتي / التويتي | Touaite / Touaite Zahleh / Touaite Zahle | 33.859692, 35.851167 | Zahle / زحلة | Bekaa / البقاع | LBN25073
+- زحلة / الزحلة | Zahle / Zahleh El-Midane / Zahle El-Midane | 33.849075, 35.902697 | Zahle / زحلة | Bekaa / البقاع | LBN25074
+- زحلة مار أنطونيوس / الزحلة مار أنطونيوس | Zahle Mar Antonios / Zahlé Mar Antonios | 33.847928, 35.897678 | Zahle / زحلة | Bekaa / البقاع | LBN25082
+- زحلة مار جرجس / الزحلة مار جرجس | Zahle Mar Gerges / Zahlé Mar Gerges | 33.844254, 35.902513 | Zahle / زحلة | Bekaa / البقاع | LBN25083
+- زحلة سيدة النجاة / الزحلة سيدة النجاة | Zahle Saydet En Najat / Zahlé Saydet En-Najat / Zahle Saydet En-Najat | 33.845491, 35.893680 | Zahle / زحلة | Bekaa / البقاع | LBN25081
+- زحلة أراضي / الزحلة أراضي | Zahle Aradi / Zahleh Aradi | 33.844084, 35.877136 | Zahle / زحلة | Bekaa / البقاع | LBN25080
+- زحلة معلقة أراضي / الزحلة معلقة أراضي | Zahle Maalaqa Aradi / Zahleh El-Maallaqa / Zahle El-Maallaqa | 33.844200, 35.916808 | Zahle / زحلة | Bekaa / البقاع | LBN25040
+- زبدل / الزبدل | Zebdol / Zebdoul | 33.814473, 35.836727 | Zahle / زحلة | Bekaa / البقاع | LBN25075

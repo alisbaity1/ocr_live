@@ -181,14 +181,16 @@ def priority_for(
     governorate_norm = normalize_location_name(governorate_en)
     if district_norm in BORDER_DISTRICTS:
         return 110
-    if governorate_norm == "baalbek hermel":
+    if governorate_norm in {"baalbek hermel", "baalbek el hermel"}:
         return 125
     if governorate_norm == "beirut":
         return 105
     if governorate_norm == "bekaa":
-        return 105
+        return 108
     if district_norm == "baabda" and governorate_norm == "mount lebanon":
-        return 102
+        return 112
+    if governorate_norm == "mount lebanon":
+        return 104
     if governorate_norm == "el nabatieh":
         return 100
     if governorate_norm == "south":

@@ -1,0 +1,1000 @@
+# RED ALERT LEBANON - Mount Lebanon localities coordinates
+# Source: UNHCR Operational Data Portal, LEBANON: Dataset with list of Localities (villages, known places and cities) in Lebanon_v5, published 24 July 2015.
+# Filter: Governorate = Mount Lebanon. Count: 994 localities.
+# Format: Arabic aliases | English aliases | lat, lon | district | governorate | pcode
+# Note: Arabic aliases include official Arabic names plus generated variants with/without leading ال for parser normalization; do not give added ال variant higher score than exact name.
+
+- عبيه / العبيه | Aabey | 33.735114, 35.529758 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31001
+- عاليه الجديدة / العاليه الجديدة / عاليه / العاليه | Aaley ej Jdide / Aaley | 33.817089, 35.609446 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31002
+- عمروسية الشويفات / العمروسية الشويفات | Aamroussieh Choueifat / Choueifat El-Aamrousiyeh / Choueifat El-Aamrousiye | 33.811236, 35.520857 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31003
+- عرمون / العرمون | Aaramoun / Aaramoun Aaley | 33.760447, 35.517511 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31005
+- العزونيه / عزونيه | Aazzouniye / Aazouniyeh / Aazouniye | 33.773239, 35.704680 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31006
+- عين السيدة / العين السيدة / قماطية / القماطية | Ain Al Saydeh / Qmatiyeh / Qmatiye | 33.800522, 35.579989 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31007
+- عين عنوب / العين عنوب | Ain Anoub / Aain Aanoub | 33.788922, 35.542817 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31008
+- عين داره / العين داره | Ain Dara / Aain Dara | 33.781095, 35.722275 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31009
+- عين درافيل / العين درافيل | Ain Drafil / Aain Drafil | 33.749531, 35.506742 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31010
+- عين الجديدة / العين الجديدة | Ain ej Jdide / Aain Ej-Jdideh Aaley / Aain Ej-Jdide Aaley | 33.806133, 35.626330 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31011
+- عين الفريديس / العين الفريديس / منصورية بحمدون / المنصورية بحمدون | Ain el Fraidis / Mansouriyet Bhamdoun | 33.779892, 35.606803 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31012
+- عين الحلزون / العين الحلزون | Ain el Halzoun / Aain El Halazoun | 33.770961, 35.646025 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31013
+- عين الجوزه / العين الجوزه / بطلون / البطلون | Ain el Jaouze / Btalloun | 33.785494, 35.634056 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31014
+- عين المرج / العين المرج / منصورية بحمدون / المنصورية بحمدون | Ain el Marj / Mansouriyet Bhamdoun | 33.778914, 35.615831 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31015
+- عين الرمانة / العين الرمانة | Ain er Remmane / Aain Er-Roummaneh Aaley / Aain Er-Roummane Aaley | 33.804847, 35.586717 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31016
+- عين حالا / العين حالا / عاليه / العاليه | Ain Hala / Aaley | 33.797531, 35.606917 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31017
+- عين كسور / العين كسور | Ain Ksour / Aain Ksour | 33.749169, 35.531144 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31018
+- عين تراز / العين تراز | Ain Trez / Aain Traz | 33.734544, 35.580181 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31019
+- عيناب / العيناب | Ainab / Aaynab | 33.767286, 35.548078 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31020
+- عيتات / العيتات | Aitat / Aaytat | 33.793825, 35.557744 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31021
+- عاليه / العاليه | Aley / Aaley | 33.810083, 35.596392 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31022
+- بعورته / البعورته | Baaouerta | 33.739228, 35.501311 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31023
+- بيصور / البيصور | Baissour / Bayssour Aaley | 33.764408, 35.565650 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31024
+- بشامون / البشامون | Bchamoun | 33.781956, 35.530675 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31025
+- بدادون / البدادون | Bdedoun / Bdadoun | 33.807739, 35.569653 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31026
+- بدغان / البدغان | Bedghane / Bedghan Oua Ouadi Bedghan | 33.767922, 35.669850 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31027
+- بحمدون الضيعة / البحمدون الضيعة | Bhamdoun ed Dayaa / Bhamdoun Ed-Dayaa | 33.796589, 35.649914 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31028
+- بحمدون المحطة / البحمدون المحطة | Bhamdoun el Mhatta / Bhamdoun El-Mhatta | 33.807092, 35.659283 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31029
+- بحوارا / البحوارا | Bhouara / Behouara | 33.790130, 35.603894 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31030
+- بهات / البهات / كفرمتى / الكفرمتى | Bihat / Kfar Matta | 33.722552, 35.548271 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31031
+- بخشتيه / البخشتيه | Bkhechtay / Bkhichtay | 33.797269, 35.619725 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31032
+- بليبل / البليبل | Blaibel / Blaybel | 33.808830, 35.554822 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31033
+- بمهريه / البمهريه | Bmahray | 33.756714, 35.716281 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31034
+- بمكين / البمكين | Bmekkine / Bmakine | 33.799758, 35.567811 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31035
+- البينه / بينه | Bnaiye / Binnay | 33.736358, 35.544961 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31036
+- بطرس / البطرس / قبة الشويفات / القبة الشويفات | Botros / Choueifat El-Quoubbeh / Choueifat El-Quoubbe | 33.781563, 35.485326 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31037
+- بو زريدة / البو زريدة / عاليه / العاليه | Bou Zraid / Aaley | 33.812000, 35.609000 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31115
+- بو زريده / البو زريده | Bou Zraide / Bou Zrideh / Bou Zride | 33.749364, 35.575250 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31038
+- بردين / البردين / البينه / بينه | Bourdine / Binnay | 33.727748, 35.547024 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31039
+- البساتين / بساتين | Bsatine / Aaley Bsatine | 33.757281, 35.529228 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31040
+- بسرين / البسرين | Bserrine | 33.759022, 35.635883 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31041
+- بسوس / البسوس | Bsous | 33.816389, 35.576969 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31042
+- بطلون / البطلون | Btalloun | 33.790144, 35.636628 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31043
+- بتاتر / البتاتر | Btater | 33.768758, 35.628939 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31044
+- شاملخ / الشاملخ / شارون / الشارون | Chamlikh / Charoun | 33.782142, 35.705078 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31045
+- شانيه / الشانيه | Chanay | 33.787822, 35.659683 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31046
+- شارون / الشارون | Charoun | 33.771728, 35.686617 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31047
+- شرتون / الشرتون | Chartoun | 33.743339, 35.579386 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31048
+- شملان / الشملان | Chemlane / Chimlane | 33.779761, 35.541975 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31049
+- شقيف بطلون / الشقيف بطلون / بطلون / البطلون | Chqif Btalloun / Btalloun | 33.787154, 35.639281 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31050
+- ضهر الوحش / الضهر الوحش / عاليه / العاليه | Dahr El Ouahch / Aaley | 33.822705, 35.597166 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31051
+- دقون / الدقون | Daqqoun | 33.732578, 35.511478 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31052
+- دير قوبل / الدير قوبل | Deir Qoubil / Deir Qoubel | 33.793308, 35.516217 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31053
+- دفون / الدفون | Dfoun | 33.746436, 35.561200 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31054
+- دوير الرمان / الدوير الرمان | Doueir er Remmane / Douair Er-Remmaneh / Douair Er-Remmane | 33.756017, 35.580856 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31055
+- بلاط سلفايا / البلاط سلفايا / سلفايا / السلفايا | El Blat / Selfaya | 33.731941, 35.567554 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31056
+- الفتيحات / فتيحات / بعورته / البعورته | El Ftaihat / Baaouerta | 33.736007, 35.487542 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31057
+- الوطا / وطا / شارون / الشارون | El Ouata / Charoun | 33.753215, 35.671195 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31058
+- النجاصة / نجاصة / شملان / الشملان | En Njassa / Chimlane | 33.782530, 35.550850 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31059
+- الشويفات / شويفات / عمروسية الشويفات / العمروسية الشويفات | Es Shwayfate / Choueifat El-Aamrousiyeh / Choueifat El-Aamrousiye | 33.808007, 35.524586 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31060
+- فساقين / الفساقين / عاليه / العاليه | Fsaqine / Aaley | 33.805000, 35.598000 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31116
+- الغابون / غابون | Ghaboun / Ghaboune | 33.781772, 35.590817 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31061
+- غادير / الغادير / عمروسية الشويفات / العمروسية الشويفات | Ghadir / Choueifat El-Aamrousiyeh / Choueifat El-Aamrousiye | 33.818400, 35.506395 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31062
+- حبرمون / الحبرمون | Habramoun | 33.761275, 35.643744 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31063
+- حارة شبيب / الحارة شبيب / قبة الشويفات / القبة الشويفات | Haret Chbib / Choueifat El-Quoubbeh / Choueifat El-Quoubbe | 33.774272, 35.466975 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31064
+- حارة المير / الحارة المير / معصريتي / المعصريتي | Haret el Mir / Maasrati | 33.752627, 35.634364 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31065
+- حارة سالم / الحارة سالم / بسوس / البسوس | Haret Salem / Bsous | 33.818192, 35.570964 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31066
+- حي العرب / الحي العرب / قبة الشويفات / القبة الشويفات | Hay el Aarab / Choueifat El-Quoubbeh / Choueifat El-Quoubbe | 33.787352, 35.482884 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31067
+- حي السلم / الحي السلم / عمروسية الشويفات / العمروسية الشويفات | Hay es Sellom / Choueifat El-Aamrousiyeh / Choueifat El-Aamrousiye | 33.822789, 35.507083 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31068
+- حي السنديانة / الحي السنديانة / الكحاله / كحاله | Hay es Sindiane / Kahhaleh / Kahhale | 33.826261, 35.581192 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31069
+- حمص وحمى / الحمص وحمى | Homs Oua Hama | 33.768907, 35.651184 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31117
+- حومال / الحومال | Houmal | 33.810831, 35.555650 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31070
+- اغميد / الاغميد | Ighmid | 33.765000, 35.693492 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31071
+- جبل العريض / الجبل العريض / عيناب / العيناب | Jabal El Aarid / Aaynab | 33.772039, 35.552503 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31072
+- جسر القاضي / الجسر القاضي | Jisr el Qadi / Jisr El Qadi | 33.727232, 35.562546 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31073
+- الكحاله / كحاله | Kahale / Kahhaleh / Kahhale | 33.824226, 35.586530 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31074
+- كيفون / الكيفون | Kaifoun / Keyfoun | 33.780033, 35.557678 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31075
+- كفرعميه / الكفرعميه | Kfar Aamaiy / Kfar Aamay | 33.767497, 35.591300 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31076
+- كفرمتى / الكفرمتى | Kfar Matta | 33.727008, 35.526653 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31077
+- خلدة / الخلدة / قبة الشويفات / القبة الشويفات | Khalde / Choueifat El-Quoubbeh / Choueifat El-Quoubbe | 33.783011, 35.475942 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31078
+- كليلة / الكليلة / كفرمتى / الكفرمتى | Kliliye / Kfar Matta | 33.711188, 35.510939 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31079
+- معروفية / المعروفية / عين عنوب / العين عنوب | Maaroufiye / Aain Aanoub | 33.795117, 35.538406 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31080
+- معصريتي / المعصريتي | Maasraiti / Maasrati | 33.748264, 35.632764 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31081
+- مجدليا / المجدليا | Majdalaya / Mejdlaiya | 33.755450, 35.571945 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31082
+- منصورية بحمدون / المنصورية بحمدون | Mansouriye bhamdoun / Mansouriyet Bhamdoun | 33.780228, 35.626486 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31083
+- المنطرة / منطرة / بحمدون الضيعة / البحمدون الضيعة | Mantra / Bhamdoun Ed-Dayaa | 33.793353, 35.645347 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31084
+- مرج شرتون / المرج شرتون / شرتون / الشرتون | Marj Chartoun / Chartoun | 33.762875, 35.585844 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31085
+- مزرعة البويت / المزرعة البويت / كفرمتى / الكفرمتى | Mazraat el Boueit / Kfar Matta | 33.717223, 35.518974 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31086
+- مزرعة النهر / المزرعة النهر | Mazraat en Nahr / Mazraat En-Nahr Aaley | 33.751178, 35.642500 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31087
+- مشاقتي / المشاقتي | Mechakhti / Mchekhti | 33.757940, 35.703511 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31088
+- مشرفه / المشرفه | Mechrefe / Mcherfeh / Mcherfe | 33.758756, 35.654989 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31089
+- مجدل بعنا / المجدل بعنا | Mejdel Baana / Majdel Baana | 33.780031, 35.667530 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31090
+- المونسه عاليه / مونسه عاليه / عرمون / العرمون | Mounsa Aaley / Aaramoun Aaley | 33.764567, 35.527220 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31091
+- مريجات عاليه / المريجات عاليه | Mreijat Aley / Mrayjat Aaley | 33.741336, 35.669189 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31092
+- الشويفات الامراء / شويفات الامراء | Oumara Choueifat / Choueifat El-Oumara | 33.803381, 35.518531 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31093
+- قبر شمون / القبر شمون / رمحالا / الرمحالا | Qabr Chamoun / Rimhala | 33.753531, 35.543706 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31094
+- قماطية / القماطية | Qmatiye / Qmatiyeh | 33.802778, 35.576961 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31095
+- قبة الشويفات / القبة الشويفات | Qoubbe Choueifat / Choueifat El-Quoubbeh / Choueifat El-Quoubbe | 33.802889, 35.508336 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31096
+- رام بشامون / الرام بشامون / بشامون / البشامون | Ram Bchamoun / Bchamoun | 33.778478, 35.511250 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31097
+- رملية / الرملية | Ramliye / Ramlieh / Ramlie | 33.748086, 35.649397 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31098
+- رشميا / الرشميا | Rechmaiya / Richmaiya | 33.737308, 35.597711 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31099
+- رجمة / الرجمة | Rejme / Rijmeh / Rijme | 33.786689, 35.610256 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31100
+- رمحالا / الرمحالا | Remhala / Rimhala | 33.738878, 35.563589 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31101
+- رجوم / الرجوم / الكحاله / كحاله | Rjoum / Kahhaleh / Kahhale | 33.818153, 35.594180 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31102
+- رويسات صوفر / الرويسات صوفر / صوفر / الصوفر | Rouissat Sofar / Saoufar | 33.801661, 35.675072 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31103
+- رويسة النعمان / الرويسة النعمان | Rouisset en Naamane / Rouayssat En-Naamane | 33.754492, 35.601531 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31104
+- سرحمول / السرحمول | Sarahmoul / Sirhmoul | 33.768653, 35.532728 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31105
+- سبعل / السبعل / بتاتر / البتاتر | Sibaal / Btater | 33.759880, 35.613167 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31106
+- سيل / السيل / قبة الشويفات / القبة الشويفات | Sil / Choueifat El-Quoubbeh / Choueifat El-Quoubbe | 33.785181, 35.486254 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31107
+- سلفايا / السلفايا | Silfaya / Selfaya | 33.738708, 35.569981 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31108
+- صوفر / الصوفر | Sofar / Saoufar | 33.802206, 35.702342 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31109
+- سوق الغرب / السوق الغرب | Souq el Gharb / Souq El-Gharb | 33.788111, 35.561655 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31110
+- تعزانية / التعزانية | Taazniye / Taazaniyeh / Taazaniye | 33.782344, 35.622272 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31111
+- تويته عين داره / التويته عين داره / عين داره / العين داره | Touayte Ain Dara / Aain Dara | 33.790689, 35.724697 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31112
+- واطية / الواطية / كفرمتى / الكفرمتى | Watiye / Kfar Matta | 33.716496, 35.536189 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31113
+- ينار / الينار / بشامون / البشامون | Yinnar / Bchamoun | 33.789047, 35.503631 | Aley / عاليه | Mount Lebanon / جبل لبنان | LBN31114
+- عبادية / العبادية | Aabadiye / Aabadiyeh | 33.833844, 35.620508 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320001
+- عربانية / العربانية | Aarbaniye / Aarbaniyeh | 33.877825, 35.678842 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320002
+- عبادية الجديدة / العبادية الجديدة / عبادية / العبادية | Abbdiyeh al Jadideh / Aabadiyeh / Aabadiye | 33.822098, 35.614702 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320003
+- عين الرمانة بعبدا / العين الرمانة بعبدا / شياح / الشياح | Ain er Roummane / Chiyah | 33.867860, 35.520215 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320004
+- عين الصحة / العين الصحة / فالوغا / الفالوغا | Ain es Sihha / Falougha | 33.838670, 35.753052 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320005
+- عين موفق / العين موفق | Ain Mouaffaq / Aain Mouaffaq | 33.821925, 35.652711 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320006
+- عاريا / العاريا | Arayia / Aaraiya | 33.831739, 35.591019 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320007
+- ارصون / الارصون | Arsoun | 33.860419, 35.689564 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320008
+- بعبدا / البعبدا | Baabda | 33.834941, 35.545514 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320009
+- بعجور / البعجور / حارة حريك / الحارة حريك | Baajour / Haret Hreik | 33.847940, 35.509463 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320106
+- بعلشميه / البعلشميه | Baalchmay | 33.817779, 35.645746 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320010
+- بعلشميه الجديدة / البعلشميه الجديدة / بعلشميه / البعلشميه | Baalchmay ej Jdide / Baalchmay | 33.813804, 35.649403 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320011
+- بحالا / البحالا / فالوغا / الفالوغا | Bhala / Falougha | 33.843390, 35.733557 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320012
+- بئر العبد / البئر العبد / حارة حريك / الحارة حريك | Bir el AAbed / Haret Hreik | 33.852375, 35.510263 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320104
+- بئر حسن / البئر حسن / شياح / الشياح | Bir Hassan / Chiyah | 33.860953, 35.490887 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320013
+- بمريم / البمريم | Bmariam / Bmaryam | 33.832058, 35.715192 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320014
+- برج البراجنة / البرج البراجنة | Borj el Brajne / Bourj El-Brajneh | 33.843231, 35.503264 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320015
+- بطشيه / البطشيه | Boutchai / Boutchay | 33.826622, 35.543561 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320016
+- برازيليا / البرازيليا / بعبدا / البعبدا | Brazilia / Baabda | 33.846935, 35.541998 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320017
+- بسابا وادي الدلب / البسابا وادي الدلب | Bsaba & Ouadi Dlab / Bsaba Baabda | 33.803100, 35.541600 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320101
+- بتعلين / البتعلين / راس المتن / الراس المتن | Btaaline / Ras El Matn | 33.855322, 35.673303 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320102
+- بتبيات / البتبيات | Btebyat / Btibyat | 33.835231, 35.706036 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320020
+- بتخناي / البتخناي | Btekhnay | 33.842742, 35.718694 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320021
+- بزبدين / البزبدين | Bzebdine | 33.873497, 35.732594 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320022
+- شاتيلا / الشاتيلا / شياح / الشياح | Chatila / Chiyah | 33.861246, 35.500783 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320108
+- شبانية / الشبانية | Chbaniye / Chbaniyeh | 33.820297, 35.707306 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320023
+- شياح / الشياح | Chiayah / Chiyah | 33.863369, 35.518419 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320024
+- شميسة / الشميسة | Chmaissa / Chmeisset Baabda | 33.826944, 35.682792 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320025
+- شويت / الشويت | Chouit | 33.828639, 35.608372 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320026
+- المدينة الرياضية / مدينة الرياضية / شياح / الشياح | Cite Sportive / Chiyah | 33.867040, 35.494675 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320027
+- ضهر البيدر / الضهر البيدر / حمانا / الحمانا | Dahr el Baidar / Hammana | 33.811999, 35.762283 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320028
+- دير الحرف / الدير الحرف | Deir el Harf / Deir El-harf | 33.846836, 35.693983 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320029
+- دير خونة / الدير خونة | Deir Khouna | 33.832375, 35.663542 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320030
+- دير مار الياس / الدير مار الياس / حارة حمزة / الحارة حمزة | Deir Mar Elias / Haret Hamzeh / Haret Hamze | 33.817703, 35.659014 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320031
+- دير مار يوحنا / الدير مار يوحنا / قتالة / القتالة | Deir Mar Youhanna / Qtaleh Baabda / Qtale Baabda | 33.822167, 35.683461 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320032
+- دير سيا / الدير سيا / راس المتن / الراس المتن | Deir Saiya / Ras El Matn | 33.832388, 35.674586 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320033
+- ضهور العبادية / الضهور العبادية / عبادية / العبادية | Dhour Al Aabaydiyeh / Aabadiyeh / Aabadiye | 33.817071, 35.623329 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320034
+- دليبه / الدليبه | Dlaibe / Dlaybeh / Dlaybe | 33.877915, 35.685824 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320035
+- بقلة / البقلة / شميسة / الشميسة | El Baqle / Chmeisset Baabda | 33.831694, 35.687180 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320036
+- المعادن / معادن / راس المتن / الراس المتن | El Maadan / Ras El Matn | 33.858822, 35.640923 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320037
+- مرمح / المرمح / شياح / الشياح | El Marmah / Chiyah | 33.858120, 35.499711 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320038
+- مدورا / المدورا / شياح / الشياح | El Mdaoura / Chiyah | 33.838512, 35.487122 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320039
+- اوزاعي / الاوزاعي / شياح / الشياح | El Ouzaai / Chiyah | 33.848016, 35.484735 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320040
+- ريحانية / الريحانية / بعبدا / البعبدا | Er Rihaniye / Baabda | 33.846446, 35.547076 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320041
+- الرويس / رويس / حارة حريك / الحارة حريك | Er Rouais / Haret Hreik | 33.849577, 35.517058 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320105
+- الشيمة / شيمة / بعبدا / البعبدا | Es Sheime / Baabda | 33.856250, 35.554333 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320042
+- التحويطة / تحويطة / فرن الشباك / الفرن الشباك | Et Tahouita / Furn Ech-Chebbak | 33.869624, 35.528146 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320043
+- زيره / الزيره / لويزة / اللويزة | Ez Zire / Louayzeh Baabda / Louayze Baabda | 33.839224, 35.574869 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320044
+- فياضية / الفياضية / بعبدا / البعبدا | Faiyadiye / Baabda | 33.847497, 35.551622 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320045
+- فالوغا / الفالوغا | Falougha | 33.837430, 35.740978 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320046
+- فساقين ترشيش / الفساقين ترشيش / ترشيش / الترشيش | Fsakin / Tarchich | 33.866258, 35.816483 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320047
+- فرن الشباك / الفرن الشباك | Furn ech Chebak / Furn Ech-Chebbak | 33.872778, 35.520833 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320048
+- غبيري / الغبيري / شياح / الشياح | Ghobeire / Chiyah | 33.861126, 35.510240 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320049
+- حدث / الحدث | Hadet / Hadath Beyrouth | 33.843764, 35.532223 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320050
+- حمانا / الحمانا | Hammana | 33.823792, 35.736275 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320051
+- حقل حسن / الحقل حسن / زندوقة / الزندوقة | Haql Hassan / Zandouqa | 33.863889, 35.638401 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320052
+- حارة البطم / الحارة البطم / حدث / الحدث | Haret El Botm / Hadath Beyrouth | 33.836983, 35.531362 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320053
+- حارة المجادلة / الحارة المجادلة / بعبدا / البعبدا | Haret el Mjadle / Baabda | 33.861397, 35.529483 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320054
+- حارة الروم / الحارة الروم / حدث / الحدث | Haret er Roum / Hadath Beyrouth | 33.829591, 35.531622 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320055
+- حارة الست / الحارة الست | Haret es Set / Haret Es-Sit | 33.822331, 35.564636 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320056
+- حارة حمزة / الحارة حمزة | Haret Hamze / Haret Hamzeh | 33.822361, 35.665053 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320057
+- حارة حريك / الحارة حريك | Haret Hraik / Haret Hreik | 33.852900, 35.508797 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320058
+- حاصبيّا المتن / الحاصبيّا المتن | Hasbaiya el Metn / Hasbaiya El-Matn | 33.875253, 35.720731 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320059
+- حازمية / الحازمية / بعبدا / البعبدا | Hazmiye / Baabda | 33.852583, 35.539931 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320060
+- هلالية / الهلالية | Hlaliye / Hlaliyeh Baabda / Hlaliye Baabda | 33.832450, 35.637275 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320061
+- جمهور / الجمهور / عاريا / العاريا | Jamhour / Aaraiya | 33.830941, 35.575997 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320062
+- جناح / الجناح / شياح / الشياح | Jnah / Chiyah | 33.866037, 35.487796 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320063
+- جوار الحوز / الجوار الحوز | Jouar el Haouz / Jouar El-Haouz | 33.863350, 35.759111 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320064
+- جورة ارصون / الجورة ارصون | Jouret Arsoun | 33.853186, 35.707961 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320065
+- كحلونية / الكحلونية / حارة حمزة / الحارة حمزة | Kahlouniye / Haret Hamzeh / Haret Hamze | 33.816233, 35.667385 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320066
+- كفرسلوان / الكفرسلوان | Kfar Selouane | 33.857028, 35.781725 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320067
+- كفرشيما / الكفرشيما | Kfarchima / Kfar Chima | 33.816886, 35.535075 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320068
+- خلوات / الخلوات | Khalouat / Khalouat Baabda | 33.840242, 35.734528 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320069
+- خريبة بعبدا / الخريبة بعبدا | Khraibe Baabda / Khreibet Baabda | 33.826070, 35.712603 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320070
+- كنيسة بعبدا / الكنيسة بعبدا | Knisse / Kneisset Baabda | 33.866464, 35.669100 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320071
+- ليلكي / الليلكي | Lailake / Laylakeh / Laylake | 33.832144, 35.516364 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320072
+- لويزة / اللويزة | Louaize / Louayzeh Baabda / Louayze Baabda | 33.838628, 35.566161 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320073
+- مار تقلا / المار تقلا / بعبدا / البعبدا | Mar Taqla / Baabda | 33.855969, 35.544685 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320074
+- مزرعة المعيصرة / المزرعة المعيصرة / بعبدا / البعبدا | Mazzraat Maaissra / Baabda | 33.833800, 35.544100 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320103
+- مديرج / المديرج / حمانا / الحمانا | Mdeyrej / Hammana | 33.802425, 35.725936 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320075
+- مرداشة / المرداشة | Merdache | 33.822647, 35.541453 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320076
+- مريجة / المريجة / برج البراجنة / البرج البراجنة | Mraije / Bourj El-Brajneh | 33.837978, 35.510426 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320077
+- مزيرعة بعبدا / المزيرعة بعبدا | Mzayraa / Mzairaa Baabda | 33.828069, 35.651842 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320078
+- وادي شحرور العليا / الوادي شحرور العليا | Ouadi Chahrour el Olia / Ouadi Chahrour El Aaoulia | 33.818919, 35.563161 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320079
+- وادي شحرور السفلى / الوادي شحرور السفلى | Ouadi Chahrour el Soufla / Ouadi Chahrour Es-Soufla | 33.821775, 35.554578 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320080
+- القلعة / قلعة | Qalaa / Qalaat Baabda | 33.840772, 35.727678 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320081
+- قرطادة / القرطادة | Qirtada / Qordata | 33.861330, 35.629284 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320082
+- قرنايل / القرنايل | Qornayel | 33.856517, 35.725092 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320083
+- قبيع / القبيع | Qoubbeiaa / Qobbayaa | 33.812481, 35.695792 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320084
+- قرية / القرية | Qraiye / Qrayet Baabda | 33.808136, 35.676433 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320085
+- قصيبة / القصيبة | Qsaibe / Qsaibeh Baabda / Qsaibe Baabda | 33.867405, 35.648599 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320086
+- قتالة / القتالة | Qtale / Qtaleh Baabda / Qtale Baabda | 33.822433, 35.672492 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320087
+- راس الحرف / الراس الحرف | Ras el Harf / Ras El-Href | 33.811572, 35.671803 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320088
+- راس المتن / الراس المتن | Ras el Metn / Ras El Matn | 33.848758, 35.665161 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320089
+- رويسات صليما / الرويسات صليما / صليما بعبدا / الصليما بعبدا | Rouaisset Salima / Salima Baabda | 33.872831, 35.681319 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320090
+- رويسة البلوط / الرويسة البلوط | Rouisset el Ballout / Rouayssrt El-Ballout | 33.827125, 35.644039 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320091
+- صبرا / الصبرا / شياح / الشياح | Sabra / Chiyah | 33.862178, 35.497737 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320107
+- صليما بعبدا / الصليما بعبدا | Salima Baabda | 33.874067, 35.694547 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320092
+- سقي عين الحدث / السقي عين الحدث / حدث / الحدث | Saqi Ain el Hadath / Hadath Beyrouth | 33.844679, 35.522434 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320093
+- سبنيه / السبنيه / حدث / الحدث | Sibnay / Hadath Beyrouth | 33.832880, 35.536181 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320094
+- تحويطة الغدير / التحويطة الغدير | Tahouitet el Ghadir / Tahouitat El Ghadir | 33.828719, 35.495319 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320095
+- ترشيش / الترشيش | Tarchich | 33.875733, 35.796253 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320096
+- الوروار / وروار / حدث / الحدث | Warware / Hadath Beyrouth | 33.826192, 35.532122 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320097
+- اليرزة / يرزة / بعبدا / البعبدا | Yarzeh / Baabda | 33.835937, 35.553388 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320098
+- زندوقة / الزندوقة | Zandouqa | 33.865247, 35.638519 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320099
+- زويتينة / الزويتينة / كفرسلوان / الكفرسلوان | Zouaitini / Kfar Selouane | 33.863402, 35.778019 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320100
+- علمان الشوف / العلمان الشوف | Aalmane Ech Chouf / Aalmane Ech-Chouf | 33.585128, 35.407489 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33001
+- عمّاطور / العمّاطور | Aammatour | 33.640767, 35.608769 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33002
+- عميق الشوف / العميق الشوف | Aammiq chouf / Aammiq Ech-Chouf | 33.717508, 35.581442 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33003
+- عانوت / العانوت | Aanout | 33.630758, 35.513417 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33004
+- عقلين / العقلين / دبية / الدبية | Aaqline / Dibbiyeh / Dibbiye | 33.680711, 35.473508 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33005
+- عترين / العترين | Aatrine / Aathrine | 33.662794, 35.567672 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33006
+- عزبيات التحتا / العزبيات التحتا / نيحا / النيحا | Aazibett tahta / Niha El-Chouf | 33.553317, 35.595590 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33007
+- عين عزيمة / العين عزيمة / عين زحلتا / العين زحلتا | Ain Aazime / Aain Zhalta | 33.723464, 35.699653 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33008
+- عينبال / العينبال | Ain Bal / Aainbal | 33.661972, 35.560381 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33009
+- عين الاسد / العين الاسد / برجا / البرجا | Ain El Assad / Barja | 33.646636, 35.457892 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33010
+- عين الحور / العين الحور / دبية / الدبية | Ain el Haour / Dibbiyeh / Dibbiye | 33.660247, 35.495386 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33193
+- عين وزين / العين وزين | Ain Ouzain / Aain Ouzain | 33.675589, 35.621058 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33194
+- عين قني / العين قني | Ain Qeni / Aain Qania | 33.649550, 35.609528 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33013
+- عين زحلتا / العين زحلتا | Ain Zhalta / Aain Zhalta | 33.740883, 35.699269 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33014
+- علمان الضيعة / العلمان الضيعة / علمان الشوف / العلمان الشوف | Almane ed Daiaa / Aalmane Ech-Chouf | 33.594533, 35.410342 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33015
+- بعدران / البعدران | Baadarane | 33.636344, 35.618142 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33016
+- بعل الناعمه / البعل الناعمه / ناعمه / الناعمه | Baal en Naame / Naameh / Naame | 33.748119, 35.456452 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33017
+- بعقلين / البعقلين | Baaqline | 33.678844, 35.557908 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33018
+- بعاصير / البعاصير | Baasir / Baassir | 33.658505, 35.447153 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33019
+- باشقية / الباشقية / دبية / الدبية | Bachqiye / Dibbiyeh / Dibbiye | 33.678908, 35.481331 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33020
+- بيقون / البيقون | Baiqoun / Bayqoun | 33.617419, 35.581494 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33021
+- بقعون / البقعون / دبية / الدبية | Baqaoun / Dibbiyeh / Dibbiye | 33.674942, 35.472392 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33022
+- بقسه / البقسه / دبية / الدبية | Baqse / Dibbiyeh / Dibbiye | 33.700524, 35.450893 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33023
+- برجا / البرجا | Barja | 33.649664, 35.441761 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33024
+- الباروك / باروك | Barouk | 33.704242, 35.677961 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33025
+- باتر / الباتر | Bater | 33.602425, 35.616919 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33026
+- بتلون / البتلون | Batloun | 33.696153, 35.649903 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33027
+- بشتفين / البشتفين | Bchatfine / Bchtfine | 33.712664, 35.553958 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33028
+- بشله الشوف / البشله الشوف / بكشتين / البكشتين | Bchella Ech Chouf / Bkechtine Ouel Mcheiaa | 33.672483, 35.495819 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33029
+- بيت الدين / البيت الدين | Beit ed Dine / Beit Ed-Dine | 33.694667, 35.581658 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33030
+- بنواتي / البنواتي | Benoeti / Benouati Ech-Chouf | 33.677116, 35.514562 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33031
+- بيرة / البيرة | Bire / Biret Ech-Chouf | 33.721664, 35.637978 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33032
+- بكشتين / البكشتين | Bkechtine / Bkechtine Ouel Mcheiaa | 33.669314, 35.493014 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33033
+- بكيفا / البكيفا | Bkifa / Bkifa Ech-Chouf | 33.596136, 35.502731 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33035
+- بقعاتا / البقعاتا / جديدة الشوف / الجديدة الشوف | Boqaata / Jdeidet Ech-Chouf | 33.670139, 35.598008 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33036
+- البرجين / برجين | Borjein / Bourjein | 33.658028, 35.486856 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33037
+- بودين / البودين / مجدل المعوش / المجدل المعوش | Boudine / Majdel El-Meouch | 33.734822, 35.626333 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33038
+- بطمة / البطمة | Boutme / Botmeh / Botme | 33.664161, 35.620703 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33039
+- بقيعة / البقيعة | Bqaiaa / Bqaiaa Ech-Chouf | 33.686664, 35.486486 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33040
+- بريح / البريح | Brih | 33.716306, 35.657486 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33041
+- بسابا / البسابا | Bsaba / Bsaba Ech-Chouf | 33.604408, 35.552222 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33042
+- بصّني / البصّني / كفرنبرخ / الكفرنبرخ | Bsennay / Kfar Nabrakh | 33.704544, 35.616981 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33043
+- بزينا / البزينا / مطله / المطله | Bzina / Mtolleh / Mtolle | 33.607788, 35.536585 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33044
+- شحيم / الشحيم | Chhim | 33.623050, 35.485017 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33045
+- شمعرين / الشمعرين | Chmaarine | 33.681478, 35.504119 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33046
+- شميس / الشميس | Chmis chouf / Chammis Ech-Chouf | 33.639261, 35.463481 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33047
+- شواليق دير القمر / الشواليق دير القمر / دير القمر / الدير القمر | Choualiq Deir El Qamar / Deir El-Qamar | 33.689794, 35.541753 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33048
+- شوريت / الشوريت | Chourit | 33.739233, 35.632347 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33049
+- دبشه / الدبشه / بعاصير / البعاصير | Dabche / Baassir | 33.661633, 35.450694 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33050
+- ضهر الشقيف / الضهر الشقيف / ناعمه / الناعمه | Dahr ech Chqif / Naameh / Naame | 33.743210, 35.455992 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33051
+- ضهر عقلين / الضهر عقلين / دبية / الدبية | Dahr el Aaqline / Dibbiyeh / Dibbiye | 33.684958, 35.472311 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33052
+- ضهر المغارة / الضهر المغارة | Dahr el Mghara / Dahr Ech-Chouf | 33.681017, 35.447706 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33053
+- دلهون / الدلهون | Dalhoun | 33.626633, 35.467169 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33054
+- الدامور / دامور | Damour | 33.730739, 35.456892 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33055
+- داريا الشوف / الداريا الشوف | Daraiya / Daraiya Ech-Chouf | 33.639972, 35.505492 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33056
+- الدوحة / دوحة / ناعمه / الناعمه | Dawha / Naameh / Naame | 33.757362, 35.462703 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33057
+- دير بابا / الدير بابا | Deir Baba | 33.697353, 35.524389 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33058
+- دير دوريت / الدير دوريت | Deir Dourite / Deir Dourit | 33.685228, 35.543536 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33059
+- دير المخلص الشوف / الدير المخلص الشوف | Deir El MKhales / Deir El-Moukhalles Ech-Chouf | 33.584457, 35.477572 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33060
+- دير القمر / الدير القمر | Deir el Qamar / Deir El-Qamar | 33.696180, 35.561119 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33061
+- دير الراهبات / الدير الراهبات / دير المخلص الشوف / الدير المخلص الشوف | Deir er Rahbat / Deir El-Moukhalles Ech-Chouf | 33.578572, 35.488110 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33062
+- دير السيدة / الدير السيدة / دير المخلص الشوف / الدير المخلص الشوف | Deir es Saide / Deir El-Moukhalles Ech-Chouf | 33.577899, 35.494151 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33063
+- دير كوشه / الدير كوشه | Deir Qouche / Deir Koucheh / Deir Kouche | 33.720600, 35.562081 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33064
+- دلغاني / الدلغاني / باتر / الباتر | Delghani / Bater | 33.599219, 35.603556 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33065
+- ضهور عين الحور / الضهور عين الحور / دبية / الدبية | Dhour Ain Al Haour / Dibbiyeh / Dibbiye | 33.660775, 35.499877 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33066
+- دبية / الدبية | Dibbiye / Dibbiyeh | 33.665553, 35.488372 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33067
+- دميت / الدميت | Dmit | 33.691317, 35.511050 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33068
+- دوير الدبية / الدوير الدبية / دبية / الدبية | Douair Ed Dibbiye / Dibbiyeh / Dibbiye | 33.670483, 35.479094 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33069
+- دوير الحارة / الدوير الحارة / دبية / الدبية | Douair El Hara / Dibbiyeh / Dibbiye | 33.667944, 35.481747 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33070
+- شربين / الشربين / عانوت / العانوت | Ech Charbine / Aanout | 33.617237, 35.511616 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33071
+- دلهميه الدبيه / الدلهميه الدبيه / دبية / الدبية | Ed Dalhamiye / Dibbiyeh / Dibbiye | 33.692532, 35.471451 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33072
+- جريد / الجريد / بعقلين / البعقلين | Ej Jreid / Baaqline | 33.669673, 35.543312 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33073
+- عقبة جون / العقبة جون / جون / الجون | El Aaqbe joun / Joun | 33.583862, 35.467608 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33074
+- بطال / البطال / دبية / الدبية | El Battal / Dibbiyeh / Dibbiye | 33.696417, 35.462041 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33075
+- الخربة الشوف / خربة الشوف / خربة بسري / الخربة بسري | El Kherbe / Khirbet Bisri | 33.582121, 35.525662 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33076
+- خريبة بيرة الشوف / الخريبة بيرة الشوف / بيرة / البيرة | El Khraibe / Biret Ech-Chouf | 33.727769, 35.655414 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33077
+- مغريقا / المغريقا / مجدلونا / المجدلونا | El Meghraiqa / Majdalouna | 33.596621, 35.450633 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33078
+- المصايد / مصايد / شحيم / الشحيم | El Msayed / Chhim | 33.624329, 35.494858 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33079
+- قتيعا / القتيعا / دبية / الدبية | El Qateaa / Dibbiyeh / Dibbiye | 33.674858, 35.480995 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33081
+- إسكندرونة / الإسكندرونة / مغيرية الشوف / المغيرية الشوف | Eskandarouna / Mghairiyeh Ech-Chouf / Mghairiye Ech-Chouf | 33.602312, 35.444211 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33177
+- تعمير / التعمير / رميلة / الرميلة | Et Taamir / Rmeilet Ech-Chouf | 33.595378, 35.393077 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33082
+- فوارة جعفر / الفوارة جعفر | Faouarat Jaafar | 33.710917, 35.639061 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33083
+- فريديس الشوف / الفريديس الشوف | Fraidiss / Fraudis Ech-Chouf | 33.710806, 35.678008 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33084
+- غابة جعفر / الغابة جعفر | Ghabet Jaafar / GHabet Jaafar | 33.693247, 35.526495 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33085
+- غندورية / الغندورية / الدامور / دامور | Ghandouriye / Damour | 33.693064, 35.420500 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33086
+- غريفة / الغريفة | Gharife / Gharifeh | 33.637353, 35.552753 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33087
+- حافة الحجل / الحافة الحجل / شحيم / الشحيم | Haffet el Hajal / Chhim | 33.617357, 35.488808 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33088
+- حليونة الفوقا / الحليونة الفوقا / دبية / الدبية | Halioune el Faouqa / Dibbiyeh / Dibbiye | 33.667217, 35.468236 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33089
+- حليونة التحتا / الحليونة التحتا / دبية / الدبية | Halioune et Tahta / Dibbiyeh / Dibbiye | 33.663828, 35.468047 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33090
+- حمرا الدامور / الحمرا الدامور / الدامور / دامور | Hamra Ed Damour / Damour | 33.710311, 35.455722 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33091
+- حردوش / الحردوش / دبية / الدبية | Hardouch / Dibbiyeh / Dibbiye | 33.669392, 35.486069 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33092
+- حارة علمان / الحارة علمان / علمان الشوف / العلمان الشوف | Haret Aalmane / Aalmane Ech-Chouf | 33.589018, 35.409010 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33093
+- حارة بعاصير / الحارة بعاصير / بعاصير / البعاصير | Haret Baasir / Baassir | 33.663505, 35.447486 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33094
+- حارة بيت ماضي / الحارة بيت ماضي / جية / الجية | Haret Beit Madi / Jiyeh / Jiye | 33.661731, 35.424792 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33095
+- حارة الواسطة / الحارة الواسطة / عمّاطور / العمّاطور | Haret el Ouasta / Aammatour | 33.635896, 35.606827 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33096
+- حارة الناعمه / الحارة الناعمه / ناعمه / الناعمه | Haret en Naame / Naameh / Naame | 33.738417, 35.454283 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33097
+- حارة جندل / الحارة جندل | Haret Jandal | 33.628287, 35.607984 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33098
+- حصروت / الحصروت | Hasrout | 33.629222, 35.531325 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33099
+- حجاجية / الحجاجية / بسابا / البسابا | Hjaijiye / Bsaba Ech-Chouf | 33.603028, 35.572108 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33100
+- جدرا / الجدرا | Jadra | 33.632044, 35.406039 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33101
+- جاهلية / الجاهلية | Jahliye / Jahliyeh | 33.668342, 35.510575 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33102
+- جل بو حيدر / الجل بو حيدر / الدامور / دامور | Jall Bou Haidar / Damour | 33.710467, 35.449956 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33103
+- جميلية / الجميلية | Jamailiye / Jmailiyeh / Jmailiye | 33.600286, 35.425517 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33104
+- جباع / الجباع | Jbaa / Jbaa Ech-Chouf | 33.613261, 35.628458 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33105
+- جديدة الشوف / الجديدة الشوف | Jdaide chouf / Jdeidet Ech-Chouf | 33.665528, 35.605932 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33106
+- جعايل / الجعايل / كفرنيس / الكفرنيس | Je'ayel / Kfar Niss | 33.727808, 35.648108 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33107
+- جبلايا / الجبلايا / حارة جندل / الحارة جندل | Jiblaye / Haret Jandal | 33.612742, 35.611247 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33108
+- جية / الجية | Jiye / Jiyeh | 33.667442, 35.425083 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33109
+- جليلية / الجليلية | Jlailiye / Jleiliyeh / Jleiliye | 33.604819, 35.526342 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33110
+- جون / الجون | Joun | 33.583778, 35.459014 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33111
+- كحلونية الشوف / الكحلونية الشوف | Kahlouniye chouf / Kahlouniet Ech-Chouf | 33.649875, 35.589500 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33112
+- كترمايا / الكترمايا | Ketermaya | 33.615872, 35.447344 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33113
+- كفرفاقود / الكفرفاقود | Kfar Faqoud | 33.700444, 35.532206 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33114
+- كفر حي / الكفر حي | Kfar Hai / Kfar hay | 33.746693, 35.637858 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33115
+- كفر حمل / الكفر حمل | Kfar Hamal | 33.710178, 35.569747 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33116
+- كفرحيم / الكفرحيم | Kfar Him | 33.688217, 35.523339 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33117
+- كفرنبرخ / الكفرنبرخ | Kfar Nabrakh | 33.698853, 35.630322 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33118
+- كفرنيس / الكفرنيس | Kfar Niss | 33.738231, 35.640445 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33119
+- كفرقطرة / الكفرقطرة | Kfar Qatra | 33.711750, 35.587297 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33120
+- خلوات جرنايا / الخلوات جرنايا / دير القمر / الدير القمر | Khalouat Jernaya / Deir El-Qamar | 33.694882, 35.535884 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33121
+- خيام الدامور / الخيام الدامور / الدامور / دامور | Khiam Ed Damour / Damour | 33.706555, 35.447531 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33122
+- خربة دبش / الخربة دبش / عانوت / العانوت | Khirbet Dabach / Aanout | 33.635728, 35.519263 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33123
+- خربة بسري / الخربة بسري | Khirbit Bisri / Khirbet Bisri | 33.584300, 35.526100 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33196
+- خريبة الشوف / الخريبة الشوف | Khraibe chouf / Khereibet Ech-Chouf | 33.648528, 35.643055 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33124
+- كنيسة الشوف / الكنيسة الشوف | Knisse chouf / Kneisset Ech-Chouf | 33.720069, 35.573247 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33125
+- لهبية / اللهبية / دبية / الدبية | Lahbiye / Dibbiyeh / Dibbiye | 33.700081, 35.462075 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33126
+- معنيه / المعنيه | Maaniye / maaniyeh / maaniye | 33.629769, 35.445883 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33127
+- معاصر بيت الدين / المعاصر بيت الدين | Maaser Beit ed Dine / Maasser Beit Ed-Dine | 33.700889, 35.595633 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33128
+- معاصر الشوف / المعاصر الشوف | Maasser ech Chouf / Maasser Ech-Chouf | 33.667214, 35.670256 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33129
+- مجدلونا / المجدلونا | Majdalouna | 33.594611, 35.447503 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33130
+- مجدل المعوش / المجدل المعوش | Majdel el Meouch / Majdel El-Meouch | 33.724361, 35.622164 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33131
+- مقصبة / المقصبة / جية / الجية | Maqsabe / Jiyeh / Jiye | 33.685550, 35.422206 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33133
+- مار مخايل الدامور / المار مخايل الدامور / الدامور / دامور | Mar Mikheyel Ed Damour / Damour | 33.717061, 35.453203 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33134
+- مار تقلا الناعمه / المار تقلا الناعمه / ناعمه / الناعمه | Mar Taqla En Naame / Naameh / Naame | 33.729463, 35.451423 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33135
+- مرج علي / المرج علي / شحيم / الشحيم | Marj Aali / Chhim | 33.627716, 35.495531 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33136
+- مرج برجا / المرج برجا / برجا / البرجا | Marj Barja / Barja | 33.648757, 35.455202 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33137
+- مرج كترمايا / المرج كترمايا / مزبود / المزبود | Marj Ketermaya / mazboud | 33.613745, 35.471770 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33138
+- مرجيات / المرجيات / شحيم / الشحيم | Marjiat / Chhim | 33.635875, 35.484550 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33139
+- برجين / البرجين | Marjiat Borjein / Bourjein | 33.642233, 35.483206 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33140
+- مزبود / المزبود | Mazboud / mazboud | 33.610606, 35.478739 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33141
+- مزمورة / المزمورة | Mazmoura | 33.595628, 35.508642 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33142
+- مزرعة / المزرعة | Mazraat ech Chouf / Mazraat Ech-Chouf | 33.641386, 35.586622 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33143
+- مزرعة الضهر / المزرعة الضهر | Mazraat ed Dahr / Mazraat Es-Dahr | 33.594975, 35.515972 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33144
+- مزرعة الدوير / المزرعة الدوير | Mazraat ed Doueir / Mazraat Ed-Douair | 33.708742, 35.604183 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33145
+- مزرعة البرغوتية / المزرعة البرغوتية / علمان الشوف / العلمان الشوف | Mazraat El Barghoutiye / Aalmane Ech-Chouf | 33.590105, 35.420944 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33146
+- مزرعة الرزَانية / المزرعة الرزَانية / دبية / الدبية | Mazraat er Rzaniye / Dibbiyeh / Dibbiye | 33.682356, 35.463617 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33147
+- مزرعة الزيتونه / المزرعة الزيتونه / مزرعة الضهر / المزرعة الضهر | Mazraat ez Zaitounniyeh / Mazraat Es-Dahr | 33.600233, 35.510719 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33149
+- مزرعة الخفيش / المزرعة الخفيش / باتر / الباتر | Mazraat Khafiche / Bater | 33.595583, 35.595635 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33150
+- مشرف / المشرف | Mechref | 33.712889, 35.467311 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33151
+- مرماتا / المرماتا / وادي الدير / الوادي الدير | Mermata / Ouadi Ed-Deir | 33.683633, 35.526565 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33152
+- مغيره / المغيره | Mghaire / Moughayret Ech-Chouf | 33.694100, 35.481350 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33153
+- مغيرية الشوف / المغيرية الشوف | Mghairiye Chouf / Mghairiyeh Ech-Chouf / Mghairiye Ech-Chouf | 33.603164, 35.456678 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33154
+- محتقره / المحتقره / دير المخلص الشوف / الدير المخلص الشوف | Mouhtaqara / Deir El-Moukhalles Ech-Chouf | 33.577619, 35.482542 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33157
+- مختارة / المختارة | Moukhtara | 33.657747, 35.614747 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33158
+- مرستى / المرستى | Mristi | 33.622597, 35.645197 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33159
+- مطيلة / المطيلة / بريح / البريح | Mtaile / Brih | 33.713922, 35.648861 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33160
+- مطيرية / المطيرية / مزبود / المزبود | Mtairiyat / mazboud | 33.617325, 35.476373 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33161
+- مطله / المطله | Mtoulle / Mtolleh / Mtolle | 33.611894, 35.538061 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33162
+- ناعمه / الناعمه | Naame / Naameh | 33.747243, 35.464862 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33163
+- نبع الصفا / النبع الصفا / عين زحلتا / العين زحلتا | Nabaa es Safa / Aain Zhalta | 33.749644, 35.694772 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33164
+- نبي يونس / النبي يونس / جية / الجية | Nabi Younos / Jiyeh / Jiye | 33.661203, 35.417667 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33165
+- نيحا / النيحا | Niha / Niha El-Chouf | 33.594839, 35.622986 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33166
+- وادي ابو يوسف / الوادي ابو يوسف | Ouadi Abou Youssef | 33.679159, 35.496501 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33167
+- وادي بنحليه / الوادي بنحليه | Ouadi Bnahle / Ouadi bnehlay | 33.678945, 35.523135 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33168
+- وادي دير دوريت / الوادي دير دوريت / دير دوريت / الدير دوريت | Ouadi Deir Dourit / Deir Dourit | 33.680408, 35.531942 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33169
+- وادي الدير / الوادي الدير | Ouadi ed Deir / Ouadi Ed-Deir | 33.682569, 35.518486 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33170
+- وادي الست / الوادي الست | Ouadi es Sitt / Ouadi Es-Sitt | 33.714400, 35.629256 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33171
+- وادي الزينة / الوادي الزينة / جدرا / الجدرا | Ouadi Ez Zeyni / Jadra | 33.629566, 35.399895 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33172
+- ورهانية / الورهانية | Ouarhaniye / Ouarhaniyeh | 33.718064, 35.669586 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33174
+- قلعة الحصن / القلعة الحصن / سبلين / السبلين | Qalaat el Hosn / Sibline | 33.624137, 35.418179 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33175
+- قلعة النمري / القلعة النمري / داريا الشوف / الداريا الشوف | Qalaat En Nimiri / Daraiya Ech-Chouf | 33.655623, 35.508108 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33176
+- قصوبة / القصوبة / جية / الجية | Qassoube / Jiyeh / Jiye | 33.672611, 35.421847 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33178
+- قريعة / القريعة | Qraiaa / Qreiaa | 33.598067, 35.491211 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33179
+- وردانيه / الوردانيه | Quardaniye / Ouardaniyeh / Ouardaniye | 33.613058, 35.431667 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33173
+- راس علوس / الراس علوس / بعاصير / البعاصير | Ras Aalous / Baassir | 33.656925, 35.452608 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33180
+- رميلة / الرميلة | Rmaile / Rmeilet Ech-Chouf | 33.606806, 35.403981 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33181
+- السعديات / سعديات / الدامور / دامور | Saadiyat / Damour | 33.694944, 35.424164 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33182
+- صابونية / الصابونية / جميلية / الجميلية | Sabouniye / Jmailiyeh / Jmailiye | 33.597522, 35.421897 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33183
+- سهل الجية / السهل الجية / جية / الجية | Sahl Ej Jiye / Jiyeh / Jiye | 33.679153, 35.419308 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33184
+- سمقانية / السمقانية | Samqaniye / Semqaniyeh / Semqaniye | 33.679292, 35.586231 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33185
+- سرعونية / السرعونية / جون / الجون | Saraouniye / Joun | 33.577772, 35.436586 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33186
+- سبلين / السبلين | Sibline | 33.623486, 35.433875 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33187
+- سرجبال / السرجبال | Sirjbal | 33.682633, 35.513644 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33188
+- صوانة بسابا / الصوانة بسابا / بسابا / البسابا | Souane Bsaba / Bsaba Ech-Chouf | 33.608104, 35.544036 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33189
+- تريله / التريله / داريا الشوف / الداريا الشوف | Traile / Daraiya Ech-Chouf | 33.647109, 35.519393 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33148
+- زعرور / الزعرور / مزرعة / المزرعة | Zaarour / Mazraat Ech-Chouf | 33.595807, 35.557665 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33190
+- زعرورية / الزعرورية | Zaarouriye / Zaarouriyeh | 33.614733, 35.519792 | Chouf / الشوف | Mount Lebanon / جبل لبنان | LBN33191
+- عبدين نقاش / العبدين نقاش / نقاش / النقاش | Aabdine / Naqqach | 33.930599, 35.599938 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36001
+- عفص / العفص / عينطورة المتن / العينطورة المتن | Aafs / Aintoura El-Matn | 33.892242, 35.778367 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36002
+- عيرون / العيرون | Aairoun / Aayroun | 33.906211, 35.703845 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36003
+- عمّارية / العمّارية / جديدة المتن / الجديدة المتن | Aammariye / Jdaidet El-Matn | 33.885195, 35.578254 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36004
+- عقبة الزلقا / العقبة الزلقا / الزلقا / زلقا | Aaqbe Zalqa / Zalqa | 33.894896, 35.575787 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36005
+- عرعار / العرعار / بعبدات / البعبدات | Aaraar / Baabdat | 33.899278, 35.678423 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36006
+- عطشانة / العطشانة | Aatchane / Aatchaneh | 33.914611, 35.650216 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36007
+- أبو ميزان / الأبو ميزان | Abou Mizane | 33.936817, 35.716967 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36008
+- عين علق / العين علق | Ain Aalaq / aain Aalaq | 33.920468, 35.658462 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36009
+- عين عار / العين عار | Ain Aar / Aain Aar | 33.923225, 35.644389 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36010
+- عين الخروبة / العين الخروبة | Ain El Kharroube / Aain El-Kharroubeh / Aain El-Kharroube | 33.934869, 35.699394 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36011
+- عين القبو / العين القبو | Ain El Qabou / Aain El-Qabu | 33.939319, 35.760132 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36012
+- عين القسيس / العين القسيس / شوير / الشوير | Ain el Qassis / Choueir | 33.915417, 35.715594 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36013
+- عين القش / العين القش | Ain el-Kach / Aain El-Qach | 33.924000, 35.701100 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36186
+- عين الريحان المتن / العين الريحان المتن / محيدثة المتن / المحيدثة المتن | Ain Er Rihane el meten / Mhaidset Matn | 33.918430, 35.694392 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36014
+- عين الصفصاف المتن / العين الصفصاف المتن | Ain Es Safsaf el meten / Aain es-Sofsaf El-Matn | 33.911195, 35.726276 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36015
+- عين السنديانة / العين السنديانة | Ain Es Sindiane / Aain Es-Sindiane | 33.903634, 35.727662 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36016
+- عين التفاحة / العين التفاحة | Ain et Toufaha / Aain Et-Teffaha | 33.933178, 35.725627 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36017
+- عين نجم / العين نجم / عين سعادة / العين سعادة | Ain Najm / Aain Saadeh / Aain Saade | 33.861310, 35.581902 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36018
+- عين سعادة / العين سعادة | Ain Saade / Aain Saadeh / Aain Saade | 33.863611, 35.595594 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36019
+- عين الزيتونة / العين الزيتونة | Ain Zaitoune / Aain Ez-Zeitouneh / Aain Ez-Zeitoune | 33.904974, 35.742185 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36020
+- عينطورة المتن / العينطورة المتن | Aintoura el meten / Aintoura El-Matn | 33.885197, 35.773717 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36021
+- عيون المتن / العيون المتن | Aiyoun / Aayoun El-Matn | 33.882103, 35.652258 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36022
+- انطلياس / الانطلياس | Antelias | 33.914841, 35.592088 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36105
+- بعبدات / البعبدات | Baabdat | 33.891445, 35.668513 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36023
+- بعقريف / البعقريف / عين سعادة / العين سعادة | Baaqrif / Aain Saadeh / Aain Saade | 33.869769, 35.585244 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36024
+- بالوع / البالوع / خنشارة / الخنشارة | Balouaa / Khinchara | 33.915636, 35.738525 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36025
+- بوشرية / البوشرية | Baouchriye / Baouchriyeh | 33.887200, 35.556728 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36026
+- بسكنتا / البسكنتا | Baskinta | 33.943925, 35.789095 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36027
+- بشلامة / البشلامة / المتين / متين | Bchellama / Mtain | 33.902136, 35.753881 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36028
+- بيت شباب / البيت شباب | Beit Chebab / Beit Chabab | 33.929210, 35.672164 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36029
+- بيت الككو / البيت الككو | Beit El Koukko / Beit El-Kekko | 33.924140, 35.636852 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36030
+- بيت مري / البيت مري | Beit Meri | 33.863278, 35.604172 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36031
+- بلّفو / البلّفو / مزرعة الحضيرة / المزرعة الحضيرة | Belle Vue / Mazraat El-Hdaira | 33.933090, 35.605249 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36032
+- بقعاتا النهر / البقعاتا النهر / بسكنتا / البسكنتا | Beqaata En Nahr / Baskinta | 33.963866, 35.778448 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36033
+- بحنس / البحنس / ضهر الصوان المتن / الضهر الصوان المتن | Bhannes / Dahr Es-Souane El-Matn | 33.905424, 35.654276 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36034
+- بحرصاف / البحرصاف | Bhersaf | 33.914693, 35.663739 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36035
+- بياقوت / البياقوت | Biaqout / Byaqout | 33.894011, 35.584631 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36036
+- بكفيا / البكفيا | Bikfayia / Bikfaya | 33.924022, 35.682794 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36037
+- بنابيل / البنابيل | Bnabil | 33.900191, 35.736890 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36038
+- بولونيا / البولونيا / وطى المروج / الوطى المروج | Bolonia / Ouata El-Mrouj | 33.908789, 35.735498 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36039
+- برج حمّود / البرج حمّود | Borj Hammoud / Bourj Hammoud | 33.887678, 35.541194 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36040
+- بقنايا / البقنايا | Bqennaya | 33.902369, 35.587867 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36041
+- برمانا المتن / البرمانا المتن | Broumana / Broummana El-Matn | 33.885120, 35.633038 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36042
+- بصاليم / البصاليم | Bsalim | 33.901042, 35.603602 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36043
+- بساتين عين سعادة / البساتين عين سعادة / عين سعادة / العين سعادة | Bsatine Ain Saade / Aain Saadeh / Aain Saade | 33.871636, 35.600872 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36044
+- بسفرين / البسفرين | Bsifrine | 33.886472, 35.701863 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36045
+- بتغرين / البتغرين | Bteghrine | 33.928641, 35.747002 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36046
+- شاوية / الشاوية | Chaouiye / Chaouiyeh | 33.930014, 35.658714 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36047
+- شبوق / الشبوق / وادي الكرم المتن / الوادي الكرم المتن | Chbouq / Ouadi El-Karm El-Matn | 33.952889, 35.754381 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36048
+- شرشار / الشرشار / دوار / الدوار | Cherchar / Douar El-Matn | 33.897727, 35.698612 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36049
+- شرين / الشرين | Cherin / Chrine | 33.933462, 35.731457 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36050
+- شميس أنطلياس / الشميس أنطلياس / بحرصاف / البحرصاف | Chmis Antelias / Bhersaf | 33.911794, 35.659936 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36051
+- شويا / الشويا | Chouaiya / Chouaya El-Matn | 33.928794, 35.723164 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36052
+- شوير / الشوير | Choueir | 33.913008, 35.713275 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36053
+- ضهر برمانا / الضهر برمانا / برمانا المتن / البرمانا المتن | Dahr Broummana / Broummana El-Matn | 33.882630, 35.626901 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36054
+- ضهر الباشق / الضهر الباشق / روميه المتن / الروميه المتن | Dahr el Bacheq / Roumieh / Roumie | 33.882692, 35.598164 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36055
+- ضهر الحسين المتن / الضهر الحسين المتن / مار روكز / المار روكز | Dahr el Hossein / Deir mar Roukoz | 33.869648, 35.558345 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36056
+- ضهر الصوان المتن / الضهر الصوان المتن | Dahr Es Souane Meten / Dahr Es-Souane El-Matn | 33.901813, 35.663770 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36057
+- دورة / الدورة / بوشرية / البوشرية | Daoura / Baouchriyeh / Baouchriye | 33.894253, 35.557803 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36058
+- ديشونية / الديشونية | Daychouniye / Daychouniyeh | 33.847153, 35.575378 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36059
+- ضبية / الضبية | Dbaiye / Dbayeh / Dbaye | 33.943297, 35.590278 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36060
+- دير شمرا / الدير شمرا | Deir Chamra | 33.947463, 35.711205 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36061
+- دير القلعة / الدير القلعة / بيت مري / البيت مري | Deir el Qalaa / Beit Meri | 33.855239, 35.596617 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36062
+- دير الصليب / الدير الصليب / بقنايا / البقنايا | Deir es Salib / Bqennaya | 33.900158, 35.586025 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36063
+- ديرمار يوحنا الخنشارة / الديرمار يوحنا الخنشارة / خنشارة / الخنشارة | Deir Ma Yohanna El Khenchara / Khinchara | 33.921075, 35.734968 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36064
+- دير مار شعيا / الدير مار شعيا / مزكة / المزكة | Deir Mar Chaaya / Mzakkeh / Mzakke | 33.895987, 35.643577 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36065
+- دير مار جرجس / الدير مار جرجس / شاوية / الشاوية | Deir Mar Jergos / Chaouiyeh / Chaouiye | 33.932205, 35.654805 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36066
+- دير مار سمعان / الدير مار سمعان / عين القبو / العين القبو | Deir Mar Simaane / Aain El-Qabu | 33.942000, 35.766050 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36067
+- دير طاميش / الدير طاميش | Deir Tamich | 33.940592, 35.619353 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36068
+- دير الراعي الصالح / الدير الراعي الصالح / دكوانة / الدكوانة | Deir-er-Raai es Saleh / Dekouaneh / Dekouane | 33.875627, 35.541072 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36069
+- دكوانة / الدكوانة | Dekouane / Dekouaneh | 33.876147, 35.549034 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36070
+- دلب / الدلب / محيدثة المتن / المحيدثة المتن | Delb / Mhaidset Matn | 33.921819, 35.696197 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36071
+- ضهور الشوير / الضهور الشوير / شوير / الشوير | Dhour Ech Choueir / Choueir | 33.906700, 35.721400 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36072
+- ديك المحدي / الديك المحدي | Dik El Mehdi / Dik El-Mehdi | 33.932533, 35.620942 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36073
+- دوار / الدوار | Douar / Douar El-Matn | 33.907364, 35.697633 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36074
+- الجوانية / جوانية / قنابة برمانا / القنابة برمانا | Ej Jouaniye / Qennabet Broummana | 33.889721, 35.615720 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36075
+- برج الخنشارة / البرج الخنشارة / خنشارة / الخنشارة | El Borj El Khenchara / Khinchara | 33.918850, 35.738160 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36076
+- بريج قرنة شهوان / البريج قرنة شهوان / قرنة شهوان / القرنة شهوان | El Braij Qornet Chahouane / Qornet Chehouane | 33.921777, 35.630119 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36077
+- فردوس / الفردوس / بوشرية / البوشرية | El Firdaous / Baouchriyeh / Baouchriye | 33.877261, 35.564543 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36078
+- حباش / الحباش / المتين / متين | El Habach / Mtain | 33.921208, 35.798749 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36079
+- لويزة نقاش / اللويزة نقاش / نقاش / النقاش | El Loueize / Naqqach | 33.926418, 35.596406 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36080
+- مشرح / المشرح | El Machrah / Machraah El-Matn | 33.945336, 35.753336 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36081
+- منازل / المنازل / وادي الكرم المتن / الوادي الكرم المتن | El Manazil / Ouadi El-Karm El-Matn | 33.950853, 35.753650 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36082
+- قلعة / القلعة / عين سعادة / العين سعادة | El Qalaa / Aain Saadeh / Aain Saade | 33.863661, 35.592864 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36084
+- قلعة سن الفيل / القلعة سن الفيل / سن الفيل / السن الفيل | El Qalaa Sin el fil / Sinn El-Fil | 33.870471, 35.535009 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36083
+- نعص / النعص / بكفيا / البكفيا | En Naas / Bikfaya | 33.911202, 35.680496 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36085
+- النبعه / نبعه / برج حمّود / البرج حمّود | En Nabaa / Bourj Hammoud | 33.884524, 35.539707 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36086
+- رابيه / الرابيه / مطيلب / المطيلب | Er Rabie / Mtayleb | 33.920198, 35.611447 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36087
+- روضة / الروضة / بوشرية / البوشرية | Er Raouda / Baouchriyeh / Baouchriye | 33.879739, 35.554511 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36088
+- رويسة برمانا / الرويسة برمانا / برمانا المتن / البرمانا المتن | Er Rouaisse / Broummana El-Matn | 33.878225, 35.622172 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36089
+- طبشة / الطبشة / خنشارة / الخنشارة | Et Tabche / Khinchara | 33.927551, 35.738733 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36090
+- الفنار / فنار | Fanar | 33.877799, 35.577951 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36091
+- فنار الجديدة / الفنار الجديدة / الفنار / فنار | Fanar ej Jdid / Fanar | 33.881396, 35.568478 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36092
+- فوار / الفوار / انطلياس / الانطلياس | Faouar / Antelias | 33.912076, 35.597951 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36093
+- فوار المتن / الفوار المتن / مجدل ترشيش / المجدل ترشيش | Faouar el meten / Majdel tarchich | 33.900175, 35.828696 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36094
+- فريكه / الفريكه | Fraike / Fraikeh | 33.936180, 35.657405 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36095
+- غابة المسقى / الغابة المسقى / المسقى / مسقى | Ghabe / Masqa | 33.882449, 35.639604 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36096
+- غابة بولونيا / الغابة بولونيا / خنشارة / الخنشارة | Ghabet Bolonia / Khinchara | 33.911319, 35.735779 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36097
+- غاروش / الغاروش / الفنار / فنار | Gharouch / Fanar | 33.884825, 35.569995 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36098
+- حملايا / الحملايا | Hamlaya / Himlaya | 33.939130, 35.706335 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36099
+- حارة البلان / الحارة البلان | Haret el Bellane / Haret El-Ballane | 33.937706, 35.597078 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36100
+- حارة الشيخ / الحارة الشيخ / الفنار / فنار | Haret el Cheikh / Fanar | 33.882954, 35.577981 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36101
+- حارة الغوارني / الحارة الغوارني / انطلياس / الانطلياس | Haret El Ghouarni / Antelias | 33.909824, 35.588191 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36102
+- حبوس / الحبوس | Hbous | 33.928181, 35.642494 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36103
+- حرش تابت / الحرش تابت / سن الفيل / السن الفيل | Horch Tabet / Sinn El-Fil | 33.873735, 35.534052 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36104
+- جل الديب / الجل الديب | Jall Ed Dib / Jall Ed-Did | 33.906236, 35.579781 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36106
+- جديدة المتن / الجديدة المتن | Jdaide el Meten / Jdaidet El-Matn | 33.890333, 35.566283 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36107
+- جسر الباشا / الجسر الباشا / سن الفيل / السن الفيل | Jisr El Bacha / Sinn El-Fil | 33.866448, 35.539330 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36108
+- جوار المتن / الجوار المتن | Jouar / Jouar El-Matn | 33.928515, 35.729883 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36109
+- جورة البلوط / الجورة البلوط | Jouret El Ballout / Jouret El-Ballout | 33.892890, 35.631173 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36110
+- كفرا المتن / الكفرا المتن / عين سعادة / العين سعادة | Kafra El Meten / Aain Saadeh / Aain Saade | 33.860216, 35.590463 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36111
+- كفرعقاب / الكفرعقاب | Kfar Aaqab | 33.945265, 35.743618 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36112
+- كفرتيه / الكفرتيه | Kfartay / Kfar Tay El-Matn | 33.955531, 35.761388 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36113
+- خلة المتين / الخلة المتين | Khalle / Khillet El-Mtain | 33.899089, 35.724546 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36114
+- خنشارة / الخنشارة | Khenchara / Khinchara | 33.925114, 35.740039 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36115
+- خربة العدس / الخربة العدس / المسقى / مسقى | Khirbit el Aadass / Masqa | 33.880003, 35.647337 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36116
+- قصيفية / القصيفية / عينطورة المتن / العينطورة المتن | Ksayfiyeh / Aintoura El-Matn | 33.889700, 35.775406 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36117
+- مشرع / المشرع / محيدثة المتن / المحيدثة المتن | Machraa / Mhaidset Matn | 33.922750, 35.690700 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36118
+- مجدل ترشيش / المجدل ترشيش | Majdel Tarchich / Majdel tarchich | 33.894642, 35.801908 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36119
+- مجذوب / المجذوب | Majzoub | 33.900053, 35.596169 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36120
+- مخاضة نهر الكلب / المخاضة نهر الكلب / ذوق الخراب / الذوق الخراب | Makhadet Nahr el Kalb / Zouk El-Kharab | 33.945820, 35.614438 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36121
+- الممبوخ / ممبوخ / المتين / متين | Mamboukh / Mtain | 33.928039, 35.818456 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36122
+- منصورية / المنصورية | Mansouriye / Mansouriyet El-Matn | 33.857386, 35.571497 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36123
+- دير مار عبدا المشمر / الدير مار عبدا المشمر | Mar Aabda el Mshammar / Deir Mar Aabda el Mchammar | 33.944008, 35.626933 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36124
+- مار بطرس كرم التين / المار بطرس كرم التين | Mar Boutrous Karm El- Tine / Mar Boutros Karm Et-Tine | 33.931431, 35.684404 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36125
+- مار مخايل بنابيل / المار مخايل بنابيل / بنابيل / البنابيل | Mar Mkhayel Bnabil / Bnabil | 33.903240, 35.737392 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36126
+- مار موسى الدوار / المار موسى الدوار | Mar Mousa Ed Daouar / Mar Moussa Ed-Douar | 33.904351, 35.686722 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36127
+- مار روكز / المار روكز | Mar Roukoz / Deir mar Roukoz | 33.867061, 35.558056 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36128
+- مرج بسكنتا / المرج بسكنتا / بسكنتا / البسكنتا | Marj Baskinta / Baskinta | 33.955347, 35.776469 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36129
+- مرجبا / المرجبا | Marjaba | 33.916162, 35.750877 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36130
+- المسقى / مسقى | Masqa | 33.882862, 35.645002 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36131
+- مياسة / المياسة | Mayasse / Mayasseh | 33.940657, 35.695342 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36132
+- مزرعة بيت الشعّار / المزرعة بيت الشعّار | Mazraat Beit Ech Chaar / Beit Ech-Chaar | 33.928017, 35.616678 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36133
+- مزرعة دير عوكر / المزرعة دير عوكر | Mazraat Deir Aaoukar | 33.933522, 35.595892 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36134
+- مزرعة الحضيرة / المزرعة الحضيرة | Mazraat El Hdaira / Mazraat El-Hdaira | 33.929431, 35.606097 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36135
+- مزرعة يشوع / المزرعة يشوع | Mazraat Yachoua / Mazraat Yachouaa | 33.931654, 35.634550 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36136
+- مشيمشة / المشيمشة / المتين / متين | Mchaymcheh / Mtain | 33.919672, 35.786170 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36137
+- مشيخا / المشيخا | Mcheikha / Mchikha | 33.886487, 35.746617 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36138
+- مزهر / المزهر | Mezher / Menqlet Mezher | 33.911251, 35.590724 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36139
+- محيدثة المتن / المحيدثة المتن | Mhaydse / Mhaidset Matn | 33.920925, 35.692523 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36140
+- مكلس / المكلس | Mkalless / Mkalles | 33.862058, 35.549536 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36141
+- منتفردي / المنتفردي / بيت مري / البيت مري | Montiverdi / Beit Meri | 33.851053, 35.590108 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36142
+- منتزه / المنتزه / بيت مري / البيت مري | Mountazah / Beit Meri | 33.853472, 35.576442 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36143
+- مراح غانم / المراح غانم / برمانا المتن / البرمانا المتن | Mrah Ghanem / Broummana El-Matn | 33.874664, 35.615283 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36144
+- المروج / مروج | Mrouj | 33.911542, 35.751388 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36145
+- مطيلب / المطيلب | Mtaileb / Mtayleb | 33.923794, 35.614886 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36146
+- المتين / متين | Mtein / Mtain | 33.891467, 35.740035 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36147
+- مزكة / المزكة | Mzakke / Mzakkeh | 33.892995, 35.651022 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36148
+- نابيه / النابيه | Nabay | 33.898881, 35.620197 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36149
+- نقاش / النقاش | Naqqach | 33.922875, 35.592078 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36150
+- وادي شاهين / الوادي شاهين | Ouadi Chahine | 33.930636, 35.693358 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36151
+- وادي الدلب / الوادي الدلب / بسكنتا / البسكنتا | Ouadi ed Delb / Baskinta | 33.931849, 35.828502 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36152
+- وادي الامين / الوادي الامين / عينطورة المتن / العينطورة المتن | Ouadi El Amine / Aintoura El-Matn | 33.903047, 35.795844 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36153
+- وادي الكرم المتن / الوادي الكرم المتن | Ouadi El Karm / Ouadi El-Karm El-Matn | 33.949239, 35.749395 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36154
+- وطى المروج / الوطى المروج | Ouata El Mrouj / Ouata El-Mrouj | 33.910307, 35.741561 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36155
+- القعقور / قعقور | Qaaqour | 33.892579, 35.714807 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36156
+- قناة باكيش / القناة باكيش / بسكنتا / البسكنتا | Qanat Bakich / Baskinta | 33.964625, 35.812761 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36157
+- قنابة برمانا / القنابة برمانا | Qennabet Broummana | 33.894018, 35.616915 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36159
+- قنابة صليما / القنابة صليما | Qennabet Salima / Qannebet Salima | 33.885265, 35.693064 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36158
+- قنيطرة المتن / القنيطرة المتن / بيت شباب / البيت شباب | Qnaitra El Meten / Beit Chabab | 33.925364, 35.656429 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36160
+- قرنة شهوان / القرنة شهوان | Qornet Chahouane / Qornet Chehouane | 33.917561, 35.638842 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36161
+- قرنة الحمرا / القرنة الحمرا | Qornet El Hamra / Qornet El-Hamra | 33.935542, 35.648383 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36162
+- قطارة عينطورة المتن / القطارة عينطورة المتن / عينطورة المتن / العينطورة المتن | Qottara Aintouret / Aintoura El-Matn | 33.899844, 35.790847 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36163
+- ربوة / الربوة / قرنة شهوان / القرنة شهوان | Raboue / Qornet Chehouane | 33.914478, 35.608983 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36164
+- رامية / الرامية / نابيه / النابيه | Ramie / Nabay | 33.904644, 35.633204 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36165
+- رقايق / الرقايق / عينطورة المتن / العينطورة المتن | Raqayeq / Aintoura El-Matn | 33.894694, 35.793067 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36166
+- راس الجديدة / الراس الجديدة / جديدة المتن / الجديدة المتن | Ras el Jdaide / Jdaidet El-Matn | 33.886242, 35.571121 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36167
+- روميه المتن / الروميه المتن | Roumie / Roumieh | 33.883545, 35.619428 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36168
+- سبتيه / السبتيه / بوشرية / البوشرية | Sabtiye / Baouchriyeh / Baouchriye | 33.873886, 35.567111 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36169
+- سد البوشرية / السد البوشرية / بوشرية / البوشرية | Sad el Baouchriye / Baouchriyeh / Baouchriye | 33.878742, 35.562183 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36170
+- صنين / الصنين / بسكنتا / البسكنتا | Sannine / Baskinta | 33.937147, 35.840435 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36171
+- ساقية المسك / الساقية المسك / بحرصاف / البحرصاف | Saqeit El Misk / Bhersaf | 33.919315, 35.676445 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36172
+- سفيلة / السفيلة / بعبدات / البعبدات | Sfaile / Baabdat | 33.885188, 35.674370 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36173
+- سفيلة بكفيا / السفيلة بكفيا | sfaileh Bikfaya / Sfeilet Bikfaya | 33.944782, 35.697677 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36187
+- سجن الجديد / السجن الجديد / روميه المتن / الروميه المتن | Sijn ej Jdid / Roumieh / Roumie | 33.887578, 35.587683 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36174
+- سن الفيل / السن الفيل | Sinn el Fil / Sinn El-Fil | 33.877347, 35.534522 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36175
+- تل الزعتر / التل الزعتر / دكوانة / الدكوانة | Tall ez Zaatar / Dekouaneh / Dekouane | 33.869309, 35.548994 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36176
+- الوطى عمارة شلهوب / وطى عمارة شلهوب | Wata Amaret Chalhoub / Aamaret Chalhoub | 33.899697, 35.569192 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36177
+- زعيتريه / الزعيتريه / الفنار / فنار | Zaaitriye / Fanar | 33.876930, 35.568878 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36178
+- زبوغا / الزبوغا | Zabbougha | 33.952481, 35.735111 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36179
+- زغرين المتن / الزغرين المتن | Zaghrine El Meten / Zighrine El-Matn | 33.926383, 35.714131 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36180
+- زاهرية المتن / الزاهرية المتن / بسفرين / البسفرين | Zahriye El Meten / Bsifrine | 33.885049, 35.706517 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36181
+- الزلقا / زلقا | Zalqa | 33.897231, 35.575608 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36182
+- زرعون / الزرعون | Zaraaoun | 33.896426, 35.708669 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36183
+- زكريت / الزكريت | Zikrit / Zakrit | 33.935873, 35.632942 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36184
+- ذوق الخراب / الذوق الخراب | Zouk el Kharab / Zouk El-Kharab | 33.942347, 35.609628 | El Meten / المتن | Mount Lebanon / جبل لبنان | LBN36185
+- عبيدات / العبيدات | Aabeidat / Aabaydat | 34.165055, 35.728200 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34001
+- عبود / العبود / مزرعة السياد / المزرعة السياد | Aaboud / Mazraat Es Siyad | 34.101833, 35.855030 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34002
+- عفص / العفص / غرفين / الغرفين | Aafs jbeil / Ghofrine | 34.158783, 35.668173 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34067
+- عينات / العينات / قرطبون / القرطبون | Aainat / Qartaboun | 34.109635, 35.658927 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34004
+- عاليتا / العاليتا | Aalita | 34.091394, 35.688607 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34005
+- عمشيت / العمشيت | Aamchit | 34.148444, 35.644933 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34006
+- عنَايا / العنَايا / كفر بعال / الكفر بعال | Aannaya / Kfar Baal | 34.117650, 35.751889 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34007
+- عويني / العويني / اهمج / الاهمج | Aaouaini / Ehmej | 34.119472, 35.769697 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34008
+- عاقورة / العاقورة | Aaqoura | 34.121569, 35.903022 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34009
+- عرب اللهيب / العرب اللهيب | Aarab el Lahib / Aarab El-Lahib | 34.151936, 35.894301 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34217
+- عرستا / العرستا | Aarasta | 34.085984, 35.879033 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34010
+- عيون العلاق / العيون العلاق / اللقلوق / لقلوق | Aayoun el Aalaq / Laqlouq | 34.138494, 35.870420 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34011
+- ادونيس / الادونيس | Adonis / Adonis Jbayl | 34.079528, 35.735131 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34012
+- افقا / الافقا | Afqa / Afqa Jbayl | 34.069648, 35.885156 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34013
+- عين بقشقش / العين بقشقش / يانوح / اليانوح | Ain Bqechqoch / Yanouh Jbayl | 34.097112, 35.879230 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34014
+- عين الدير / العين الدير / اهمج / الاهمج | Ain ed Deir / Ehmej | 34.118419, 35.782716 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34015
+- عين الدلبة جبيل / العين الدلبة جبيل | Ain Ed Delbe Jbeil / Aain Ed-Delbeh Jbayl / Aain Ed-Delbe Jbayl | 34.091458, 35.760889 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34016
+- عين الغويبة / العين الغويبة | Ain el Ghouaibe / Aain El-Ghouaybeh / Aain El-Ghouaybe | 34.082267, 35.860078 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34003
+- عين القدح / العين القدح / قهمز / القهمز | Ain el Qadah / Qahmez | 34.055126, 35.802338 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34017
+- عين الصليب / العين الصليب / عاقورة / العاقورة | Ain es Salib / Aaqoura | 34.151036, 35.867542 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34019
+- عين غلبون / العين غلبون / غلبون / الغلبون | Ain Ghalboun / Ghalboun | 34.177370, 35.702828 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34020
+- عين جرين / العين جرين | Ain Jrain / Aain Jrain | 34.086772, 35.762775 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34021
+- عين كفاع / العين كفاع | Ain Kfaa / Aain Kfaa | 34.190633, 35.693344 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34022
+- علمات الشمالية / العلمات الشمالية | Almat ech Chemaliye / Aalmat Ech-Chamliyeh / Aalmat Ech-Chamliye | 34.109842, 35.776956 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34023
+- علمات الجنوبية / العلمات الجنوبية / علمات الشمالية / العلمات الشمالية | Almat Ej Jnoubiye / Aalmat Ech-Chamliyeh / Aalmat Ech-Chamliye | 34.108203, 35.779636 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34024
+- عيدامون / العيدامون / غرفين / الغرفين | Aydamoun / Ghofrine | 34.153371, 35.652562 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34025
+- بعشتا / البعشتا / عمشيت / العمشيت | Baachta / Aamchit | 34.157264, 35.631036 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34026
+- بلحص / البلحص | Balhoss / Boulhos | 34.093808, 35.805828 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34027
+- بربارة / البربارة | Barbara / Berbara Jbayl | 34.193572, 35.647339 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34028
+- بريج / البريج | Barij / Brayj Jbayl | 34.119744, 35.701922 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34029
+- بشلّلي / البشلّلي | Bchelli / Bchille Jbayl | 34.102253, 35.718389 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34030
+- بشتليدا / البشتليدا | Bechtelida / Bichtlida | 34.132467, 35.722669 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34031
+- بحديدات / البحديدات | Behdaidat / Behdaydat | 34.148817, 35.705942 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34032
+- بيت البومة / البيت البومة / حالات / الحالات | Beit El Boume / Halate | 34.091079, 35.654085 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34033
+- بيت حبّاق / البيت حبّاق | Beit Hbaq / Beit Habbaq | 34.164242, 35.707539 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34034
+- بجه / البجه | Bejje / Bejjeh | 34.180175, 35.713558 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34035
+- بخعاز / البخعاز | Bekhaaz | 34.188903, 35.668381 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34036
+- بكونا / البكونا / بلاط / البلاط | Bekouane / Blat Jbeil | 34.115156, 35.671217 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34037
+- بنتاعل / البنتاعل | Bentaael / Bintaael | 34.146075, 35.692119 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34038
+- بركة حجولا / البركة حجولا | Berket Hejoula / Birket Hjoula | 34.138758, 35.731822 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34042
+- بزيون / البزيون | Beziyoun / Bayzoun | 34.098569, 35.753745 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34039
+- بحسيس / البحسيس / قهمز / القهمز | Bhassis / Qahmez | 34.057186, 35.815928 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34040
+- بير الهيت / البير الهيت / زبدين / الزبدين | Bir El Hait / Zibdine Jbayl | 34.089309, 35.722131 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34041
+- بكركز / البكركز / جورة القطين / الجورة القطين | Bkourkaz / Jouret El-Qattine | 34.102472, 35.726420 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34043
+- بلاط / البلاط | Blat / Blat Jbeil | 34.114003, 35.661836 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34044
+- بمهرين / البمهرين | Bmehrine / Bmehrayn | 34.123286, 35.675736 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34045
+- بعتارا / البعتارا / عاقورة / العاقورة | Boaatara / Aaqoura | 34.153856, 35.860356 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34046
+- بقرتا / البقرتا / اهمج / الاهمج | Bqarta / Ehmej | 34.128967, 35.797358 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34047
+- برقتا / البرقتا / قهمز / القهمز | Broqta / Qahmez | 34.068909, 35.788944 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34048
+- شعبيات الفوقا / الشعبيات الفوقا / حالات / الحالات | Chaabiyat el Fawqa / Halate | 34.092407, 35.672061 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34049
+- شلوماس / الشلوماس / طورزيا / الطورزيا | Chaloumas / Tourzaiya | 34.102781, 35.742478 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34050
+- شامات / الشامات | Chamat / Chamate | 34.165331, 35.698936 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34051
+- شربين مزرعة السياد / الشربين مزرعة السياد / مزرعة السياد / المزرعة السياد | Charbine Mazraat Es Siyad / Mazraat Es Siyad | 34.118094, 35.858900 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34052
+- شخنايا / الشخنايا / طورزيا / الطورزيا | Chekhnaya / Tourzaiya | 34.113709, 35.765735 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34053
+- شيخان / الشيخان | Chikhane | 34.174642, 35.657961 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34054
+- شموت / الشموت | Chmout | 34.198139, 35.670547 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34055
+- شواتا / الشواتا / لاسا / اللاسا | Chouata / Lassa | 34.070100, 35.854720 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34056
+- دورة إده جبيل / الدورة إده جبيل / إده / الإده | Daouret Edde Jbayl / Eddeh Jbayl / Edde Jbayl | 34.133392, 35.649858 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34057
+- دير القطارة / الدير القطارة / قطارة / القطارة | Deir el Qattara / Qottara Jbayl | 34.180346, 35.795626 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34058
+- دير مار مارون / الدير مار مارون / كفر بعال / الكفر بعال | Deir Mar Maroun / Kfar Baal | 34.120984, 35.753254 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34059
+- دير مار سركيس / الدير مار سركيس | Deir Mar Sarkis / Mar Sarkis | 34.095816, 35.856792 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34060
+- دملصا / الدملصا / كفر مسحون / الكفر مسحون | Dmalsa / Kfar Mashoun | 34.150289, 35.679981 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34061
+- دوار بو شاهين / الدوار بو شاهين / عاقورة / العاقورة | Douar Bou chahine / Aaqoura | 34.127950, 35.925522 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34062
+- الدوير / دوير / حالات / الحالات | Doueir / Halate | 34.095268, 35.657257 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34063
+- درجه / الدرجه / بشلّلي / البشلّلي | Ed Darje / Bchille Jbayl | 34.105675, 35.710971 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34064
+- إده / الإده | Edde / Eddeh Jbayl / Edde Jbayl | 34.139811, 35.663450 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34065
+- اهمج / الاهمج | Ehmej | 34.121781, 35.783992 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34066
+- العمبرا / عمبرا / حالات / الحالات | El Aambra / Halate | 34.082142, 35.661623 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34068
+- عريش / العريش / عاقورة / العاقورة | El Aarich / Aaqoura | 34.154873, 35.877354 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34069
+- برانية / البرانية / عمشيت / العمشيت | El Barraniye / Aamchit | 34.144899, 35.654562 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34070
+- بحيري / البحيري / فتري / الفتري | El Bhayri / Fatre | 34.083537, 35.702789 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34071
+- البياضة جبيل / بياضة جبيل / بلاط / البلاط | El Biyade / Blat Jbeil | 34.116308, 35.669584 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34072
+- برج / البرج / اهمج / الاهمج | El Borj / Ehmej | 34.140685, 35.855233 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34073
+- بستان يانوح / البستان يانوح / يانوح / اليانوح | El Boustane / Yanouh Jbayl | 34.103438, 35.887968 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34074
+- حصون / الحصون | El Houssoun / Hsoun | 34.092825, 35.735522 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34077
+- الحريفات / حريفات / مشمش جبيل / المشمش جبيل | El Hraifat / Michmich Jbayl | 34.143013, 35.762692 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34078
+- مرج لاسا / المرج لاسا / لاسا / اللاسا | El Marj Lassa / Lassa | 34.080216, 35.854769 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34080
+- مطله جبيل / المطله جبيل / كفر بعال / الكفر بعال | El Mtolle / Kfar Baal | 34.108872, 35.748398 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34082
+- عوينات / العوينات / فتري / الفتري | El Owaynate / Fatre | 34.085775, 35.718989 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34083
+- حرف قرطبون / الحرف قرطبون / قرطبون / القرطبون | El-Harf / Qartaboun | 34.108142, 35.661852 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34076
+- ارنايا / الارنايا / بشلّلي / البشلّلي | Ernaya / Bchille Jbayl | 34.104014, 35.709992 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34186
+- سقي / السقي / فرحت / الفرحت | Es Saqi / Ferhet | 34.103763, 35.756523 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34085
+- سار / السار / نهر ابراهيم / النهر ابراهيم | Es Sare / Nahr Ibrahim | 34.071067, 35.645294 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34086
+- فتري / الفتري | Fatre | 34.086886, 35.708664 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34087
+- فرحت / الفرحت | Ferhet | 34.100822, 35.761386 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34088
+- فغال / الفغال | Fghal | 34.207930, 35.676067 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34089
+- الفيدار / فيدار / حالات / الحالات | Fidar / Halate | 34.097505, 35.650744 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34090
+- فدار الفوقا / الفدار الفوقا / بشتليدا / البشتليدا | Fidar el Faouqa / Bichtlida | 34.132444, 35.702208 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34091
+- فدار التحتا / الفدار التحتا / بنتاعل / البنتاعل | Fidar Et Tahta / Bintaael | 34.132828, 35.690986 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34092
+- فرات / الفرات | Frat | 34.087217, 35.788461 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34093
+- غابات / الغابات | Ghabate / Ghabat | 34.082450, 35.872958 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34094
+- غبالين / الغبالين / عين كفاع / العين كفاع | Ghabline / Aain Kfaa | 34.184208, 35.691083 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34095
+- غلبون / الغلبون | Ghalboun | 34.175244, 35.701024 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34096
+- غرفين / الغرفين | Gharfine / Ghofrine | 34.152503, 35.664436 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34097
+- غرزوز / الغرزوز | Gharzouz | 34.183861, 35.667853 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34098
+- حبوب / الحبوب | Habboub / Hboub | 34.131819, 35.668928 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34099
+- هابيل / الهابيل | Habil | 34.149109, 35.738145 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34100
+- حالات / الحالات | Halat / Halate | 34.082904, 35.652686 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34101
+- حقل / الحقل | Haqel | 34.171019, 35.748111 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34102
+- حقلة التينة / الحقلة التينة / زبدين / الزبدين | Haqlet et Tine / Zibdine Jbayl | 34.097617, 35.697986 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34103
+- حارة / الحارة / شامات / الشامات | Hara Jbeil / Chamate | 34.167472, 35.700521 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34075
+- هرشا / الهرشا / بجه / البجه | Harsha / Bejjeh / Bejje | 34.178783, 35.722220 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34104
+- حي العربي / الحي العربي / عمشيت / العمشيت | Hay El Aarbe / Aamchit | 34.141908, 35.642772 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34105
+- حي البعلبكية / الحي البعلبكية / حالات / الحالات | Hay El Baalbakiye / Halate | 34.087206, 35.649894 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34106
+- حبالين / الحبالين | Hbalin / Hbaline | 34.159675, 35.684339 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34107
+- هدينة / الهدينة | Hedayne / Hdeine | 34.090947, 35.866142 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34108
+- حلوة / الحلوة / المنصف / منصف | Heloue / Mounsef | 34.178184, 35.632056 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34109
+- حمى الرهبان / الحمى الرهبان | Hima Er Rehbane / Hema Er-Rehban | 34.146870, 35.860962 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34219
+- حمى مار مارون عنَايا / الحمى مار مارون عنَايا | Hima Mar Maroun Aannaya / Hema Mar Maroun Aannaya | 34.133830, 35.848875 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34218
+- حجولا / الحجولا | Hjoula | 34.132315, 35.745147 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34110
+- حصن العر / الحصن العر / بركة حجولا / البركة حجولا | Hosn Aar / Birket Hjoula | 34.146106, 35.729817 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34111
+- حصنا / الحصنا | Hosna / Aalmat Ej-Jnoubiyeh / Aalmat Ej-Jnoubiye | 34.103180, 35.774122 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34112
+- حصرايل / الحصرايل | Hosrayel / Hasrayel | 34.158592, 35.655389 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34113
+- حوراتا / الحوراتا / بلاط / البلاط | Hourata / Blat Jbeil | 34.117892, 35.667329 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34114
+- حرازمين / الحرازمين / اهمج / الاهمج | Hrazmin / Ehmej | 34.125239, 35.794033 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34115
+- حصارات / الحصارات | Hsarat | 34.168099, 35.686383 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34116
+- جاج / الجاج | Jaj | 34.163205, 35.806045 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34118
+- جنة / الجنة | Janne / Janneh | 34.080931, 35.828542 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34119
+- جبيل / الجبيل | Jbail / Jbayl | 34.120422, 35.647114 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34120
+- جدايل / الجدايل | Jdayel / Jeoddayel Jbayl | 34.164592, 35.650486 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34121
+- جونجل / الجونجل / حبوب / الحبوب | Jengel / Hboub | 34.124978, 35.686897 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34122
+- جليسه / الجليسه | Jlaisse / Jlisseh / Jlisse | 34.115894, 35.690692 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34123
+- جورة القطين / الجورة القطين | Jouret El Qattine / Jouret El-Qattine | 34.105489, 35.724356 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34124
+- جربتا جبيل / الجربتا جبيل / بركة حجولا / البركة حجولا | Jrebta Jbeil / Birket Hjoula | 34.140583, 35.719756 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34125
+- كفر / الكفر | Kafr / kafr | 34.152722, 35.697744 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34126
+- كلش / الكلش / راس اسطا / الراس اسطا | Kelesh / Ras Osta | 34.119278, 35.731380 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34127
+- كفر شخي / الكفر شخي / فغال / الفغال | Kfar Chakha / Fghal | 34.206836, 35.656578 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34129
+- كفر شلي / الكفر شلي / ميفوق / الميفوق | Kfar Chilli / Mayfouq | 34.177890, 35.778203 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34130
+- كفر حتى / الكفر حتى / إده / الإده | Kfar Hitta / Eddeh Jbayl / Edde Jbayl | 34.137875, 35.673944 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34131
+- كفر كخلة / الكفر كخلة / عمشيت / العمشيت | Kfar Kahli / Aamchit | 34.141958, 35.652283 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34132
+- كفر كده / الكفر كده | Kfar Kidda / Kfar Kiddeh / Kfar Kidde | 34.200378, 35.654722 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34133
+- كفر مسحون / الكفر مسحون | Kfar Mashoun | 34.145769, 35.670439 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34134
+- كفر قواص / الكفر قواص | Kfar Qaouass / Kfar Qouas | 34.123989, 35.697917 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34135
+- كفر سالا / الكفر سالا / عمشيت / العمشيت | Kfar Sal / Aamchit | 34.137536, 35.650442 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34136
+- كفر شبوح / الكفر شبوح / بشتليدا / البشتليدا | Kfar Shabbouh / Bichtlida | 34.125759, 35.709037 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34137
+- كفرزبونا / الكفرزبونا / بلاط / البلاط | Kfar Zbouna / Blat Jbeil | 34.120039, 35.666443 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34138
+- كفر بعال / الكفر بعال | Kfarbaal / Kfar Baal | 34.106763, 35.737194 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34128
+- كفون / الكفون | Kfoun | 34.155272, 35.704347 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34139
+- خعب / الخعب / حجولا / الحجولا | Khaab / Hjoula | 34.126901, 35.754668 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34140
+- خاعبية / الخاعبية / مشمش جبيل / المشمش جبيل | Khaabiya / Michmich Jbayl | 34.140116, 35.767836 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34141
+- خاربة جبيل / الخاربة جبيل | Kharbe / Kharbet Jbayl | 34.179625, 35.752539 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34142
+- كور الهوا / الكور الهوا / حصرايل / الحصرايل | Kour El Hooua / Hasrayel | 34.168436, 35.664528 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34143
+- اللقلوق / لقلوق | Laqlouq | 34.133994, 35.860239 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34144
+- لاسا / اللاسا | Lassa | 34.074725, 35.858975 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34146
+- لحفد / اللحفد | Lehfed | 34.164394, 35.775513 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34147
+- معاد / المعاد | Maad | 34.195681, 35.682369 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34148
+- معيتيق / المعيتيق / حالات / الحالات | Maaytiq / Halate | 34.099295, 35.655481 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34149
+- محمرة بجّه / المحمرة بجّه / بجه / البجه | Mahmarat Bejje / Bejjeh / Bejje | 34.175972, 35.727217 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34150
+- ميفوق / الميفوق | Maifouq / Mayfouq | 34.181628, 35.773753 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34151
+- المجدل / مجدل | Majdel / Majdel El-Aqoura | 34.106428, 35.897658 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34152
+- ملحون / الملحون / بنتاعل / البنتاعل | Malhoun / Bintaael | 34.143952, 35.700172 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34153
+- مار مقانة / المار مقانة / كفر بعال / الكفر بعال | Mar Meqna / Kfar Baal | 34.112192, 35.748228 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34154
+- مربعه / المربعه / كفر / الكفر | Marbaa / kafr | 34.150397, 35.696294 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34155
+- مرج مختارة / المرج مختارة / مزرعة السياد / المزرعة السياد | Marj Mokhtara / Mazraat Es Siyad | 34.121367, 35.860297 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34156
+- مزرعة لاسا / المزرعة لاسا / لاسا / اللاسا | Mazraa Lassa / Lassa | 34.063180, 35.848638 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34081
+- مزرعة الجميل / المزرعة الجميل / كفر مسحون / الكفر مسحون | Mazraat ej Jmaiyel / Kfar Mashoun | 34.140869, 35.681475 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34158
+- مزرعة الحاج خليل / المزرعة الحاج خليل / شامات / الشامات | Mazraat el Hajj Khalil / Chamate | 34.167523, 35.706599 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34159
+- مزرعة المعادن / المزرعة المعادن | Mazraat El Maadene / Mazraat El-Maaden | 34.118055, 35.793568 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34079
+- مزرعة السياد / المزرعة السياد | Mazraat Es Siyad | 34.105619, 35.861083 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34160
+- مداميت / المداميت / بلاط / البلاط | Mdamit / Blat Jbeil | 34.106328, 35.684125 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34161
+- مشان / المشان | Mechane / Mchaneh / Mchane | 34.084717, 35.755736 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34162
+- مشحلان / المشحلان / بنتاعل / البنتاعل | Mechhellene / Bintaael | 34.143019, 35.684058 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34163
+- مشمش جبيل / المشمش جبيل | MechMech Jbeil / Michmich Jbayl | 34.146474, 35.779888 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34164
+- مفتاح السلم / المفتاح السلم / زبدين / الزبدين | Meftah es Sellom / Zibdine Jbayl | 34.096380, 35.706950 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34165
+- مستيتا / المستيتا | Mestita / Mastita | 34.105975, 35.656853 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34157
+- مغيره / المغيره | Mghaira / Mghayreh Jbeil / Mghayre Jbeil | 34.097842, 35.871044 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34167
+- منيطرة / المنيطرة / المجدل / مجدل | Mnaitra / Majdel El-Aqoura | 34.073406, 35.889187 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34168
+- المنصف / منصف | Monsef / Mounsef | 34.178075, 35.649442 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34169
+- مفتاح المير / المفتاح المير / حالات / الحالات | Mouftah el Mir / Halate | 34.083929, 35.668149 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34170
+- مخاضة / المخاضة / اهمج / الاهمج | Moukhada / Ehmej | 34.132894, 35.843817 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34171
+- المزاريب / مزاريب / عرستا / العرستا | Mzarib / Aarasta | 34.076415, 35.880313 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34172
+- نبع طورزيا / النبع طورزيا / علمات الشمالية / العلمات الشمالية | Nabaa Tourzaiya / Aalmat Ech-Chamliyeh / Aalmat Ech-Chamliye | 34.111069, 35.772425 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34173
+- نهر ابراهيم / النهر ابراهيم | Nahrh Ibrahim / Nahr Ibrahim | 34.064689, 35.647411 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34174
+- نقور / النقور / حالات / الحالات | Naqour / Halate | 34.087072, 35.662564 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34084
+- وطى البان / الوطى البان / بلاط / البلاط | Ouata El Bane / Blat Jbeil | 34.109378, 35.683658 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34176
+- وطى البرج / الوطى البرج / بربارة / البربارة | Ouata el bourj / Berbara Jbayl | 34.192955, 35.634603 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34175
+- وطى الخربة / الوطى الخربة / قهمز / القهمز | Ouata el Khirbe / Qahmez | 34.065155, 35.832761 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34177
+- قرطبا / القرطبا | Qartaba | 34.093447, 35.849808 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34178
+- قرطبون / القرطبون | Qartaboun | 34.110989, 35.652642 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34179
+- القص / قص / ادونيس / الادونيس | Qass / Adonis Jbayl | 34.086138, 35.726422 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34180
+- القاطعة / قاطعة / عمشيت / العمشيت | Qateaa / Aamchit | 34.148758, 35.652794 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34181
+- قطارة / القطارة | Qattara / Qottara Jbayl | 34.183600, 35.786161 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34182
+- قهمز / القهمز | Qehmez / Qahmez | 34.065886, 35.802208 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34183
+- قرقريا / القرقريا | Qerqraiya / Qorqraiya | 34.074051, 35.816086 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34184
+- قرياقس / القرياقس / هدينة / الهدينة | Qeryaqous / Hdeine | 34.093512, 35.870096 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34185
+- رامية الحصون / الرامية الحصون / حصون / الحصون | Ramiet el Hsoun / Hsoun | 34.088002, 35.737385 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34187
+- الراموط / راموط | Ramout | 34.167054, 35.711450 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34188
+- راس اسطا / الراس اسطا | Ras Osta | 34.114925, 35.722356 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34189
+- ريحانة / الريحانة | Rihani / Rihanet Jbayl | 34.164836, 35.639972 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34190
+- رويس / الرويس / غابات / الغابات | Rouaiss / Ghabat | 34.079278, 35.870795 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34018
+- سقي لاسا / السقي لاسا / لاسا / اللاسا | Saqi Lassa / Lassa | 34.077246, 35.848563 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34191
+- سقي رشميا / السقي رشميا | Saqi Rechmaiya / Saqi Richmaya | 34.160403, 35.788306 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34192
+- ساقية الدلب / الساقية الدلب / يانوح / اليانوح | Saqiet ed Delb / Yanouh Jbayl | 34.104824, 35.889602 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34193
+- ساقية الخيط / الساقية الخيط | Saqiet el Khait / Saqiet El-Khayt | 34.161222, 35.713758 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34194
+- سرعيتا / السرعيتا | Sariita / Seraaiita | 34.082976, 35.864462 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34195
+- سبايل / السبايل / خاربة جبيل / الخاربة جبيل | Sbail / Kharbet Jbayl | 34.176656, 35.741972 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34196
+- سربين / السربين | Sebrine | 34.110994, 35.709497 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34197
+- سرغل / السرغل / تدمر / التدمر | Serghol / Tadmor | 34.105033, 35.867562 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34117
+- سنور / السنور / ادونيس / الادونيس | Sinnawr / Adonis Jbayl | 34.079307, 35.730011 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34198
+- سيران / السيران / حالات / الحالات | Sirine / Halate | 34.099463, 35.659894 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34199
+- صلايب غلبون / الصلايب غلبون / غلبون / الغلبون | Slaiyeb Ghalboun / Ghalboun | 34.177609, 35.693976 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34200
+- صوانة / الصوانة | Souane / Souanet Jbayl | 34.093636, 35.774150 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34201
+- سوق الفارة / السوق الفارة / جليسه / الجليسه | Souq el Firi / Jlisseh / Jlisse | 34.113063, 35.694741 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34202
+- تحت القلعة / التحت القلعة / عاقورة / العاقورة | Taht el Qalaa / Aaqoura | 34.107180, 35.892724 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34203
+- تلبيتا / التلبيتا / مشمش جبيل / المشمش جبيل | Talbita / Michmich Jbayl | 34.135563, 35.770821 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34204
+- ترتج / الترتج | Tartij | 34.183056, 35.823375 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34205
+- تدمر / التدمر | Tedmor / Tadmor | 34.108466, 35.869991 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34206
+- ترويل / الترويل / عمشيت / العمشيت | Terouil / Aamchit | 34.151858, 35.631097 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34207
+- طورزيا / الطورزيا | Tourzaiya | 34.108763, 35.757679 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34208
+- وادي الكلب / الوادي الكلب / حجولا / الحجولا | Wadi el Kalb / Hjoula | 34.140017, 35.743223 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34209
+- يانوح / اليانوح | Yanouh / Yanouh Jbayl | 34.097767, 35.883770 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34210
+- زعيبر / الزعيبر / بيت حبّاق / البيت حبّاق | Zaayber / Beit Habbaq | 34.163159, 35.701880 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34211
+- زبدين / الزبدين | Zebdine / Zibdine Jbayl | 34.095851, 35.716441 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34212
+- زلحمايا / الزلحمايا / حالات / الحالات | Zelhmaya / Halate | 34.078628, 35.660592 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34213
+- زمار / الزمار / راس اسطا / الراس اسطا | Zmar / Ras Osta | 34.122439, 35.719019 | Jbeil / جبيل | Mount Lebanon / جبل لبنان | LBN34214
+- عبري / العبري / شوان / الشوان | Aabri / Chouane | 34.076025, 35.783246 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35001
+- عشقوت / العشقوت | Aachqout | 33.989536, 35.704712 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35002
+- عفص كسروان / العفص كسروان / دلبتا / الدلبتا | Aafs kesrwane / Dlebta | 34.013797, 35.679289 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35003
+- عجلتون / العجلتون | Aajaltoun | 33.965903, 35.679883 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35004
+- عربة غوسطا / العربة غوسطا / غوسطا / الغوسطا | Aarabe Ghosta / Ghosta | 33.994714, 35.669958 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35005
+- عرمون كسروان / العرمون كسروان | Aaramoun Kesrwane / Aaramoun Kesrouane | 34.020097, 35.700786 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35006
+- عيون السيمان / العيون السيمان / كفر دبيان / الكفر دبيان | Aayoun es Simane / Kfar Dibiane | 33.994353, 35.836103 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35007
+- عزرانة / العزرانة / غبالة / الغبالة | Aazrane / Ghbaleh Kesrouane / Ghbale Kesrouane | 34.056842, 35.719603 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35008
+- أدونيس كسروان / الأدونيس كسروان / ذوق مصبح / الذوق مصبح | Adonis Kesserwan / Zouk Mousbeh | 33.962356, 35.610311 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35010
+- إغبة / الإغبة | Aghbe / Ighbeh / Ighbe | 34.008878, 35.706011 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35011
+- عين ابعل / العين ابعل / غينة / الغينة | Ain Abaal / Ghineh / Ghine | 34.040189, 35.714030 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35012
+- عين الدلبة / العين الدلبة | Ain Ed Delbe / Aain Ed-Delbeh Kesrouane / Aain Ed-Delbe Kesrouane | 34.029466, 35.765827 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35013
+- عين الجرن / العين الجرن / وطى الجوز / الوطى الجوز | Ain Ej Jorn / Ouata El-Jaouz | 34.010874, 35.756048 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35014
+- عين الريحان / العين الريحان | Ain Er Rihane / Aain Er-Rihane | 33.957986, 35.644403 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35015
+- عين التنور / العين التنور / ميروبا / الميروبا | Ain Et Tannour / Mayrouba | 34.019844, 35.776978 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35016
+- عين جويا / العين جويا / غبالة / الغبالة | Ain Jouaiya / Ghbaleh Kesrouane / Ghbale Kesrouane | 34.047017, 35.724886 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35017
+- عينطورة / العينطورة | Aintoura / Aintoura Kesrouane | 33.958922, 35.633978 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35018
+- عين الصفرا / العين الصفرا / صفرا كسروان / الصفرا كسروان | Ayn Es Safra / Safra Kesrouane | 34.042681, 35.629710 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35065
+- بحارة / البحارة / نهر الدهب / النهر الدهب | Bahhara / Nahr Ed-Dahab | 34.052560, 35.732608 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35019
+- بلونة / البلونة | Balloune | 33.948768, 35.672240 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35020
+- بطحا / البطحا | Batha | 33.989728, 35.661492 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35021
+- بيادر فتقا / البيادر فتقا / فتقا / الفتقا | Bayader Fatqa / Bourj El-Ftouh | 34.036375, 35.670483 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35022
+- بيت عيد / البيت عيد / عشقوت / العشقوت | Beit Eid / Aachqout | 33.990037, 35.694197 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35023
+- بيت كريدي / البيت كريدي / عين الريحان / العين الريحان | Beit El Kreidi / Aain Er-Rihane | 33.961242, 35.646442 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35024
+- بيت خشبو / البيت خشبو / ذوق مكايل / الذوق مكايل | Beit Khachbou / Zouk Mkayel | 33.963343, 35.628496 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35025
+- بقعاتة عشقوت / البقعاتة عشقوت | Beqaatet Aachqout / Beqaata Aachqout | 34.002630, 35.726958 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35026
+- بقعاتة كنعان / البقعاتة كنعان | Biqaatet Kannane / Beqaata Kanaan | 33.964868, 35.763300 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35027
+- بزحل / البزحل | Bizhel | 34.079466, 35.696837 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35028
+- بكركي / البكركي / جونيه / الجونيه | Bkirke / Jounie Ghadir | 33.967869, 35.632883 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35029
+- بلاط كفر ذبيان / البلاط كفر ذبيان / كفر دبيان / الكفر دبيان | Blat Mazraat Kfar Dibiane / Kfar Dibiane | 33.985426, 35.756349 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35030
+- بوار / البوار | Bouar | 34.045719, 35.631242 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35031
+- بقعتوتا / البقعتوتا | Bqaatouta | 33.972108, 35.770751 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35032
+- بقاق الدين / البقاق الدين | Bqaq Ed Dine / Bqaq Ed-Dine | 34.055628, 35.651450 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35033
+- برمانا كفر ذبيان / البرمانا كفر ذبيان / كفر دبيان / الكفر دبيان | Broummana Kfar Dibian / Kfar Dibiane | 33.993118, 35.791316 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35034
+- بزمار / البزمار | Bzoummar | 33.988211, 35.682675 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35035
+- شعب / الشعب / بوار / البوار | Chaab / Bouar | 34.045769, 35.649408 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35036
+- شحتول / الشحتول | Chahtoul | 34.032519, 35.719597 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35037
+- شحارة / الشحارة / قليعات كسروان / القليعات كسروان | Chehhara / Qleiaat Kesrouane | 33.968576, 35.717354 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35057
+- شننعير / الشننعير | Chnanaair | 34.007022, 35.669189 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35038
+- شويا يحشوش / الشويا يحشوش / يحشوش / اليحشوش | Chouaya / yahchouch | 34.065987, 35.722682 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35039
+- شوان / الشوان | Chouene / Chouane | 34.077552, 35.771440 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35040
+- يسوع الملك / اليسوع الملك / ذوق مصبح / الذوق مصبح | Christ Roi / Zouk Mousbeh | 33.956387, 35.603084 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35041
+- دعسه / الدعسه / الكفور / كفور | Daasse / Kfour Kesrouane | 34.037503, 35.680636 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35042
+- ضهر بدريس / الضهر بدريس / نمورة / النمورة | Dahr Badris / Nammoura Kesrouane | 34.052600, 35.662269 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35043
+- ضهر القطين / الضهر القطين / فاريا / الفاريا | Dahr el Qattine / Faraya | 34.015992, 35.803933 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35044
+- درعون / الدرعون | Daraaoun | 33.976795, 35.658019 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35045
+- داريا كسروان / الداريا كسروان | Darayia Kesrwane / Daraiya Kesrouane | 33.955172, 35.698260 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35046
+- دير سيدة الحقلة / الدير سيدة الحقلة / دلبتا / الدلبتا | Dayr Saydet el Haqle / Dlebta | 34.011895, 35.693909 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35047
+- دير بقلوش / الدير بقلوش | Deir Baklouche / Deir Baqlouch | 33.991335, 35.658117 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35048
+- دير حراش / الدير حراش / عين الريحان / العين الريحان | Deir Hrach / Aain Er-Rihane | 33.968106, 35.646914 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35049
+- دير نسبيه / الدير نسبيه / غوسطا / الغوسطا | Deir Nisbey / Ghosta | 33.984529, 35.667558 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35051
+- دير رام بو دقن / الدير رام بو دقن / بلونة / البلونة | Deir Ram Bou Daqen / Balloune | 33.953533, 35.667703 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35052
+- دير سيدة اللويزة / الدير سيدة اللويزة / ذوق مصبح / الذوق مصبح | Deir saydet Louaize / Zouk Mousbeh | 33.953371, 35.610848 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35050
+- دير زرعيا / الدير زرعيا | Deir Ziraaya / Kfar Tay Kesrouane | 33.963072, 35.746978 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35053
+- دلبتا / الدلبتا | Delbta / Dlebta | 34.007983, 35.688061 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35054
+- درعليه / الدرعليه / فاريا / الفاريا | Deraali / Faraya | 34.012326, 35.816306 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35055
+- دقارين / الدقارين / صفرا كسروان / الصفرا كسروان | Dqarine / Safra Kesrouane | 34.035344, 35.629720 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35056
+- شقيف بقعتوتا / الشقيف بقعتوتا / بقعتوتا / البقعتوتا | Ech Chqif Bqaatouta / Bqaatouta | 33.973450, 35.784399 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35058
+- الضهر / ضهر / الكفور / كفور | Ed Dahr / Kfour Kesrouane | 34.027739, 35.690550 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35059
+- ضهر غبالة / الضهر غبالة / غبالة / الغبالة | Ed Dahr Ghbale / Ghbaleh Kesrouane / Ghbale Kesrouane | 34.056416, 35.723592 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35060
+- دورة سهيلة / الدورة سهيلة / سهيلة / السهيلة | Ed Daoura Shaile / Shayleh Kesrouane / Shayle Kesrouane | 33.960571, 35.660010 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35061
+- أدما والدفنه / الأدما والدفنه | Edma et Dafne / Adma Oua Dafine | 34.021950, 35.642758 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35009
+- جعايل غبالة / الجعايل غبالة / غبالة / الغبالة | Ej Jaayel / Ghbaleh Kesrouane / Ghbale Kesrouane | 34.054529, 35.730667 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35062
+- عقيبة / العقيبة | El Aaqaybe Kesrouane / Aaqaibeh Kesrouane / Aaqaibe Kesrouane | 34.057548, 35.642243 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35063
+- عذره والعذر / العذره والعذر | El Aazra et el Aazr / Aazra ouel Aazr | 34.063064, 35.703000 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35064
+- غوابي / الغوابي / ميروبا / الميروبا | El Ghouabi / Mayrouba | 34.052310, 35.787627 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35066
+- حارة ميروبا / الحارة ميروبا / ميروبا / الميروبا | El Hara Mairouba / Mayrouba | 34.011996, 35.783044 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35067
+- خرايب / الخرايب / مرادية / المرادية | El Kharayeb / Mradiyeh / Mradiye | 34.074940, 35.702472 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35068
+- الخرايب دلبتا / خرايب دلبتا / دلبتا / الدلبتا | El Kharayeb Dlebta / Dlebta | 34.010375, 35.689403 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35069
+- معادن / المعادن / يحشوش / اليحشوش | El Maaden / yahchouch | 34.059369, 35.737824 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35070
+- مرج / المرج / زعيتره / الزعيتره | El Marji / Zaaitreh / Zaaitre | 34.067786, 35.701524 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35071
+- مصيف / المصيف / بلونة / البلونة | El Massiaf / Balloune | 33.954966, 35.672578 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35072
+- قشا / القشا / حراجل / الحراجل | El Qacha / Hrajel | 34.014126, 35.789403 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35073
+- قرقوف / القرقوف / فاريا / الفاريا | El Qarqouf / Faraya | 34.013509, 35.805458 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35074
+- صالحية بزحل / الصالحية بزحل / بزحل / البزحل | Es Salhiye Bezhel / Bizhel | 34.076435, 35.711853 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35075
+- شوم كفر ذبيان / الشوم كفر ذبيان / كفر دبيان / الكفر دبيان | Es Shoum Kfar Debiane / Kfar Dibiane | 33.988032, 35.786183 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35076
+- السلايخ / سلايخ / حراجل / الحراجل | Es Slayekh / Hrajel | 34.019096, 35.784159 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35077
+- سوحوم الغينة / السوحوم الغينة / غينة / الغينة | Es Souhoum / Ghineh / Ghine | 34.039229, 35.703806 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35078
+- الشاحوط / شاحوط / دلبتا / الدلبتا | Esh Shahoute / Dlebta | 34.007283, 35.691376 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35079
+- التروع / تروع / دلبتا / الدلبتا | Et Tarouaa / Dlebta | 34.010024, 35.692219 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35080
+- زعيترية / الزعيترية / غزير / الغزير | Ez Zaaytriye / Ghazir | 34.021939, 35.661903 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35081
+- فيطرون / الفيطرون | Faitroun / Faytroun | 33.988321, 35.727739 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35082
+- فنيوان / الفنيوان / المعيصرة / معيصرة | Fanyoun / Maaysra Kesrouane | 34.065647, 35.670558 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35083
+- فقرا / الفقرا / كفر دبيان / الكفر دبيان | Faqra / Kfar Dibiane | 33.998275, 35.806836 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35084
+- فاريا / الفاريا | Faraiya / Faraya | 34.016121, 35.819339 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35085
+- فتقا / الفتقا | Fatqa / Bourj El-Ftouh | 34.033303, 35.664456 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35086
+- فتاح الشوحا / الفتاح الشوحا / غينة / الغينة | Ftah Ech Chouha / Ghineh / Ghine | 34.043408, 35.707036 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35087
+- فتاحات جورة الترمس / الفتاحات جورة الترمس / جورة الترمس / الجورة الترمس | Ftahate / Jouret E-Tourmos | 34.045069, 35.714930 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35088
+- غادير جونيه / الغادير جونيه / جونيه / الجونيه | Ghadir jounieh / Jounie Ghadir | 33.978631, 35.635997 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35089
+- غدراس / الغدراس | Ghadras / Ghidras | 34.044319, 35.678169 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35090
+- غزير / الغزير | Ghazir | 34.018722, 35.668961 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35091
+- غبالة / الغبالة | Ghbale / Ghbaleh Kesrouane / Ghbale Kesrouane | 34.053453, 35.722550 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35092
+- غينة / الغينة | Ghine / Ghineh | 34.038531, 35.708492 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35093
+- غيشرايه / الغيشرايه / يحشوش / اليحشوش | Ghoshraiya / yahchouch | 34.073054, 35.726668 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35094
+- غوسطا / الغوسطا | Ghosta | 33.988381, 35.671303 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35095
+- حقل الريس / الحقل الريس / غبالة / الغبالة | Hakl Er Raiyess / Ghbaleh Kesrouane / Ghbale Kesrouane | 34.059441, 35.728717 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35096
+- حماسيات / الحماسيات / بقعاتة عشقوت / البقعاتة عشقوت | Hamassiyat / Beqaata Aachqout | 34.008841, 35.728226 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35097
+- حارة المير ذوق مكايل / الحارة المير ذوق مكايل / ذوق مكايل / الذوق مكايل | Haret El Mir Zouk Mkayel / Zouk Mkayel | 33.967800, 35.614335 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35098
+- حارة حلان / الحارة حلان / حصين / الحصين | Haret Halane / Hsayn | 34.052444, 35.705364 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35099
+- حارة صخر / الحارة صخر | Haret Sakher / Jounie Haret Sakhr | 33.988931, 35.642928 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35100
+- هرهريا / الهرهريا | Harharaya | 34.024158, 35.694710 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35183
+- حريقة / الحريقة / عجلتون / العجلتون | Hariqa / Aajaltoun | 33.959653, 35.685447 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35101
+- حريق شحتول / الحريق شحتول / شحتول / الشحتول | Hariqa Chahtoul / Chahtoul | 34.038588, 35.718389 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35102
+- حريصا / الحريصا | Harissa / Harissa Kesrouane | 33.981663, 35.651375 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35103
+- حياطة / الحياطة | Hayata | 34.025099, 35.717670 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35104
+- حلان / الحلان / غدراس / الغدراس | Hilane / Ghidras | 34.054836, 35.702011 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35105
+- حراجل / الحراجل | Hrajel | 34.017308, 35.792537 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35107
+- حصين / الحصين | Hsayn | 34.049108, 35.711429 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35106
+- جديدة غزير / الجديدة غزير | Jdaidet Ghazir | 34.022260, 35.692070 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35108
+- جعيتا / الجعيتا | Jitta / Jaaita | 33.953525, 35.642547 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35109
+- جوار البواشق / الجوار البواشق / عشقوت / العشقوت | Jouar El Baouechiq / Aachqout | 33.997319, 35.699490 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35110
+- جوار الحشيش شحتول / الجوار الحشيش شحتول / شحتول / الشحتول | Jouar El Hachich chahtoul / Chahtoul | 34.033119, 35.730386 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35115
+- جونيه / الجونيه | Jounieh / Jounie Ghadir | 33.982310, 35.638183 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35111
+- جونيه كسليك / الجونيه كسليك / صربا / الصربا | Jounieh Kaslik / Jounieh Sarba / Jounie Sarba | 33.983458, 35.620669 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35112
+- جورة بدران / الجورة بدران | Jouret Bedrane | 34.062247, 35.711881 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35113
+- جورة الدردور / الجورة الدردور / كفر دبيان / الكفر دبيان | Jouret Ed Dardour / Kfar Dibiane | 33.989377, 35.777238 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35114
+- جورة الترمس / الجورة الترمس | Jouret Et Tormoss / Jouret E-Tourmos | 34.044619, 35.719044 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35116
+- جورة مهاد / الجورة مهاد | Jouret Mghad / Jouret Mhad | 34.042192, 35.733450 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35117
+- كفرحباب / الكفرحباب / غزير / الغزير | Kfar Hbab / Ghazir | 34.011558, 35.660100 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35118
+- كفر جريف / الكفر جريف / نمورة / النمورة | Kfar Jrif / Nammoura Kesrouane | 34.051283, 35.667092 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35119
+- كفر دبيان / الكفر دبيان | Kfardibiane / Kfar Dibiane | 33.982761, 35.762203 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35132
+- كفر شيحام / الكفر شيحام / عقيبة / العقيبة | Kfarshihham / Aaqaibeh Kesrouane / Aaqaibe Kesrouane | 34.053017, 35.649397 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35120
+- كفر ياسين / الكفر ياسين | Kfaryassine / Kfar Yassine | 34.025008, 35.633908 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35121
+- الكفور / كفور | Kfour / Kfour Kesrouane | 34.031432, 35.693641 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35122
+- خلال / الخلال / زيتون / الزيتون | Khalal / Zaitoun | 34.064136, 35.692514 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35123
+- خضيره / الخضيره / بزحل / البزحل | Khdayra / Bizhel | 34.083103, 35.694128 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35124
+- كساير / الكساير / دلبتا / الدلبتا | Ksayer / Dlebta | 34.006211, 35.681544 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35125
+- معاملتين / المعاملتين / غزير / الغزير | Maamelteine / Ghazir | 34.007911, 35.644842 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35126
+- معراب / المعراب | Maarab | 33.999538, 35.679364 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35127
+- المعيصرة / معيصرة | Maaysra / Maaysra Kesrouane | 34.071044, 35.685239 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35128
+- ميروبا / الميروبا | Mairouba / Mayrouba | 34.014387, 35.773502 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35129
+- مار نهرا / المار نهرا / فتقا / الفتقا | Mar Nouhra / Bourj El-Ftouh | 34.035494, 35.677111 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35130
+- مشحات / المشحات / غبالة / الغبالة | Mashhat / Ghbaleh Kesrouane / Ghbale Kesrouane | 34.050653, 35.724314 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35131
+- مزرعة الراس / المزرعة الراس | Mazzarat Er Ras / Mazraat Er-Ras | 33.951099, 35.630805 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35133
+- مشاع الفتوح / المشاع الفتوح | Mchaa El Ftouh | 34.033201, 35.902905 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35182
+- مشاع فاريا / المشاع فاريا | Mchaa Faraya | 34.034093, 35.853531 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35181
+- مشاع كفر ذبيان / المشاع كفر ذبيان | Mchaa Kfar Dibian / Mchaa Kfar Dibiane | 33.982042, 35.875393 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35180
+- مشاته / المشاته / نهر الدهب / النهر الدهب | Mchati / Nahr Ed-Dahab | 34.050345, 35.760655 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35134
+- محقان المظلوم / المحقان المظلوم / وطى الجوز / الوطى الجوز | Mehqane el Mazloum / Ouata El-Jaouz | 34.017856, 35.750699 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35135
+- المغاير / مغاير | Mghayer | 34.044461, 35.770825 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35136
+- مرادية / المرادية | Mradiye / Mradiyeh | 34.072175, 35.706824 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35137
+- مراح المير / المراح المير | Mrah El Mir / Mazraat Mrah El-Mir | 33.963386, 35.700150 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35138
+- مريجة كسروان / المريجة كسروان / قليعات كسروان / القليعات كسروان | Mreijet Kesserwan / Qleiaat Kesrouane | 33.969325, 35.710254 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35139
+- نبع المغارة / النبع المغارة / حراجل / الحراجل | Nabaa el Mghara / Hrajel | 34.012518, 35.798812 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35140
+- نهر الدهب / النهر الدهب | Nahr Ed Dahab / Nahr Ed-Dahab | 34.047458, 35.741639 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35141
+- نهر الحصين / النهر الحصين / غبالة / الغبالة | Nahr El Hussein / Ghbaleh Kesrouane / Ghbale Kesrouane | 34.054942, 35.711117 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35142
+- نهر الكلب / النهر الكلب / ذوق مصبح / الذوق مصبح | Nahr el Kalb / Zouk Mousbeh | 33.957290, 35.598825 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35143
+- النموره / نموره / عجلتون / العجلتون | Nammoura / Aajaltoun | 33.958571, 35.677541 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35144
+- نمورة / النمورة | Nmoura / Nammoura Kesrouane | 34.052242, 35.673514 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35145
+- وطى الجوز / الوطى الجوز | Ouata Ej Jaouz / Ouata El-Jaouz | 34.026822, 35.757873 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35146
+- وطى اللوز / الوطى اللوز / بقعاتة عشقوت / البقعاتة عشقوت | Ouata el Laouz / Beqaata Aachqout | 34.013800, 35.743371 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35147
+- وطى نهر الكلب / الوطى نهر الكلب / ذوق مكايل / الذوق مكايل | Ouata Nahr El Kelb / Zouk Mkayel | 33.966264, 35.603203 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35148
+- وطى سلام / الوطى سلام | Ouata Slam / Ouata Sillam | 34.021622, 35.627439 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35149
+- قلعة كفر ذبيان / القلعة كفر ذبيان / كفر دبيان / الكفر دبيان | Qalaa Kfardibiane / Kfar Dibiane | 33.990511, 35.786572 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35150
+- قلعة معراب / القلعة معراب / غوسطا / الغوسطا | Qalaat Maarab / Ghosta | 33.994452, 35.687061 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35151
+- قرقرا / القرقرا / فتقا / الفتقا | Qarqara / Bourj El-Ftouh | 34.038845, 35.667063 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35152
+- القرقوف / قرقوف / بقعاتة عشقوت / البقعاتة عشقوت | Qarqouf / Beqaata Aachqout | 34.004144, 35.725889 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35153
+- قرصة / القرصة / غدراس / الغدراس | Qarsa / Ghidras | 34.047600, 35.686044 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35154
+- القطين / قطين / هرهريا / الهرهريا | Qattine / Harharaya | 34.025854, 35.705880 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35155
+- قليعات كسروان / القليعات كسروان | Qlaiaat / Qleiaat Kesrouane | 33.972228, 35.712797 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35156
+- قميزرة / القميزرة / بوار / البوار | Qmayrze / Bouar | 34.049978, 35.640385 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35157
+- قواله / القواله / زيتون / الزيتون | Qouwale / Zaitoun | 34.063298, 35.654395 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35158
+- رعشين / الرعشين | Raashine / Raachine | 34.012210, 35.719116 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35159
+- ريفون / الريفون | Raifoun / Rayfoun | 33.977346, 35.702879 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35160
+- رامية كفر ياسين / الرامية كفر ياسين / كفر ياسين / الكفر ياسين | Ramiet Kfaryasin / Kfar Yassine | 34.020278, 35.630225 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35161
+- ريحان كسروان / الريحان كسروان / جديدة غزير / الجديدة غزير | Rihane Kesrwane / Jdaidet Ghazir | 34.018419, 35.687685 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35162
+- صفرا كسروان / الصفرا كسروان | Safra kesrwane / Safra Kesrouane | 34.038700, 35.640483 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35163
+- ساحل علما / الساحل علما | Sahel Aalma | 33.993607, 35.654044 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35164
+- دير سيدة بزمار / الدير سيدة بزمار / بزمار / البزمار | Saidet Bzoummar / Bzoummar | 33.984260, 35.681643 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35165
+- صربا / الصربا | Sarba / Jounieh Sarba / Jounie Sarba | 33.975478, 35.621708 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35166
+- سهيلة / السهيلة | Shaile / Shayleh Kesrouane / Shayle Kesrouane | 33.956990, 35.654810 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35167
+- سيرجه / السيرجه / نمورة / النمورة | Sirje / Nammoura Kesrouane | 34.054189, 35.665433 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35168
+- صنوبر يحشوش / الصنوبر يحشوش / يحشوش / اليحشوش | Snoubar / yahchouch | 34.069242, 35.745886 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35169
+- طبرجا / الطبرجا | Tabarja | 34.030493, 35.629049 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35170
+- تلة / التلة / كفر دبيان / الكفر دبيان | Talle / Kfar Dibiane | 33.980061, 35.754269 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35171
+- وطى طبرية / الوطى طبرية / رعشين / الرعشين | Wata Tabriye / Raachine | 34.016139, 35.735757 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35172
+- يحشوش / اليحشوش | Yahchouch / yahchouch | 34.066681, 35.735319 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35173
+- زعيتره / الزعيتره | Zaaitra / Zaaitreh / Zaaitre | 34.070166, 35.695400 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35174
+- زاير / الزاير | Zayer / Kharayeb Nahr Ibrahim | 34.071383, 35.657305 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35175
+- زيتون / الزيتون | Zeitoun / Zaitoun | 34.061792, 35.683172 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35176
+- زليكات / الزليكات / غزير / الغزير | Zleikat / Ghazir | 34.019417, 35.681992 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35177
+- ذوق مصبح / الذوق مصبح | Zouk Mosbeh / Zouk Mousbeh | 33.955744, 35.619106 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35178
+- ذوق مكايل / الذوق مكايل | Zouq Mkayel / Zouk Mkayel | 33.970122, 35.619653 | Kesrwane / كسروان | Mount Lebanon / جبل لبنان | LBN35179

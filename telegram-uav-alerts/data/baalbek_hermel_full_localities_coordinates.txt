@@ -1,0 +1,275 @@
+# RED ALERT LEBANON - Baalbek-Hermel localities coordinates
+# Source: UNHCR Operational Data Portal, LEBANON: Dataset with list of Localities (villages, known places and cities) in Lebanon_v5, published 24 July 2015.
+# Filter: Governorate = Baalbek-El Hermel. Count: 269 localities.
+# Format: Arabic aliases | English aliases | lat, lon | district | governorate | pcode
+# Note: Arabic aliases include official Arabic names plus generated variants with/without leading ال for parser normalization; do not give added ال variant higher score than exact name.
+
+- عدّوس / العدّوس | Aadous | 34.030683, 36.157195 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21173
+- علاق / العلاق / بوداي / البوداي | Aallaq / Bouday | 34.028003, 36.103780 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21001
+- عمشكي / العمشكي | Aamchki | 33.990317, 36.263850 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21009
+- عرسال / العرسال | Aarsal | 34.179236, 36.419592 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21002
+- عيون ارغش / العيون ارغش / نبحا / النبحا | Aayoun Orghoush / Nabha Ed-Damdoum | 34.263163, 36.128314 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21003
+- عين بورداي / العين بورداي | Ain Bourday / Aain Bourday | 33.991283, 36.200833 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21004
+- عين الجوزة / العين الجوزة | Ain Ej Jaouze / Aain Ej-Jaouz Baalbek | 33.839022, 36.313958 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21005
+- عين البنية / العين البنية | Ain El Bnaiye / Aain El-Barnaya | 33.911644, 36.225872 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21006
+- عين السودا / العين السودا / حدت الهرمل / الحدت الهرمل | Ain es Saouda / Hadath Baalbek | 33.997412, 36.097429 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21007
+- عيناتا / العيناتا | Ainata / Aaynata Baalbek | 34.186642, 36.080333 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21008
+- الأنصار بعلبك / أنصار بعلبك / دوريس / الدوريس | Al Ansar Baalbek / Douris | 33.974487, 36.153205 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21192
+- بعلبك / البعلبك | Baalbek | 34.005186, 36.207957 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21010
+- قاع بعيون / القاع بعيون | Baayoun / Qaa Baayoun | 34.299721, 36.567454 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21011
+- برقا / البرقا | Barqa | 34.171569, 36.141167 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21012
+- بشوات / البشوات | Bechouat | 34.150356, 36.134339 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21013
+- بدنايل / البدنايل | Bednayel / Bednayel Baalbak | 33.918703, 36.004383 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21014
+- بيت شاما / البيت شاما | Beit Chama | 33.925238, 36.022671 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21015
+- بيت الستيته / البيت الستيته / دير الاحمر / الدير الاحمر | Beit es Satiti / Deir El-Ahmar | 34.140026, 36.117254 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21016
+- بيت حبشي / البيت حبشي / بشوات / البشوات | Beit Habchi / Bechouat | 34.153892, 36.098703 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21017
+- مزرعة بيت مشيك / المزرعة بيت مشيك | Beit Mchik / Mazraat beit Mchaik | 34.064294, 35.988392 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21018
+- بجاجة / البجاجة | Bejjaje / Bajjaje | 34.227808, 36.350580 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21019
+- بتدعي / البتدعي | Betdaai / Btedaai | 34.112680, 36.107739 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21020
+- بليقة / البليقة / بشوات / البشوات | Blaiqa / Bechouat | 34.150260, 36.099088 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21021
+- بوداي / البوداي | Boudai / Bouday | 34.061519, 36.059211 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21022
+- بريتال / البريتال | Britel / Brital | 33.934719, 36.151150 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21023
+- بصيلة الفوقا / البصيلة الفوقا / دير الاحمر / الدير الاحمر | Bsayleh al Fawka / Deir El-Ahmar | 34.135270, 36.117413 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21024
+- بصيلة التحتا / البصيلة التحتا / دير الاحمر / الدير الاحمر | Bsayleh al Tahta / Deir El-Ahmar | 34.131933, 36.120189 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21025
+- شعت / الشعت | Chaat | 34.142203, 36.231183 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21026
+- شليفا / الشليفا | Chlifa | 34.085619, 36.099117 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21027
+- شمسطار / الشمسطار | Chmistar | 33.964086, 36.017356 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21028
+- دورة النمل / الدورة النمل / حلباتا / الحلباتا | Daouret en Naml / Halbata | 34.259171, 36.269878 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21029
+- دار الواسعة / الدار الواسعة | Dar el Ouassaa / Dar El-Ouassaa | 34.106717, 36.056356 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21030
+- دير الاحمر / الدير الاحمر | Deir El Ahmar / Deir El-Ahmar | 34.124889, 36.127639 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21031
+- دير مار مارون بعلبك / الدير مار مارون بعلبك | Deir Mar Maroun Baalbek | 34.352281, 36.373176 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21032
+- دوريس / الدوريس | Douris | 33.987769, 36.178450 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21033
+- عيارة / العيارة / نبحا / النبحا | El Aaiara / Nabha Ed-Damdoum | 34.238621, 36.111134 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21034
+- العين / عين | El Ain / Aain Baalbek | 34.226047, 36.378030 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21035
+- البركة / بركة / نبحا / النبحا | El Barake / Nabha Ed-Damdoum | 34.235414, 36.106630 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21036
+- فقرات / الفقرات / نبحا / النبحا | El Faqrat / Nabha Ed-Damdoum | 34.251400, 36.122224 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21037
+- اللوزة / لوزة / قصرنابا / القصرنابا | El Laouze / Qsarnaba | 33.903396, 35.998070 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21038
+- معلقة الجديدة / المعلقة الجديدة / فاكهة / الفاكهة | El Maalqa / Fekehe | 34.251503, 36.389611 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21039
+- مرماغا / المرماغا / دار الواسعة / الدار الواسعة | El Marmagha / Dar El-Ouassaa | 34.104890, 36.047910 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21040
+- القاع / قاع | El Qaa / Qaa Baalbek | 34.344283, 36.473242 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21135
+- قرامي / القرامي / دير الاحمر / الدير الاحمر | El Qerrami / Deir El-Ahmar | 34.142230, 36.100751 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21041
+- نقرة / النقرة / المقرق / مقرق | En Nouqra / Moqraq | 34.153741, 36.326373 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21042
+- فاكهة / الفاكهة | Fakehe / Fekehe | 34.244703, 36.402849 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21043
+- فلاوي / الفلاوي / بوداي / البوداي | Flaoui / Bouday | 34.082556, 36.056705 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21044
+- فريج / الفريج / حوش سنيد / الحوش سنيد | Freij / Haouch Snaid | 33.942444, 36.072261 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21045
+- حدت الهرمل / الحدت الهرمل | Hadet Hermel / Hadath Baalbek | 34.001347, 36.027744 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21046
+- حي المطحنة / الحي المطحنة / حربتا / الحربتا | Hai el Mathane / Harabta | 34.207835, 36.321156 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21047
+- حلباتا / الحلباتا | Halbata | 34.254925, 36.287450 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21048
+- حام / الحام | Ham | 33.874350, 36.201111 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21049
+- حوش بردى / الحوش بردى | Haouch Barada / Haouche Barada | 34.011073, 36.119533 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21050
+- حوش الدهب / الحوش الدهب | Haouch Ed Dahab / haouch El-Dehab | 34.025278, 36.119245 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21051
+- حوش النبي / الحوش النبي | Haouch En Nabi / Haouch En-Nabi | 33.930251, 36.066659 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21052
+- حوش سنيد / الحوش سنيد | Haouch Snaid | 33.941225, 36.065667 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21053
+- حوش تل صفية / الحوش تل صفية | Haouch Tall Safiye / Haouch Tall Safiyeh | 34.024750, 36.139097 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21054
+- حوارته / الحوارته | Haouerte / litige | 34.262427, 36.572993 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21056
+- حور تعلا / الحور تعلا | Haour Taala | 33.918383, 36.140464 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21057
+- حربتا / الحربتا | Harabta | 34.207858, 36.265403 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21058
+- حرفوش / الحرفوش / نبحا / النبحا | Harfouch / Nabha Ed-Damdoum | 34.199658, 36.243997 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21059
+- حفاير / الحفاير / بوداي / البوداي | Hfayer / Bouday | 34.078957, 36.070088 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21060
+- حزين / الحزين | Hizzine | 33.969373, 36.093422 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21061
+- حصن الشادورا / الحصن الشادورا | Hosn ech Chadoura / Aain Es-Siyaa Chadoura | 33.950994, 36.244665 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21062
+- حوش الرافقة / الحوش الرافقة | Houch Er Rafqa / Haouch Er-Rafqa | 33.918628, 36.040967 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21063
+- ايعات / الايعات | Iaat | 34.036919, 36.171422 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21064
+- جبعا / الجبعا | Jabaa / Jebaa | 34.007956, 36.039514 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21065
+- جبل الشعيبة / الجبل الشعيبة | Jabal Ech Chaaibe / Chaaibeh / Chaaibe | 33.928612, 36.236922 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21066
+- جبولة / الجبولة / بجاجة / البجاجة | Jabboule / Bajjaje | 34.232678, 36.337631 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21067
+- جنتا / الجنتا | Janta / Jenta | 33.857422, 36.106472 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21068
+- جديدة الفاكهة / الجديدة الفاكهة / فاكهة / الفاكهة | Jdaide Fekehe / Fekehe | 34.247797, 36.387072 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21069
+- جوبانية / الجوبانية / الرام / رام | Joubaniyeh / Ram Baalbek | 34.182628, 36.180633 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21070
+- كفر دبش / الكفر دبش | Kfar Dabach | 33.945338, 36.033613 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21071
+- كفر دان / الكفر دان | Kfar Dane | 34.011300, 36.045283 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21072
+- الخرائب / خرائب | Kharayeb / Kharayeb El-Hermel | 34.240658, 36.301544 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21073
+- خورماتا / الخورماتا / يونين / اليونين | Khermateh / Youmine | 34.097158, 36.259931 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21074
+- خربة داوود بعلبك / الخربة داوود بعلبك / عرسال / العرسال | Khirbet Daoud Baalbek / Aarsal | 34.212584, 36.546076 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21075
+- خربة التينه / الخربة التينه / عرسال / العرسال | Khirbet et Tine / Aarsal | 34.233160, 36.534319 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21076
+- خربة حوارته / الخربة حوارته / حوارته / الحوارته | Khirbet Haouerte / litige | 34.267923, 36.575093 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21077
+- خربة يونين / الخربة يونين / عرسال / العرسال | Khirbet Younine / Aarsal | 34.157397, 36.492949 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21078
+- خضر / الخضر | Khodor / Khodr Baalbek | 33.903714, 36.119542 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21079
+- خريبة / الخريبة | Khraibe / Khreibet Baalbek | 33.870047, 36.162275 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21080
+- كنيسة / الكنيسة | Knaisse / Kneisset Baalbek | 34.115764, 36.163522 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21081
+- لبوة / اللبوة | Laboue / Laboueh | 34.195428, 36.355578 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21082
+- معربون / المعربون | Maarboun / Maaraboun | 33.850500, 36.187892 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21083
+- المحطة / محطة / عيناتا / العيناتا | Mahatta / Aaynata Baalbek | 34.198889, 36.101389 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN51300
+- مجدلون / المجدلون | Majdaloun | 33.990358, 36.133761 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21084
+- مقل البوادتي / المقل البوادتي / بوداي / البوداي | Maql el Bouadte / Bouday | 34.094786, 36.051463 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21085
+- مقنة / المقنة | Maqne / Maqneh | 34.079319, 36.207675 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21086
+- المصنع / مصنع / بدنايل / البدنايل | Masnaa / Bednayel Baalbak | 33.909972, 36.008817 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21087
+- مصنع الزهر / المصنع الزهر / حدت الهرمل / الحدت الهرمل | Masnaa es Zohr / Hadath Baalbek | 34.019712, 35.994618 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21088
+- مطحنة مصراية / المطحنة مصراية | Mathanet Mousrayeh / Mousrayeh / Mousraye | 33.920693, 36.048709 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21089
+- مزرعة الرماسا / المزرعة الرماسا / بوداي / البوداي | Mazraat al Ramassy / Bouday | 34.042764, 36.021982 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21090
+- مزرعة آل سويدان / المزرعة آل سويدان / طاريا / الطاريا | Mazraat Al Souaydane / Taraiya | 33.977151, 36.067628 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21191
+- مزرعة بيت طقش / المزرعة بيت طقش / بيت شاما / البيت شاما | Mazraat al Takch / Beit Chama | 33.928906, 36.034556 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21091
+- مزرعة بيت الغصين / المزرعة بيت الغصين / بتدعي / البتدعي | Mazraat Beit el Ghoussain / Btedaai | 34.115355, 36.083762 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21092
+- مزرعة بيت صليبي / المزرعة بيت صليبي / شمسطار / الشمسطار | Mazraat Beit Slaibi / Chmistar | 33.972348, 35.985030 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21093
+- مزرعة الضليل / المزرعة الضليل / بوداي / البوداي | Mazraat Ed Dallil / Bouday | 34.040755, 36.049957 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21094
+- مزرعة الضهور / المزرعة الضهور / كفر دان / الكفر دان | Mazraat ed Dhour / Kfar Dane | 34.035148, 36.033885 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21095
+- مزرعة السيد / المزرعة السيد / شليفا / الشليفا | Mazraat Es Saiyed / Chlifa | 34.101717, 36.085686 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21096
+- مزرعة مطر / المزرعة مطر / شليفا / الشليفا | Mazraat Matar / Chlifa | 34.098518, 36.090319 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21097
+- مزرعة ام علي / المزرعة ام علي / بوداي / البوداي | Mazraat Oumm Aali / Bouday | 34.045172, 36.039328 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21098
+- مشيتية / المشيتية / دير الاحمر / الدير الاحمر | Mchaitiye / Deir El-Ahmar | 34.155393, 36.083518 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21099
+- محيرفة / المحيرفة / دير الاحمر / الدير الاحمر | Mehairfe / Deir El-Ahmar | 34.139447, 36.152876 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21100
+- المحطة راس بعلبك / محطة راس بعلبك / راس بعلبك / الراس بعلبك | Mhattat Ras Baalbeck / Ras Baalbek Es-Sahel | 34.297424, 36.424417 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21101
+- مقيال القلعة / المقيال القلعة / عيناتا / العيناتا | Mkaybel Al Kala' / Aaynata Baalbek | 34.217714, 36.091100 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21102
+- المقرق / مقرق | Moqraq | 34.173603, 36.334232 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21103
+- مراح بيت عساف / المراح بيت عساف / بوداي / البوداي | Mrah Beit Aassaf / Bouday | 34.063884, 36.020347 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21104
+- مراح بيت القزح / المراح بيت القزح / دير الاحمر / الدير الاحمر | Mrah Beit el Qazah / Deir El-Ahmar | 34.125289, 36.114492 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21105
+- مراح بيت سليم / المراح بيت سليم / بوداي / البوداي | Mrah Beit Slim / Bouday | 34.058188, 36.039837 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21106
+- مراح بو براهيم / المراح بو براهيم / بوداي / البوداي | Mrah Bou Brahim / Bouday | 34.067743, 36.039593 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21107
+- مراح بو شاهين / المراح بو شاهين / بتدعي / البتدعي | Mrah Bou Chahine / Btedaai | 34.115441, 36.089735 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21108
+- مراح الشميس / المراح الشميس / بوداي / البوداي | Mrah ech Chmis / Bouday | 34.077857, 36.044925 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21109
+- مراح الشعاب / المراح الشعاب / الخرائب / خرائب | Mrah ech Choaab / Kharayeb El-Hermel | 34.232511, 36.281894 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21110
+- مراح / المراح / بوداي / البوداي | Mrah ej Jamal / Bouday | 34.054568, 36.035288 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21111
+- مراح الجداوي / المراح الجداوي / بوداي / البوداي | Mrah ej Jeddaoui / Bouday | 34.074201, 36.049273 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21112
+- مراه العبد / المراه العبد / وادي القصص / الوادي القصص | Mrah El Aabed / Ouadi El-Aaoss | 34.240025, 36.264408 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21113
+- مراح العوجا / المراح العوجا / برقا / البرقا | Mrah El Aaouja / Barqa | 34.180230, 36.158942 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21114
+- مراح العاصي / المراح العاصي / برقا / البرقا | Mrah El Aassi / Barqa | 34.178158, 36.138500 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21116
+- مراح الاحمر / المراح الاحمر / بوداي / البوداي | Mrah el Ahmar / Bouday | 34.042826, 36.010840 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21117
+- مراح البلاطة / المراح البلاطة / بوداي / البوداي | Mrah el Blata / Bouday | 34.075736, 36.055275 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21118
+- مراح الحرفوش / المراح الحرفوش / نبحا / النبحا | Mrah EL Harfouch / Nabha Ed-Damdoum | 34.194517, 36.241817 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21119
+- مراح السرغانه / المراح السرغانه / حدت الهرمل / الحدت الهرمل | Mrah es Sirghane / Hadath Baalbek | 34.013048, 35.992570 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21120
+- مراح حيصون / المراح حيصون / بوداي / البوداي | Mrah Haissoun / Bouday | 34.039615, 36.039179 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21121
+- مراح القلود / المراح القلود / يمونة / اليمونة | Mrah Kloude / Yammouneh / Yammoune | 34.128742, 36.068086 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21122
+- مراح نجيب / المراح نجيب / شليفا / الشليفا | Mrah Najib / Chlifa | 34.093134, 36.068155 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21123
+- مراح رافي / المراح رافي / راس بعلبك الشرقي / الراس بعلبك الشرقي | Mrah Rafi / Ras Baalbek Ech-Charqi | 34.294667, 36.469965 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21124
+- مراح سمعان / المراح سمعان / برقا / البرقا | Mrah Semaan / Barqa | 34.179447, 36.152283 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21125
+- مراح سكر / المراح سكر / برقا / البرقا | Mrah Soukkar / Barqa | 34.178037, 36.143971 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21126
+- نبحا / النبحا | Nabha / Nabha Ed-Damdoum | 34.183364, 36.224861 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21127
+- نبحا المحفارة / النبحا المحفارة / نبحا / النبحا | Nabha Al Mohfara / Nabha Ed-Damdoum | 34.178369, 36.226788 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21193
+- نبي شيت / النبي شيت | Nabi Chit | 33.872392, 36.111767 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21128
+- نبي عثمان / النبي عثمان | Nabi Osmane | 34.210747, 36.372272 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21129
+- نبي رشاده / النبي رشاده / حدت الهرمل / الحدت الهرمل | Nabi Rachade / Hadath Baalbek | 33.994986, 36.037947 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21130
+- النبي سباط / نبي سباط | Nabi Sbat / Nabi Chbay | 33.936565, 36.234679 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21131
+- نحله / النحله | Nahle / Nahleh baalbek / Nahle baalbek | 34.042269, 36.259850 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21132
+- قاع جوار مكية / القاع جوار مكية | Qaa Jouar Maqiyeh / Qaa Jouar Maqiyé / Qaa Jouar Maqiye | 34.387604, 36.512361 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21190
+- قاع وادي الخنزير / القاع وادي الخنزير | Qaa Ouadi el Khanzir / Qaa Ouadi El-Khanzir | 34.377788, 36.454659 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21184
+- قلعة بكداش / القلعة بكداش / راس بعلبك / الراس بعلبك | Qalaat Bakdach / Ras Baalbek Es-Sahel | 34.300471, 36.362990 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21136
+- مزرعة قلد السبع / المزرعة قلد السبع / حدت الهرمل / الحدت الهرمل | Qalb es Sabaa / Hadath Baalbek | 34.031781, 36.000433 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21137
+- قرحا / القرحا | Qarha / Qarha Baalbek | 34.166669, 36.206547 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21138
+- القدام / قدام / نبحا / النبحا | Qiddam / Nabha Ed-Damdoum | 34.182511, 36.194719 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21139
+- قليلة / القليلة / نبحا / النبحا | Qlaile / Nabha Ed-Damdoum | 34.198589, 36.227072 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21140
+- قصرنابا / القصرنابا | Qsarnaba | 33.912983, 35.989208 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21141
+- الرام / رام | Ram / Ram Baalbek | 34.171011, 36.177355 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21142
+- راس العاصي / الراس العاصي / دير مار مارون بعلبك / الدير مار مارون بعلبك | Ras al Assy / Deir Mar Maroun Baalbek | 34.352450, 36.387156 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21143
+- راس بعلبك / الراس بعلبك | Ras Baalbek / Ras Baalbek Es-Sahel | 34.259117, 36.419356 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21144
+- راس بعلبك الشرقي / الراس بعلبك الشرقي | Ras Baalbek ech Charqi / Ras Baalbek Ech-Charqi | 34.261473, 36.511980 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21185
+- راس بعلبك السهل / الراس بعلبك السهل / راس بعلبك / الراس بعلبك | Ras Baalbek es Sahel / Ras Baalbek Es-Sahel | 34.303173, 36.414133 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21186
+- رسم الحدث / الرسم الحدث / شعت / الشعت | Rasm El Hadet / Chaat | 34.141386, 36.274536 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21145
+- ريحا / الريحا | Riha | 34.153319, 36.189945 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21146
+- سعيدة / السعيدة | Saaide / Saaideh | 34.025928, 36.080600 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21147
+- صفرا / الصفرا / بشوات / البشوات | Safra / Bechouat | 34.148092, 36.165283 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21148
+- سيدة الضليل / السيدة الضليل / سعيدة / السعيدة | Saidet ed Dalil / Saaideh / Saaide | 34.031873, 36.075808 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21149
+- سرعين الفوقا / السرعين الفوقا / سرعين التحتا / السرعين التحتا | Saraain el Faouqa / Serraaine Et-Tahta | 33.878733, 36.091864 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21150
+- سرعين التحتا / السرعين التحتا | Saraain et Tahta / Serraaine Et-Tahta | 33.879869, 36.077722 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21151
+- صبوبا / الصبوبا | Sbouba | 34.222083, 36.274319 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21152
+- سفري / السفري / خضر / الخضر | Sifri / Khodr Baalbek | 33.922020, 36.079004 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21153
+- سيرة هنا / السيرة هنا / حدت الهرمل / الحدت الهرمل | Siret Hanna / Hadath Baalbek | 34.026742, 36.004092 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21154
+- سلوقي / السلوقي | Slouqi | 33.953435, 36.005520 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21155
+- طيبة بعلبك / الطيبة بعلبك | Taibe Baalbek / Taibet Baalbek | 33.958447, 36.165553 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21156
+- طليا / الطليا | Talia | 33.934146, 36.102134 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21157
+- تل سغى / التل سغى / بجاجة / البجاجة | Tall Sougha / Bajjaje | 34.225215, 36.335068 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21158
+- تلة الدير / التلة الدير / بجاجة / البجاجة | Tallet ed Deir / Bajjaje | 34.231100, 36.341885 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21159
+- تمنين التحتا / التمنين التحتا | Tammine et Tahta / Temnine Et-Tahta | 33.883386, 35.989975 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21160
+- تمنين الفوقا / التمنين الفوقا | Tamnine El Faouqa / Temnine El-Faouqa | 33.904239, 35.978117 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21161
+- طاريا / الطاريا | Taraiya | 33.983450, 36.022039 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21162
+- طفيل / الطفيل | Tfail | 33.849994, 36.366867 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21163
+- التوفيقية / توفيقية / لبوة / اللبوة | Toufiqiye / Laboueh / Laboue | 34.176150, 36.315811 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21164
+- وادي الاسود / الوادي الاسود / حدت الهرمل / الحدت الهرمل | Wadi el Assouad / Hadath Baalbek | 34.039689, 35.997209 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21133
+- وادي القصص / الوادي القصص | Wadi el Oss / Ouadi El-Aaoss | 34.242202, 36.273773 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21134
+- يحفوفا / اليحفوفا | Yahfoufa | 33.858239, 36.121681 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21165
+- يمونة / اليمونة | Yammoune / Yammouneh | 34.129228, 36.027094 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21166
+- يونين / اليونين | Younine / Youmine | 34.078458, 36.274936 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21167
+- زبود / الزبود | Zabboud | 34.240622, 36.318747 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21168
+- زرايب / الزرايب / بوداي / البوداي | Zarayeb / Bouday | 34.094072, 36.045256 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21169
+- زرايب شكر / الزرايب شكر / بوداي / البوداي | Zarayeb Choukr / Bouday | 34.092918, 36.060811 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21170
+- زريبة الصبحا / الزريبة الصبحا / بوداي / البوداي | Zeribet es Sabha / Bouday | 34.040618, 36.017851 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21171
+- زرازير / الزرازير / بشوات / البشوات | Zrazir / Bechouat | 34.153398, 36.122471 | Baalbek / بعلبك | Baalbek-El Hermel / بعلبك - الهرمل | LBN21172
+- عقبة / العقبة / هرمل / الهرمل | Aaqabe / Hermel | 34.385775, 36.416287 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22001
+- عين الجديدة الهرمل / العين الجديدة الهرمل / شربين / الشربين | Ain al Jadideh / Charbine El-Hermel | 34.449528, 36.332050 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22002
+- عين البيضاء / العين البيضاء / سويدية / السويدية | Ain el bayda / Michaa Mrajhineh / Michaa Mrajhine | 34.393089, 36.230331 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22091
+- بديتا / البديتا / هرمل / الهرمل | Bdita / Hermel | 34.390030, 36.378997 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22003
+- بيت علام / البيت علام / هرمل جباب / الهرمل جباب | Beit Aallam / Hermel Jbab | 34.387164, 36.240564 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22004
+- بيت علاّو / البيت علاّو / هرمل جباب / الهرمل جباب | Beit Aallaou / Hermel Jbab | 34.377955, 36.232055 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22005
+- بيت السماقة / البيت السماقة / شربين / الشربين | Beit es Semmaqa / Charbine El-Hermel | 34.479509, 36.334217 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22006
+- بيت حيرا / البيت حيرا / هرمل / الهرمل | Beit Hira / Hermel | 34.442983, 36.470717 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22007
+- برغش / البرغش / زغرين / الزغرين | Berghoch / Zighrine | 34.392253, 36.300625 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22008
+- بيوت عواد / البيوت عواد / هرمل جباب / الهرمل جباب | Biyout Aawad / Hermel Jbab | 34.372437, 36.234765 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22009
+- بيوت العين / البيوت العين / شربين / الشربين | Biyout el Ain / Charbine El-Hermel | 34.404327, 36.245892 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22010
+- بيوت الحاج حسن / البيوت الحاج حسن / سويدية / السويدية | Biyout el Hajj Hassan / Michaa Mrajhineh / Michaa Mrajhine | 34.379510, 36.223204 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22011
+- بيوت الرويس / البيوت الرويس / هرمل جباب / الهرمل جباب | Biyout er Rouais / Hermel Jbab | 34.362310, 36.236687 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22012
+- بيوت السوح / البيوت السوح / هرمل جباب / الهرمل جباب | Biyout es Souh / Hermel Jbab | 34.344241, 36.229214 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22013
+- بو صوايا / البو صوايا / سويدية / السويدية | Bou Sawaya / Michaa Mrajhineh / Michaa Mrajhine | 34.357493, 36.191500 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22014
+- بويضة / البويضة / هرمل / الهرمل | Bouaida / Hermel | 34.435786, 36.413614 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22015
+- بستان / البستان / شربين / الشربين | Boustane / Charbine El-Hermel | 34.511997, 36.327714 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22017
+- البريج / بريج / هرمل / الهرمل | Breij / Hermel | 34.455250, 36.381208 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22018
+- بريصا / البريصا / شربين / الشربين | Brissa / Charbine El-Hermel | 34.443550, 36.315075 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22019
+- شربين / الشربين | Charbine / Charbine El-Hermel | 34.458042, 36.362211 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22020
+- شواغير / الشواغير / هرمل / الهرمل | Chouaghir / Hermel | 34.402911, 36.423172 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22021
+- الدورة الهرمل / دورة الهرمل / هرمل / الهرمل | Ed Daoura el hermel / Hermel | 34.402753, 36.389372 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22023
+- البعول / بعول / زغرين / الزغرين | El Baaoul / Zighrine | 34.417931, 36.333886 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22016
+- مداوش / المداوش / هرمل جباب / الهرمل جباب | El Mdawesh / Hermel Jbab | 34.397283, 36.247906 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22024
+- الوقف / وقف / هرمل / الهرمل | El Ouaqf / Hermel | 34.393067, 36.385142 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22025
+- قريتي / القريتي / هرمل جباب / الهرمل جباب | El Qraita / Hermel Jbab | 34.373823, 36.243007 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22026
+- سويدية / السويدية | Es Souaidiye / Michaa Mrajhineh / Michaa Mrajhine | 34.405835, 36.240676 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22027
+- فعرا / الفعرا / وادي فعرا / الوادي فعرا | Faara / Ouadi Faara | 34.285978, 36.304049 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22028
+- فيسان / الفيسان / شربين / الشربين | Fissane / Charbine El-Hermel | 34.476178, 36.345722 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22029
+- حوش السيد علي / الحوش السيد علي / هرمل / الهرمل | Haouch Es Saiyad Aali / Hermel | 34.460189, 36.498771 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22030
+- هوشرية / الهوشرية / هرمل / الهرمل | Haouchariye / Hermel | 34.495542, 36.395303 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22031
+- حارة المعاصر / الحارة المعاصر / زغرين / الزغرين | Haret El Maasser / Zighrine | 34.429383, 36.324386 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22032
+- حريقة الهرمل / الحريقة الهرمل / شربين / الشربين | Hariqa el hermel / Charbine El-Hermel | 34.491722, 36.378103 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22033
+- حوش بيت اسماعيل / الحوش بيت اسماعيل / هرمل / الهرمل | Hawch Beit Ismail / Hermel | 34.455233, 36.482928 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22034
+- هرمل / الهرمل | Hermel | 34.397192, 36.386069 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22035
+- هرمل جباب / الهرمل جباب | Hermel Jbab | 34.355306, 36.230415 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22088
+- حميرة / الحميرة / شربين / الشربين | Hmaire / Charbine El-Hermel | 34.495017, 36.328811 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22036
+- جوز / الجوز / سويدية / السويدية | Jawz / Michaa Mrajhineh / Michaa Mrajhine | 34.461939, 36.274325 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22037
+- جسر العاصي / الجسر العاصي / هرمل / الهرمل | Jisr el Aassi / Hermel | 34.390782, 36.419869 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22038
+- جوار الحشيش / الجوار الحشيش / شربين / الشربين | Jouar El Hachich / Charbine El-Hermel | 34.488058, 36.324869 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22039
+- جورة المزار / الجورة المزار / هرمل جباب / الهرمل جباب | Jouret el Mzar / Hermel Jbab | 34.337339, 36.227150 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22040
+- كواخ / الكواخ / هرمل / الهرمل | Kouakh / Hermel | 34.466675, 36.388858 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22041
+- معيصرة / المعيصرة | Maaisr / Maaysra El-Hermel | 34.276358, 36.291700 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22042
+- منصورة / المنصورة / هرمل / الهرمل | Mansoureh / Hermel | 34.424386, 36.411503 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22043
+- مرجحين / المرجحين / شربين / الشربين | Marj Hine / Charbine El-Hermel | 34.408281, 36.253463 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22044
+- مزرعة بيت الفقيه / المزرعة بيت الفقيه / زغرين / الزغرين | Mazraat Beit el Fqih / Zighrine | 34.349231, 36.340197 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22047
+- مزرعة بيت الطشم / المزرعة بيت الطشم / هرمل / الهرمل | Mazraat Beit Et Tachm / Hermel | 34.423464, 36.459994 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22045
+- مراح التلة / المراح التلة / شربين / الشربين | Mazraat Et Talle / Charbine El-Hermel | 34.490246, 36.380470 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22046
+- منيرة / المنيرة / راس بعلبك الغربي / الراس بعلبك الغربي | Mnaira / Ras Baalbek El Gharbi | 34.311903, 36.317933 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22048
+- مراح عباس / المراح عباس / زغرين / الزغرين | Mrah Aabbas / Zighrine | 34.397639, 36.350108 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22049
+- مراح بيت علاو / المراح بيت علاو / زغرين / الزغرين | Mrah Beit Aalaoui / Zighrine | 34.367831, 36.340867 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22050
+- مراح بو قمر الدين / المراح بو قمر الدين / زغرين / الزغرين | Mrah Bou Kamar al Dine / Zighrine | 34.392133, 36.343881 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22051
+- مراح الشعاب الهرمل / المراح الشعاب الهرمل / شربين / الشربين | Mrah Ech Chaab / Charbine El-Hermel | 34.496194, 36.382994 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22052
+- مراح الشرقي / المراح الشرقي / هرمل / الهرمل | Mrah ech Charqi / Hermel | 34.400062, 36.381987 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22053
+- مراح شنين / المراح شنين / زغرين / الزغرين | Mrah ech Chnain / Zighrine | 34.399776, 36.342607 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22054
+- مراح العقبة / المراح العقبة / وادي فعرا / الوادي فعرا | Mrah el Aaqabe / Ouadi Faara | 34.284363, 36.274186 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22055
+- مراح العين / المراح العين / شربين / الشربين | Mrah El Ain / Charbine El-Hermel | 34.471286, 36.334717 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22056
+- مراح العرب / المراح العرب / شربين / الشربين | Mrah el Arab / Charbine El-Hermel | 34.478040, 36.353375 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22057
+- مراح الدليل / المراح الدليل / هرمل / الهرمل | Mrah El Dalil / Hermel | 34.481160, 36.369332 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22058
+- مراح الغربي / المراح الغربي / هرمل / الهرمل | Mrah el Gharbi / Hermel | 34.398061, 36.377724 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22059
+- مراح المحليسة / المراح المحليسة / وادي فعرا / الوادي فعرا | Mrah el Mahlise / Ouadi Faara | 34.280532, 36.259983 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22060
+- مراح المشرف / المراح المشرف / زغرين / الزغرين | Mrah El Mouchref / Zighrine | 34.432525, 36.358861 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22061
+- مراح المغر / المراح المغر / زغرين / الزغرين | Mrah El Mougher / Zighrine | 34.392547, 36.321783 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22062
+- مراح القرنة / المراح القرنة / راس بعلبك الغربي / الراس بعلبك الغربي | Mrah el Qorne / Ras Baalbek El Gharbi | 34.327732, 36.319960 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22063
+- مراح القريتا / المراح القريتا / راس بعلبك الغربي / الراس بعلبك الغربي | Mrah el Qraita / Ras Baalbek El Gharbi | 34.293792, 36.318186 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22064
+- مراح السياد / المراح السياد / زغرين / الزغرين | Mrah es Siyaid / Zighrine | 34.372781, 36.343058 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22065
+- مراح الشميس الهرمل / المراح الشميس الهرمل / شربين / الشربين | Mrah esh Shmis / Charbine El-Hermel | 34.487654, 36.373479 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22066
+- مراح الزكبة / المراح الزكبة / هرمل / الهرمل | Mrah Ez Zakbe / Hermel | 34.479513, 36.392863 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22067
+- مراح حسين طعان / المراح حسين طعان / راس بعلبك الغربي / الراس بعلبك الغربي | Mrah Houssain Taane / Ras Baalbek El Gharbi | 34.303075, 36.298617 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22068
+- مراح النواس / المراح النواس / زغرين / الزغرين | Mrah Naaouas / Zighrine | 34.339017, 36.306694 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22069
+- مراح سجد / المراح سجد / زغرين / الزغرين | Mrah Sejoud / Zighrine | 34.423769, 36.347358 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22070
+- مراح ياسين / المراح ياسين / زغرين / الزغرين | Mrah Yassine / Zighrine | 34.337919, 36.333619 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22071
+- ناصرية الهرمل / الناصرية الهرمل / هرمل / الهرمل | Nasriye / Hermel | 34.447006, 36.424814 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22072
+- وادي النيرة / الوادي النيرة / راس بعلبك الغربي / الراس بعلبك الغربي | Ouadi en Nayra / Ras Baalbek El Gharbi | 34.312006, 36.311675 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22073
+- وادي الرطل / الوادي الرطل / زغرين / الزغرين | Ouadi Er Ratle / Zighrine | 34.396014, 36.329433 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22074
+- وادي التركمان / الوادي التركمان / زغرين / الزغرين | Ouadi et Tourkmane / Zighrine | 34.376569, 36.317995 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22075
+- قنافذ / القنافذ / هرمل / الهرمل | Qanafez / Hermel | 34.493792, 36.406328 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22077
+- القصر / قصر / هرمل / الهرمل | Qasr / Hermel | 34.480933, 36.440553 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22078
+- وادي الكرم / الوادي الكرم / زغرين / الزغرين | Quadi el Karm / Zighrine | 34.341850, 36.320319 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22080
+- راس بعلبك الغربي / الراس بعلبك الغربي | Ras Baalbek el Gharbi / Ras Baalbek El Gharbi | 34.319054, 36.229374 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22089
+- راس بعلبك وادي فعرا / الراس بعلبك وادي فعرا | Ras Baalbek Ouadi Faara | 34.296955, 36.353071 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22090
+- سهلات المي / السهلات المي / هرمل / الهرمل | Salhat El Ma / Hermel | 34.470811, 36.414947 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22081
+- شربين الفوقا / الشربين الفوقا / شربين / الشربين | Sharbine el Faouqa / Charbine El-Hermel | 34.452228, 36.347322 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22082
+- السويسة / سويسة / شربين / الشربين | Souaisse / Charbine El-Hermel | 34.463047, 36.307125 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22083
+- تل الفار / التل الفار / هرمل / الهرمل | Tall El far / Hermel | 34.413736, 36.412014 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22084
+- وادي بنيت / الوادي بنيت / راس بعلبك الغربي / الراس بعلبك الغربي | Wadi Bnit / Ras Baalbek El Gharbi | 34.329903, 36.315603 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22079
+- وادي فعرا / الوادي فعرا | Wadi Faara / Ouadi Faara | 34.284407, 36.306635 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22076
+- زغرين / الزغرين | Zighrine | 34.410942, 36.327539 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22085
+- زغرين التحتى / الزغرين التحتى / زغرين / الزغرين | Zighrine Et Tahta / Zighrine | 34.425283, 36.358903 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22086
+- الزويتينه زغرين / زويتينه زغرين / زغرين / الزغرين | Zouaitini Zighrine / Zighrine | 34.356769, 36.325542 | El Hermel / الهرمل | Baalbek-El Hermel / بعلبك - الهرمل | LBN22087
