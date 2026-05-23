@@ -1,0 +1,20 @@
+[Unit]
+Description=Telegram UAV Alert Extractor
+After=network-online.target mariadb.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/var/www/telegram-uav-alerts
+EnvironmentFile=/etc/telegram-uav-alerts.env
+ExecStart=/var/www/telegram-uav-alerts/.venv/bin/python -m app.main run
+Restart=always
+RestartSec=5
+User=www-data
+Group=www-data
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
+

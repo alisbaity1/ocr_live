@@ -1,0 +1,523 @@
+# RED ALERT LEBANON - South + El Nabatieh localities coordinates
+# Source: UNHCR Operational Data Portal, LEBANON: Dataset with list of Localities (villages, known places and cities) in Lebanon_v5, published 24 July 2015.
+# Filter: Governorate = South OR El Nabatieh. Count: 517 localities.
+# Format: Arabic aliases | English aliases | lat, lon | district | governorate | pcode
+# Note: 'Arabic aliases' includes the official Arabic name plus a matching variant with/without leading ال for parser normalization; do not give added ال variant higher score than exact name.
+
+- عيناتا بنت جبيل / العيناتا بنت جبيل | Aainata / Aaynata Bent Jbayl | 33.128922, 35.438547 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41001
+- عيترون / العيترون | Aaitaroun / Aaintaroun | 33.115636, 35.467831 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41003
+- عيتا الجبل الزط / العيتا الجبل الزط | Aayta ej Jabal Zott / Aaita Ej-Jabal | 33.174886, 35.406547 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41002
+- عين ابل / العين ابل | Ain Ebel / Aain Ibl | 33.111550, 35.400842 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41004
+- عيتا الشعب / العيتا الشعب | Aita Ech Chaab / Aayta Ech-Chaab | 33.097567, 35.334514 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41005
+- بيت ليف / البيت ليف | Beit Lif | 33.133647, 35.331850 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41006
+- بيت ياحون / البيت ياحون | Beit Yahnoun / Beit Yahoun | 33.159022, 35.420214 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41007
+- بنت جبيل / البنت جبيل | Bent Jubail / Bent Jbayl | 33.121025, 35.430539 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41008
+- بير السناسل / البير السناسل / كفر دونين / الكفر دونين | Bir es Sanassel / Kfar Dounine | 33.224364, 35.403861 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41009
+- برج قلويه / البرج قلويه | Borj Qalaouiye / Borj qalaouiyeh / Borj qalaouiye | 33.260550, 35.417978 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41010
+- برعشيت / البرعشيت | Braachit / Baraachit | 33.175289, 35.443097 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41011
+- شقرا / الشقرا / شقرا - دوبية / الشقرا - دوبية | Chaqra / Chaqra - Doubiye | 33.193247, 35.468158 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41012
+- دبل امية / الدبل امية | Debl Oummiya / Debl | 33.119742, 35.365350 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41013
+- دير نطار / الدير نطار | Deir Ntar | 33.219508, 35.373933 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41014
+- دوبية / الدوبية / شقرا / الشقرا / شقرا - دوبية / الشقرا - دوبية | Doubiye / Chaqra / Chaqra - Doubiye | 33.193733, 35.481861 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41015
+- البركه بنت جبيل / بركه بنت جبيل / بنت جبيل / البنت جبيل | El Birke / Bent Jbayl / Bent Jubail | 33.116257, 35.429322 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41016
+- البياد / بياد / دير نطار / الدير نطار | El Biyad / Deir Ntar | 33.222164, 35.380655 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41017
+- فرون / الفرون | Froun | 33.296778, 35.427744 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41018
+- غندورية بنت جبيل / الغندورية بنت جبيل | Ghandouriye Bent Jbeil / Ghandouriyet Bent Jbayl | 33.272036, 35.430128 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41019
+- حداثا / الحداثا | Haddatha | 33.165108, 35.387847 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41020
+- حنين / الحنين | Hanine | 33.110106, 35.380089 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41021
+- حاريص / الحاريص | Hariss / Haris | 33.174667, 35.375725 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41022
+- الجامع بنت جبيل / جامع بنت جبيل / بنت جبيل / البنت جبيل | Hay el Jameaa / Bent Jbayl / Bent Jubail | 33.116813, 35.436013 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41023
+- جميجمة / الجميجمة | Jmaijime / Jmaijmeh / Jmaijme | 33.206258, 35.439981 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41024
+- كفرا بنت جبيل / الكفرا بنت جبيل | Kafra Bent Jbeil / Kafra Bant Jbayl | 33.176019, 35.350728 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41025
+- كفر دونين / الكفر دونين | Kfar Dounine | 33.240436, 35.396125 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41026
+- خربة سلم / الخربة سلم | Khirbit Silim / Khirbet Selm | 33.230197, 35.424586 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41027
+- كونين / الكونين | Kounine | 33.148917, 35.437103 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41028
+- مارون الراس / المارون الراس | Maroun er Ras / Maroun Er-Ras | 33.107525, 35.444167 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41029
+- مزرعة عزه / المزرعة عزه / غندورية بنت جبيل / الغندورية بنت جبيل | Mazraat Aazze / Ghandouriyet Bent Jbayl / Ghandouriye Bent Jbeil | 33.287678, 35.437400 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41030
+- قلويه / القلويه | Qalaouiye / Qalaouiyeh | 33.255192, 35.416653 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41031
+- قوزح / القوزح | Qaouzah | 33.121067, 35.336928 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41032
+- قطموم / القطموم | Qatmoun | 33.060483, 35.363583 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41033
+- رشاف / الرشاف | Rachaf | 33.142964, 35.361608 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41034
+- رامية بنت جبيل / الرامية بنت جبيل | Ramiye / Ramyet Bent Jbayl | 33.110436, 35.309314 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41035
+- رميش / الرميش | Rmaich | 33.079350, 35.368008 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41036
+- صفد البطيخ / الصفد البطيخ | Safad el Battikh / Safad Al-Battikh | 33.200108, 35.431786 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41037
+- الصلحاني / صلحاني | Salhani | 33.128814, 35.302403 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41038
+- سلطانية / السلطانية | Soultaniye / Soultaniyet Bent Jbayl | 33.204808, 35.404450 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41039
+- صربين / الصربين | Sribbine / Srobbine | 33.153689, 35.357883 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41040
+- طيري / الطيري | Taire / Tiri | 33.139253, 35.399708 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41041
+- تبنين / التبنين | Tebnine / Tibnine | 33.193978, 35.408783 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41042
+- يارون / اليارون | Yaroun | 33.080036, 35.422617 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41043
+- ياطر / الياطر | Yater | 33.153694, 35.328022 | Bent Jbeil / بنت جبيل | El Nabatieh / النبطية | LBN41044
+- عبا / العبا | Aabba | 33.360725, 35.400194 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44001
+- عدشيت الشقيف / العدشيت الشقيف | Aadchit ech Chqif / Aadchit Ech-Chqif | 33.348203, 35.420319 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44002
+- علي الطاهر / العلي الطاهر | Aali et Taher / Aali Et-Taher | 33.361368, 35.519222 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44003
+- أرنون / الأرنون | Aarnoun / Arnoun | 33.331511, 35.524967 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44007
+- عزه / العزه | Aazze / Aazzi | 33.453764, 35.430103 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44004
+- عين قانا / العين قانا | Ain Qana / Aain Qana | 33.471842, 35.509311 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44005
+- عرب صاليم / العرب صاليم | Arab Salim / Aarab Salim | 33.428989, 35.515458 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44006
+- بريقع / البريقع | Braiqaa / Braiqeaa | 33.342675, 35.382883 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44008
+- شرقية / الشرقية | Charqiye / Charqiyeh | 33.399930, 35.419186 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44009
+- شوكين / الشوكين | Choukine | 33.355903, 35.459661 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44010
+- دير الزهراني / الدير الزهراني | Deir ez Zahrani / Deir Ez-Zahrani | 33.432769, 35.458408 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44011
+- الدوير النبطية / دوير النبطية | Doueir El Nabatieh / Douair En-Nabatiyeh | 33.388092, 35.421211 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44012
+- عقيدة / العقيدة / نبطية الفوقا / النبطية الفوقا | El Aaqide / Nabatiyeh El-Faouka / Nabatiye el Faouqa | 33.368090, 35.497801 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44013
+- نبطية البياض / النبطية البياض / نبطية التحتا / النبطية التحتا | El Bayad / Nabatieh Et-Tahta / Nabatiye el Tahta | 33.380424, 35.476444 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44014
+- الميدان / ميدان / نبطية التحتا / النبطية التحتا | El Midane / Nabatieh Et-Tahta / Nabatiye el Tahta | 33.379484, 35.484840 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44015
+- السراي / سراي / نبطية التحتا / النبطية التحتا | Es Serail / Nabatieh Et-Tahta / Nabatiye el Tahta | 33.376197, 35.480148 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44016
+- حبوش / الحبوش | Habbouch / Habbouch En-Nabatiyeh | 33.407225, 35.483328 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44017
+- الحمرا النبطية / حمرا النبطية | Hamra En-Nabattiyeh | 33.324269, 35.493250 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44018
+- حروف / الحروف | Harouf / Harouf En-Nabatiyeh | 33.374883, 35.438308 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44019
+- حمى أرنون / الحمى أرنون / أرنون / الأرنون | Hima Aarnoun / Arnoun / Aarnoun | 33.336192, 35.517792 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44020
+- حميلة / الحميلة | Hmaile / Hmaileh | 33.447650, 35.468944 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44021
+- حومين الفوقا / الحومين الفوقا | Houmine el Faouqa / Houmine El-Faouqa | 33.441017, 35.498039 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44022
+- حومين التحتا / الحومين التحتا | Houmine et Tahta / Houmine Et-Tahta | 33.476703, 35.432856 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44023
+- إنصار / الإنصار | Insar / Ansar | 33.378108, 35.353000 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44024
+- جوهرية / الجوهرية / قعقعية الجسر / القعقعية الجسر | Jaouhariye / Qaaqaaiyet Ej-Jisr / Qaaqaait ej Jisr | 33.330861, 35.423217 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44025
+- جرجوع / الجرجوع | Jarjouaa | 33.446167, 35.518008 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44026
+- جباع النبطية / الجباع النبطية / جباع النبطية - مزرعة عين بوسوار / الجباع النبطية - مزرعة عين بوسوار | Jbaa El Nabatieh / Jbaa En-Nabatiyeh / Jbaa El Nabatieh - Aain Bou Souar | 33.486261, 35.516678 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44027
+- جبشيت / الجبشيت | Jibchit | 33.363400, 35.431928 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44028
+- كفرا / الكفرا / جباع النبطية / الجباع النبطية / جباع النبطية - مزرعة عين بوسوار / الجباع النبطية - مزرعة عين بوسوار | Kafra / Jbaa En-Nabatiyeh / Jbaa El Nabatieh - Aain Bou Souar | 33.495011, 35.523847 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44029
+- كفردجال / الكفردجال | Kfar Dajjal / Kfar Djal En-Nabatiyeh | 33.344000, 35.436697 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44030
+- كفرفيلا / الكفرفيلا | Kfar Fila / Kfarfila | 33.481889, 35.499247 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44031
+- كفر رمان / الكفر رمان | Kfar Roummane | 33.388642, 35.501533 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44032
+- كفرصير / الكفرصير | Kfar Sir | 33.324969, 35.399847 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44033
+- كفر تبنيت / الكفر تبنيت | Kfar Tebnit / Kfar Tibnit | 33.353711, 35.512550 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44034
+- كفروة أو بفروة / الكفروة أو بفروة | Kfaroue / Bfaroueh / Bfaroue | 33.443806, 35.425772 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44035
+- الكفور النبطية / كفور النبطية | Kfour El Nabatieh / Kfour En-Nabatieh | 33.400294, 35.452944 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44036
+- ميفدون / الميفدون | Maifadoun / Mayfadoun | 33.347400, 35.475381 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44037
+- المنزلة / منزلة / نبطية الفوقا / النبطية الفوقا | Manzleh / Nabatiyeh El-Faouka / Nabatiye el Faouqa | 33.359658, 35.500519 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44038
+- مزرعة عين بوسوار / المزرعة عين بوسوار / جباع النبطية - مزرعة عين بوسوار / الجباع النبطية - مزرعة عين بوسوار | Mazraat Ain Bou Souar / Aain Bou Souar / Jbaa El Nabatieh - Aain Bou Souar | 33.475344, 35.517761 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44039
+- مزرعة بصفُور / المزرعة بصفُور | Mazraat Bsafour / Mazraat Bsaffour | 33.393708, 35.376486 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44040
+- مزرعة شلبعل / المزرعة شلبعل | Mazraat Chelbael / Mazraat Chalbaal | 33.383150, 35.387644 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44041
+- مزرعة دمول / المزرعة دمول | Mazraat Dmoul | 33.370947, 35.376667 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44042
+- مزرعة كفر جوز / المزرعة كفر جوز | Mazraat Kfar ej Jouz / Mazraat Kfarjaouz | 33.397625, 35.474894 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44045
+- مزرعة علي الطاهر / المزرعة علي الطاهر / علي الطاهر / العلي الطاهر | Mazraat Maqsam Aali et Taher / Aali Et-Taher | 33.365833, 35.510917 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44046
+- مزرعة قلعة ميس / المزرعة قلعة ميس | Mazraat Qalaat Meis / Mazraat Qalaat El-Meis | 33.356007, 35.353401 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44048
+- مزرعة البياض / المزرعة البياض | Mazraat el Baiyad / Mazraat El-Bayad En-Nabatieh | 33.426614, 35.478075 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44043
+- مزرعة الخريبة / المزرعة الخريبة | Mazraat el Khraibe / Mzaraat El-Khreibeh / Mzaraat El-Khreibe | 33.471606, 35.457714 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44044
+- نبطية الفوقا / النبطية الفوقا | Nabatiye el Faouqa / Nabatiyeh El-Faouka | 33.363944, 35.490642 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44049
+- نبطية التحتا / النبطية التحتا | Nabatiye el Tahta / Nabatieh Et-Tahta | 33.376964, 35.484553 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44050
+- نميرية / النميرية | Nmairiye / Nmairiyeh | 33.423000, 35.398011 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44051
+- قعقعية الجسر / القعقعية الجسر | Qaaqaait ej Jisr / Qaaqaaiyet Ej-Jisr | 33.324544, 35.423550 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44052
+- قصيبة النبطية / القصيبة النبطية | Qsaibe El Nabatieh / Qsaibet En-Nabatiyeh | 33.331558, 35.396716 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44053
+- رومين / الرومين | Roumine | 33.463297, 35.440714 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44054
+- صربا النبطية / الصربا النبطية | Sarba El Nabatieh / Sarba En-Nabatieh | 33.466961, 35.474992 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44055
+- صير الغربية / الصير الغربية | Sir el Gharbiye / Sir El-Gharbiyeh / Sir El-Gharbiye | 33.320050, 35.363206 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44056
+- تول / التول | Toul | 33.387825, 35.447678 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44057
+- يحمر / اليحمر | Yohmor / Yohmor En-Nabatiyeh | 33.309733, 35.515517 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44058
+- زوطر الشرقية / الزوطر الشرقية | Zaoutar ech Charqiye / Zaoutar Ech-Charqiyeh / Zaoutar Ech-Charqiye | 33.319736, 35.471039 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44059
+- زوطر الغربية / الزوطر الغربية | Zaoutar el Gharbiye / Zaoutar El-Gharbiyeh / Zaoutar El-Gharbiye | 33.321767, 35.461844 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44060
+- زبدين النبطية / الزبدين النبطية | Zebdine El Nabatieh / Zibdine En-Nabatiyeh | 33.373681, 35.462822 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44061
+- زفتا / الزفتا | Zefta | 33.444225, 35.393803 | El Nabatieh / النبطية | El Nabatieh / النبطية | LBN44062
+- أبو قمحة / الأبو قمحة | Abou Qamha | 33.382581, 35.661242 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42001
+- عين جرفا / العين جرفا | Ain Jerfa / Aain Jarfa | 33.382183, 35.684028 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42002
+- عين قنيا / العين قنيا | Ain Qenya / Aain Qinia | 33.398819, 35.706253 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42003
+- عين تنتا حاصبيا / العين تنتا حاصبيا / خلوات حاصبيّا / الخلوات حاصبيّا | Ain Tanta / Khalouet Hasbaiya / Khalouat Hasbaya | 33.412067, 35.725728 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42004
+- عين التينة حاصبيا / العين التينة حاصبيا / مزارع شبعا / المزارع شبعا | Ayn et Tine / Chebaa Farms / Conflict | 33.272761, 35.643007 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42005
+- بيتسنيا / البيتسنيا / ميمس / الميمس | Bathaniye / Meimes / Mimes | 33.421586, 35.707989 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42006
+- برغز / البرغز | Berghoz / Bourghos | 33.414008, 35.623739 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42007
+- شبعا / الشبعا | Chebaa | 33.349058, 35.748689 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42008
+- شويّا / الشويّا | Chouaia / Chouaya Hasbaiya | 33.396183, 35.713878 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42009
+- الدحيرجات / دحيرجات / ماري / الماري / ماري - مجيدية حاصبيا / الماري - مجيدية حاصبيا | Dehayrjate / Meri / Mari - Majidiyeh Hasbaiya | 33.310664, 35.653156 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42010
+- دلافة / الدلافة | Dellafi / Dellafeh / Dellafe | 33.432625, 35.647575 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42011
+- مجيدية حاصبيا / المجيدية حاصبيا / ماري - مجيدية حاصبيا / الماري - مجيدية حاصبيا | El Majidiye / Majidiyeh Hasbaiya / Majidiye Hasbaiya / Mari - Majidiyeh Hasbaiya | 33.283697, 35.657046 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42013
+- الفرديس / فرديس | Fardis / Fardis Hasbaiya | 33.371939, 35.667103 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42014
+- فشكول / الفشكول / مزارع شبعا / المزارع شبعا | Fashkoul / Chebaa Farms / Conflict | 33.274014, 35.670884 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42015
+- حلتا حاصبيّا / الحلتا حاصبيّا / كفر شوبا / الكفر شوبا | Halta Hasbaya / Kfar Chouba | 33.308631, 35.670000 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42016
+- حاصبيّا / الحاصبيّا | Hasbaiya | 33.397930, 35.684222 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42017
+- هبّارية / الهبّارية | Hebbariye / Hebbariyeh | 33.366903, 35.696736 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42018
+- كوكبا حاصبيّا / الكوكبا حاصبيّا | Kaoukaba Hasbaya / Kaoukaba Hasbaiya | 33.398983, 35.643831 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42019
+- كفير الزيت / الكفير الزيت | Kfair / Kfayr Ez-Zait | 33.430033, 35.738742 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42020
+- كفر شوبا / الكفر شوبا | Kfar Chouba | 33.328017, 35.691333 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42021
+- كفرحمام / الكفرحمام | Kfar Hamam | 33.343208, 35.677458 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42022
+- خلة الغزالة / الخلة الغزالة / مزارع شبعا / المزارع شبعا | Khallet el Ghazale / Chebaa Farms / Conflict | 33.270217, 35.667088 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42023
+- خلوات حاصبيّا / الخلوات حاصبيّا | Khalouat Hasbaya / Khalouet Hasbaiya | 33.417697, 35.737703 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42024
+- خلوات البياضة / الخلوات البياضة / حاصبيّا / الحاصبيّا | Khalouat el Biyada / Hasbaiya | 33.386433, 35.677917 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42025
+- خربة الدوير / الخربة الدوير / مجيدية حاصبيا / المجيدية حاصبيا / ماري - مجيدية حاصبيا / الماري - مجيدية حاصبيا | Khirbet ed Dwayr / Majidiyeh Hasbaiya / Majidiye Hasbaiya / Mari - Majidiyeh Hasbaiya | 33.279272, 35.638478 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42026
+- خريبة حاصبيّا / الخريبة حاصبيّا | Khraibe Hasbaya / Khreibet Hasbaiya | 33.339267, 35.642308 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42027
+- ماري / الماري / ماري - مجيدية حاصبيا / الماري - مجيدية حاصبيا | Mari / Meri / Mari - Majidiyeh Hasbaiya | 33.322142, 35.641453 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42028
+- مرج الزهور الدنيبة / المرج الزهور الدنيبة | Marj Ez Zouhour Dnaibe / Marj Ez-Zouhour (Haouch El-Qinnaabeh) / Marj Ez-Zouhour (Haouch El-Qinnaabe) | 33.465444, 35.744361 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42012
+- مزرعة قفوى / المزرعة قفوى / مزارع شبعا / المزارع شبعا | Mazraat Qafoua / Chebaa Farms / Conflict | 33.282238, 35.679852 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42029
+- مزرعة راس البيدر / المزرعة راس البيدر / حاصبيّا / الحاصبيّا | Mazraat Ras el Baidar / Hasbaiya | 33.403485, 35.668812 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42030
+- ميمس / الميمس | Mimes / Meimes | 33.419769, 35.713553 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42031
+- وزاني / الوزاني / صلايب / الصلايب | Ouazzani / Salaiyeb | 33.277083, 35.620564 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42032
+- راشيّا الفخار / الراشيّا الفخار | Rachaiya el Foukhar / Rachaiya El-Foukhar | 33.354022, 35.666497 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42033
+- صلايب / الصلايب / وزاني / الوزاني | Slaiyeb / Salaiyeb / Ouazzani | 33.292333, 35.630961 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42034
+- تلة القعقور / التلة القعقور / خلوات حاصبيّا / الخلوات حاصبيّا | Tallet el Qaaqour / Khalouet Hasbaiya / Khalouat Hasbaya | 33.391223, 35.769979 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42035
+- زغلة / الزغلة / حاصبيّا / الحاصبيّا | Zaghla / Hasbaiya | 33.404247, 35.685053 | Hasbaya / حاصبيا | El Nabatieh / النبطية | LBN42036
+- مزرعة زئية / المزرعة زئية / علمانة / العلمانة | MAZRAAT ZAIYEH / Aalmane Marjaayoun | 33.306736, 35.442103 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43044
+- عديسة مرجعيون / العديسة مرجعيون | Aadaisse / Aadaysseh Marjaayoun / Aadaysse Marjaayoun | 33.254431, 35.541558 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43001
+- عدشيت القصير / العدشيت القصير | Aadchit el Qoussair / Aadchit El-Qoussair | 33.276769, 35.480042 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43002
+- علمانة / العلمانة | Aalmane / Aalmane Marjaayoun | 33.302114, 35.469725 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43003
+- عمرة / العمرة | Aamra | 33.272069, 35.597433 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43005
+- عرب اللويزة / العرب اللويزة / عمرة / العمرة | Aarab el Louaize / Aamra | 33.274353, 35.613500 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43004
+- عين عرب مرجعيون / العين عرب مرجعيون | Ain Aarab Marjaayoun / Aain Aarab Marjaayoun | 33.296753, 35.622669 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43006
+- بويضة مرجعيون / البويضة مرجعيون | Baiyouda / Boueyda Marjaayoun | 33.361614, 35.579225 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43007
+- بني حيان / البني حيان | Beni Haiyane / Bany haiyane | 33.244189, 35.488325 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43008
+- بلاط مرجعيون / البلاط مرجعيون | Blat Marjaayoun | 33.386194, 35.599680 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43009
+- بليدا / البليدا | Blida | 33.138239, 35.516036 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43010
+- برج الملوك / البرج الملوك | Borj El Mlouk / Borj El-Moulouk | 33.322464, 35.562197 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43011
+- دير ميماس / الدير ميماس | Deir Mimas | 33.300067, 35.543542 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43012
+- دير سريان / الدير سريان | Deir Siriane | 33.291231, 35.506840 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43013
+- دبين / الدبين | Dibbine | 33.370383, 35.595017 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43014
+- حولا / الحولا | Houla | 33.209056, 35.515378 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43016
+- حوره / الحوره | Houra | 33.294306, 35.553197 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43017
+- إبل السقي / الإبل السقي | Ibl es Saqi / Ibl Es-Saqi | 33.357294, 35.626650 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43015
+- جلال الغزلان / الجلال الغزلان / بويضة مرجعيون / البويضة مرجعيون | Jlali el Ghozlane / Boueyda Marjaayoun | 33.359369, 35.563264 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43018
+- كفركيلا / الكفركيلا | Kfar Kila | 33.278175, 35.551414 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43019
+- الخيام / خيام | Khiam / Khiyam Marjaayoun | 33.329428, 35.613933 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43020
+- خربة برج الملوك / الخربة برج الملوك / برج الملوك / البرج الملوك | Khirbe / Borj El-Moulouk / Borj El Mlouk | 33.319869, 35.558886 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43021
+- الميسات / ميسات / عمرة / العمرة | Maissate / Aamra | 33.262986, 35.618469 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43022
+- مجدل سلم / المجدل سلم | Majdel Silim / Majdel Selm | 33.221694, 35.463594 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43023
+- مرجعيون / المرجعيون / جديدة مرجعيون / الجديدة مرجعيون | Marjaayoun / Jdaideh Marjaayoun | 33.364158, 35.586228 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43024
+- مركبا / المركبا | Markaba | 33.233414, 35.515897 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43025
+- مزرعة دمياط / المزرعة دمياط | Mazraat Doumiat | 33.350733, 35.544717 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43026
+- مزرعة السهسهية / المزرعة السهسهية / قليعة / القليعة | Mazraat Sahsahiye / Qlaiaa | 33.339217, 35.552978 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43028
+- مزرعة الجرين / المزرعة الجرين / بلاط مرجعيون / البلاط مرجعيون | Mazraat ej Jreine / Blat Marjaayoun | 33.376911, 35.591017 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43027
+- ميس الجبل / الميس الجبل | Meiss ej Jabal / Meiss Ej-Jabal | 33.169161, 35.520303 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43029
+- محيبيب / المحيبيب | Mhaibib | 33.154178, 35.504344 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43030
+- قبريخا / القبريخا | Qabrikha | 33.247370, 35.463105 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43032
+- قلعة دبي / القلعة دبي / حولا / الحولا | Qalaat Doubai / Houla | 33.199208, 35.516047 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43033
+- قنطرة / القنطرة | Qantara | 33.273561, 35.462753 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43034
+- قليعة / القليعة | Qlaiaa | 33.327194, 35.564572 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43035
+- قصير / القصير / عدشيت القصير / العدشيت القصير | Qsair / Aadchit El-Qoussair / Aadchit el Qoussair | 33.292897, 35.452981 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43036
+- رب التلاتين / الرب التلاتين | Rabb et Talatine / Rabb Et-Tlatine | 33.248761, 35.517283 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43037
+- مزرعة سردة / المزرعة سردة | Sarda / Mazraat Sarada | 33.291489, 35.597817 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43038
+- سراي / السراي / مرجعيون / المرجعيون / جديدة مرجعيون / الجديدة مرجعيون | Serail / Marjaayoun / Jdaideh Marjaayoun | 33.360103, 35.592175 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43039
+- صوانة مرجعيون / الصوانة مرجعيون | Souane Marjaayoun / Saouanet Marjayoun | 33.233958, 35.436725 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43040
+- طيبة مرجعيون / الطيبة مرجعيون | Taibe Marjaayoun / Taybet Matjaayoun | 33.276269, 35.519656 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43041
+- طلوسة / الطلوسة | Tallouse / Talloussa | 33.236253, 35.484172 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43042
+- تولين / التولين | Touline | 33.249129, 35.438230 | Marjaayoun / مرجعيون | El Nabatieh / النبطية | LBN43043
+- عاضور / العاضور / عرمتى / العرمتى | Aadour / Aaramta | 33.448251, 35.590444 | Jezzine / جزين | South / الجنوب | LBN62067
+- عيشية / العيشية | Aaichiye / Aaychiyeh / Aaychiye | 33.408972, 35.555347 | Jezzine / جزين | South / الجنوب | LBN62001
+- عقماتا / العقماتا / مزرعة عقماتا / المزرعة عقماتا | Aaqmata / Mazraat | 33.457100, 35.552100 | Jezzine / جزين | South / الجنوب | LBN62113
+- عرمتى / العرمتى | Aaramta | 33.463875, 35.575575 | Jezzine / جزين | South / الجنوب | LBN62002
+- عاريه / العاريه | Aariye / Aaray | 33.570467, 35.592853 | Jezzine / جزين | South / الجنوب | LBN62003
+- العرقوب / عرقوب / وردية / الوردية | Aarqoub / Ouardiyeh / Ouardiye | 33.390700, 35.590400 | Jezzine / جزين | South / الجنوب | LBN62114
+- عازور / العازور | Aazour | 33.560072, 35.534042 | Jezzine / جزين | South / الجنوب | LBN62004
+- عين مجدلين / العين مجدلين / جزين / الجزين / جزين - عين مجدلين / الجزين - عين مجدلين | Ain Majdalain / Jezzine / Jezzine - Ain Majdalain | 33.521503, 35.601686 | Jezzine / جزين | South / الجنوب | LBN62007
+- عين المير إسطبل / العين المير إسطبل | Ain el Mir el Estabel / A'ain El-Mir (El Establ) | 33.535189, 35.462406 | Jezzine / جزين | South / الجنوب | LBN62005
+- عين التغرى / العين التغرى / جزين / الجزين / جزين - عين مجدلين / الجزين - عين مجدلين | Ain et Taghra / Jezzine / Jezzine - Ain Majdalain | 33.541367, 35.562160 | Jezzine / جزين | South / الجنوب | LBN62006
+- أنان / الأنان | Anane | 33.566044, 35.509297 | Jezzine / جزين | South / الجنوب | LBN62008
+- عزيبة / العزيبة / جزين / الجزين / جزين - عين مجدلين / الجزين - عين مجدلين | Azibeh / Jezzine / Jezzine - Ain Majdalain | 33.549599, 35.595868 | Jezzine / جزين | South / الجنوب | LBN62009
+- بعانوب / البعانوب / قتالة جزين / القتالة جزين | Baanoub / Qtaleh Jezzine / Qtale Jezzine | 33.571144, 35.492972 | Jezzine / جزين | South / الجنوب | LBN62010
+- بيبه / البيبه | Baba / Behbeh / Bebé | 33.564150, 35.541325 | Jezzine / جزين | South / الجنوب | LBN62011
+- بيصور جزين / البيصور جزين | Baissour Jezzine / Bayssour Jezzine | 33.535447, 35.447269 | Jezzine / جزين | South / الجنوب | LBN62012
+- بنواتي جزين / البنواتي جزين | Benouati / Benouati Jezzine | 33.576278, 35.573897 | Jezzine / جزين | South / الجنوب | LBN62013
+- بحنين / البحنين | Bhannine | 33.581719, 35.597133 | Jezzine / جزين | South / الجنوب | LBN62014
+- بسري / البسري | Bisri | 33.578892, 35.537611 | Jezzine / جزين | South / الجنوب | LBN62015
+- البياض / بياض / جزين / الجزين / جزين - عين مجدلين / الجزين - عين مجدلين | Biyad / Jezzine / Jezzine - Ain Majdalain | 33.526597, 35.566114 | Jezzine / جزين | South / الجنوب | LBN62016
+- بكاسين / البكاسين | Bkassine | 33.568167, 35.578728 | Jezzine / جزين | South / الجنوب | LBN62017
+- بوصلايا / البوصلايا | Bouslaya | 33.501111, 35.510956 | Jezzine / جزين | South / الجنوب | LBN62018
+- بتدين اللقش / البتدين اللقش | Bteddine el Loqch / Btedine El-Leqch | 33.569139, 35.555558 | Jezzine / جزين | South / الجنوب | LBN62019
+- شامخة / الشامخة / جزين / الجزين / جزين - عين مجدلين / الجزين - عين مجدلين | Chamkha / Jezzine / Jezzine - Ain Majdalain | 33.552647, 35.589319 | Jezzine / جزين | South / الجنوب | LBN62020
+- شبيل / الشبيل | Chbeil / Chbail | 33.420856, 35.599500 | Jezzine / جزين | South / الجنوب | LBN62021
+- شواليق جزين / الشواليق جزين | Choualiq / Choualiq Jezzine | 33.553542, 35.436311 | Jezzine / جزين | South / الجنوب | LBN62022
+- ضهر الدير / الضهر الدير | Dahr ed Deir / Dahr Ed-Deir | 33.523144, 35.503600 | Jezzine / جزين | South / الجنوب | LBN62023
+- ضهر الرملة / الضهر الرملة / بكاسين / البكاسين | Dahr er Ramle / Bkassine | 33.560347, 35.561474 | Jezzine / جزين | South / الجنوب | LBN62024
+- داريا جزين / الداريا جزين | Darayia Jezzine / Mazraat Daraya | 33.457469, 35.601294 | Jezzine / جزين | South / الجنوب | LBN62025
+- شقاديف / الشقاديف / ريمات / الريمات / ريمات - شقاديف / الريمات - شقاديف | Deir Chkedif / Rimat / Raimat - Deir Chkedif | 33.532997, 35.497164 | Jezzine / جزين | South / الجنوب | LBN62026
+- دير قطِين / الدير قطِين / دير قطِين - حيداب / الدير قطِين - حيداب | Deir El Qattine / Deir El Qattine - Haidab | 33.530656, 35.533458 | Jezzine / جزين | South / الجنوب | LBN62093
+- دير مشموشه / الدير مشموشه / الحرف / حرف | Deir Machmouche / Harf Jezzine | 33.574306, 35.561900 | Jezzine / جزين | South / الجنوب | LBN62028
+- دير المخلص / الدير المخلص / بحنين / البحنين | Deir Moukhalles / Bhannine | 33.578200, 35.597011 | Jezzine / جزين | South / الجنوب | LBN62081
+- دمشقية / الدمشقية | Dimechqiye / Demachqiyeh / Demachqiye | 33.374789, 35.546203 | Jezzine / جزين | South / الجنوب | LBN62030
+- الحرف جزين / حرف جزين / ريمات / الريمات / ريمات - شقاديف / الريمات - شقاديف | El Harf Jezzine / Rimat / Raimat - Deir Chkedif | 33.527947, 35.501977 | Jezzine / جزين | South / الجنوب | LBN62031
+- حورانية / الحورانية / ميدان / الميدان | El Houraniye / Midane Jezzine / Midane | 33.588835, 35.566753 | Jezzine / جزين | South / الجنوب | LBN62032
+- مصوص / المصوص / غبَاطية / الغبَاطية | El Msous / Ghabbatiyeh / Ghabbatiye | 33.586342, 35.582453 | Jezzine / جزين | South / الجنوب | LBN62033
+- قبع / القبع | El Qabaa / Qabaa Jezzine | 33.544245, 35.552653 | Jezzine / جزين | South / الجنوب | LBN62034
+- غبَاطية / الغبَاطية | Ghbatiye / Ghabbatiyeh / Ghabbatiye | 33.580227, 35.584334 | Jezzine / جزين | South / الجنوب | LBN62035
+- حيداب / الحيداب / دير قطِين - حيداب / الدير قطِين - حيداب | Haidab / Hidab / Deir El Qattine - Haidab | 33.526606, 35.528475 | Jezzine / جزين | South / الجنوب | LBN62036
+- حيتوله / الحيتوله | Haitoule / Haytouleh / Haytoule | 33.520286, 35.473928 | Jezzine / جزين | South / الجنوب | LBN62037
+- حيطورة / الحيطورة | Haitoura / Haytoura | 33.519378, 35.552731 | Jezzine / جزين | South / الجنوب | LBN62038
+- حارة البيادر / الحارة البيادر / جزين / الجزين / جزين - عين مجدلين / الجزين - عين مجدلين | Haret el Bayder / Jezzine / Jezzine - Ain Majdalain | 33.537203, 35.577583 | Jezzine / جزين | South / الجنوب | LBN62039
+- الحرف / حرف | Harf / Harf Jezzine | 33.577247, 35.555856 | Jezzine / جزين | South / الجنوب | LBN62040
+- حسانية / الحسانية | Hassaniye / Hassaniyeh | 33.520017, 35.450233 | Jezzine / جزين | South / الجنوب | LBN62041
+- حمصية / الحمصية | Homsiye / Homsiyeh | 33.548469, 35.553428 | Jezzine / جزين | South / الجنوب | LBN62042
+- جبل طوره / الجبل طوره | Jabal Toura | 33.502400, 35.563100 | Jezzine / جزين | South / الجنوب | LBN62115
+- جل ناشي / الجل ناشي / بنواتي جزين / البنواتي جزين | Jall Nachi / Benouati Jezzine / Benouati | 33.578683, 35.572608 | Jezzine / جزين | South / الجنوب | LBN62044
+- الجرمق / جرمق | Jarmaq | 33.385467, 35.534008 | Jezzine / جزين | South / الجنوب | LBN62045
+- الجديدة وادي جزين / جديدة وادي جزين / وادي جزين / الوادي جزين | Jdaidet el Ouadi / Wadi Jezzine | 33.555453, 35.581550 | Jezzine / جزين | South / الجنوب | LBN62046
+- جنسنايا / الجنسنايا | Jensnaya | 33.536472, 35.431544 | Jezzine / جزين | South / الجنوب | LBN62047
+- جرنايا / الجرنايا | Jernaya | 33.488097, 35.472011 | Jezzine / جزين | South / الجنوب | LBN62048
+- جزين / الجزين / جزين - عين مجدلين / الجزين - عين مجدلين | Jezzine / Jezzine - Ain Majdalain | 33.542319, 35.585970 | Jezzine / جزين | South / الجنوب | LBN62049
+- كرخا / الكرخا | Karkha | 33.563289, 35.445242 | Jezzine / جزين | South / الجنوب | LBN62050
+- كفرفالوس / الكفرفالوس | Kfar Falous | 33.543408, 35.474964 | Jezzine / جزين | South / الجنوب | LBN62051
+- كفرحون / الكفرحون | Kfar Houne / Kfar Houneh | 33.492414, 35.588853 | Jezzine / جزين | South / الجنوب | LBN62052
+- كفرجرا / الكفرجرا | Kfar Jarra | 33.546104, 35.430027 | Jezzine / جزين | South / الجنوب | LBN62053
+- كفرتعلا / الكفرتعلا / بكاسين / البكاسين | Kfar Taala / Bkassine | 33.573300, 35.586414 | Jezzine / جزين | South / الجنوب | LBN62054
+- خلة خازن / الخلة خازن | Khallet Khazen / Mazraat Khallet Khazen | 33.427842, 35.579325 | Jezzine / جزين | South / الجنوب | LBN62055
+- خرخيا / الخرخيا / مكنونية / المكنونية | Khirkhaya / Maknounet Jezzine / Maknouniye | 33.528219, 35.538217 | Jezzine / جزين | South / الجنوب | LBN62056
+- لبعا / اللبعا | Lebaa | 33.548286, 35.453403 | Jezzine / جزين | South / الجنوب | LBN62057
+- لويزة جزين / اللويزة جزين | Louaiziye / Louayzet Jezzine | 33.460525, 35.534697 | Jezzine / جزين | South / الجنوب | LBN62058
+- ماروس البرانية / الماروس البرانية / كفرفالوس / الكفرفالوس | Maarous el Branieh / Kfar Falous | 33.552522, 35.480781 | Jezzine / جزين | South / الجنوب | LBN62059
+- ماروس الجوانية / الماروس الجوانية / كفرفالوس / الكفرفالوس | Maarous el Jouanieh / Kfar Falous | 33.557819, 35.476900 | Jezzine / جزين | South / الجنوب | LBN62060
+- مشموشة / المشموشة | Machmouche / Machmoucheh | 33.578969, 35.568745 | Jezzine / جزين | South / الجنوب | LBN62061
+- محمودية جزين / المحمودية جزين | Mahmoudiye Jezzine / Mahmoudiyeh Jezzine | 33.387281, 35.552117 | Jezzine / جزين | South / الجنوب | LBN62062
+- مكنونية / المكنونية | Maknouniye / Maknounet Jezzine | 33.529723, 35.547085 | Jezzine / جزين | South / الجنوب | LBN62063
+- مزرعة العرقوب / المزرعة العرقوب | Mazraat Aarqoub / Mazraat El-Aarqoub | 33.400367, 35.533197 | Jezzine / جزين | South / الجنوب | LBN62064
+- مزرعة جبل طوره / المزرعة جبل طوره / جبل طوره / الجبل طوره | Mazraat Jabal Toura / Jabal Toura | 33.505991, 35.566439 | Jezzine / جزين | South / الجنوب | LBN62065
+- مزرعة طمره / المزرعة طمره | Mazraat Tamra | 33.359439, 35.543411 | Jezzine / جزين | South / الجنوب | LBN62066
+- مزرعة عقماتا / المزرعة عقماتا | Mazraat Aaqmata / Mazraat | 33.455596, 35.543424 | Jezzine / جزين | South / الجنوب | LBN62068
+- مزرعة عراجي / المزرعة عراجي / كفرحون / الكفرحون | Mazraat Aaraji / Kfar Houneh / Kfar Houne | 33.484875, 35.582569 | Jezzine / جزين | South / الجنوب | LBN62069
+- مزرعة الصويري / المزرعة الصويري / عيشية / العيشية | Mazraat Al Souairi / Aaychiyeh / Aaychiye / Aaichiye | 33.411325, 35.575158 | Jezzine / جزين | South / الجنوب | LBN62070
+- مزرعة لوزيد / المزرعة لوزيد | Mazraat Louzyde / Mazraat Louzid (Louayziyeh) / Mazraat Louzid (Louayziye) | 33.417039, 35.586369 | Jezzine / جزين | South / الجنوب | LBN62075
+- مزرعة البتدينية / المزرعة البتدينية / كفرحون / الكفرحون | Mazraat el Btadiniye / Kfar Houneh / Kfar Houne | 33.488063, 35.556080 | Jezzine / جزين | South / الجنوب | LBN62071
+- مزرعة الخوخ / المزرعة الخوخ / مليخ / المليخ | Mazraat el Khaoukh / Mlikh | 33.473942, 35.543236 | Jezzine / جزين | South / الجنوب | LBN62072
+- مزرعة المطحنة / المزرعة المطحنة | Mazraat el Mathane / Mazraat El-Mathane | 33.578428, 35.518042 | Jezzine / جزين | South / الجنوب | LBN62073
+- مزرعة الرهبان / المزرعة الرهبان | Mazraat er Rohbane / Mazraat Er-Rouhbane | 33.492525, 35.547361 | Jezzine / جزين | South / الجنوب | LBN62074
+- محاربية / المحاربية | Mharbiye / Mharbiyeh | 33.526153, 35.447311 | Jezzine / جزين | South / الجنوب | LBN62077
+- ميدان / الميدان | Midane / Midane Jezzine | 33.580325, 35.562730 | Jezzine / جزين | South / الجنوب | LBN62078
+- مجيدل / المجيدل | Mjaydel / Mjaydel Jezzine | 33.517094, 35.440044 | Jezzine / جزين | South / الجنوب | LBN62079
+- مليخ / المليخ | Mlikh | 33.468972, 35.555206 | Jezzine / جزين | South / الجنوب | LBN62080
+- مراح أبو شديد / المراح أبو شديد / قيتولي / القيتولي | Mrah Abdu Chedid / Qaytouleh / Qaytoule / Qaitoule | 33.531817, 35.552111 | Jezzine / جزين | South / الجنوب | LBN62082
+- مراح الحباس / المراح الحباس | Mrah El Hbas / Mrah El-Hbasse | 33.548861, 35.461950 | Jezzine / جزين | South / الجنوب | LBN62083
+- مراح مغبيه / المراح مغبيه / وردية / الوردية | Mrah Mghaibe / Ouardiyeh / Ouardiye | 33.385503, 35.591492 | Jezzine / جزين | South / الجنوب | LBN62076
+- مزيرعة / المزيرعة / كفرحون / الكفرحون | Mzairaa / Kfar Houneh / Kfar Houne | 33.495881, 35.600928 | Jezzine / جزين | South / الجنوب | LBN62084
+- نبعه / النبعه / عيشية / العيشية | Nabaa / Aaychiyeh / Aaychiye / Aaichiye | 33.411983, 35.553886 | Jezzine / جزين | South / الجنوب | LBN62085
+- نبي سجد / النبي سجد / سجد / السجد | Nabi Sejoud / Sehjoud / Sejoud | 33.442394, 35.540917 | Jezzine / جزين | South / الجنوب | LBN62086
+- وادي بعنقودين / الوادي بعنقودين | Ouadi Baanqoudine / Ouadi Baanqoudaine | 33.545342, 35.439722 | Jezzine / جزين | South / الجنوب | LBN62087
+- وادي الليمون / الوادي الليمون | Ouadi el Leimoun / Ouadi El-Laymoun | 33.524319, 35.462081 | Jezzine / جزين | South / الجنوب | LBN62088
+- وردية / الوردية | Ouardiye / Ouardiyeh | 33.399792, 35.591561 | Jezzine / جزين | South / الجنوب | LBN62090
+- اوزاعية / الاوزاعية | Ouazaaiye / Maraat Ouazaiyeh / Maraat Ouazaiye | 33.396661, 35.567047 | Jezzine / جزين | South / الجنوب | LBN62091
+- قيتولي / القيتولي | Qaitoule / Qaytouleh / Qaytoule | 33.537356, 35.549608 | Jezzine / جزين | South / الجنوب | LBN62092
+- قطراني / القطراني | Qotrani / Qatrani | 33.439967, 35.603472 | Jezzine / جزين | South / الجنوب | LBN62094
+- قروح / القروح | Qrouh / Mazraat Qrouh | 33.425794, 35.570731 | Jezzine / جزين | South / الجنوب | LBN62095
+- قتالة جزين / القتالة جزين | Qtale Jezzine / Qtaleh Jezzine | 33.574067, 35.512697 | Jezzine / جزين | South / الجنوب | LBN62096
+- ريمات / الريمات / ريمات - شقاديف / الريمات - شقاديف | Raimat / Rimat / Raimat - Deir Chkedif | 33.528608, 35.508664 | Jezzine / جزين | South / الجنوب | LBN62097
+- ريحانة جزين / الريحانة جزين | Rihane Jezzine | 33.444397, 35.566686 | Jezzine / جزين | South / الجنوب | LBN62098
+- روم / الروم | Roum | 33.549803, 35.526600 | Jezzine / جزين | South / الجنوب | LBN62099
+- رمانة / الرمانة | Roummane Jezzine / Roummanet | 33.510403, 35.552811 | Jezzine / جزين | South / الجنوب | LBN62100
+- راس الوادي الحوة / الراس الوادي الحوة / أنان / الأنان | Rous El Franj / Anane | 33.566300, 35.477203 | Jezzine / جزين | South / الجنوب | LBN62101
+- صّباح / الصّباح | Sabah / Sabbah | 33.568408, 35.564300 | Jezzine / جزين | South / الجنوب | LBN62102
+- صليما / الصليما / الحرف / حرف | Salima / Harf Jezzine | 33.585669, 35.554761 | Jezzine / جزين | South / الجنوب | LBN62104
+- سجد / السجد | Sejoud / Sehjoud | 33.434078, 35.532825 | Jezzine / جزين | South / الجنوب | LBN62106
+- صفاريه / الصفاريه | Sfarai / Sfaray | 33.554514, 35.493067 | Jezzine / جزين | South / الجنوب | LBN62107
+- صيدون / الصيدون | Sidoun / Saydoun | 33.521069, 35.511189 | Jezzine / جزين | South / الجنوب | LBN62103
+- سنيَا / السنيَا | Sniye / Sanaya | 33.517911, 35.527453 | Jezzine / جزين | South / الجنوب | LBN62108
+- سريرة / السريرة | Sriri / Srayri | 33.436628, 35.625529 | Jezzine / جزين | South / الجنوب | LBN62109
+- تعيد / التعيد | Taaid | 33.574213, 35.545197 | Jezzine / جزين | South / الجنوب | LBN62110
+- طمره / الطمره / مزرعة طمره / المزرعة طمره | Tamra / Mazraat Tamra | 33.356200, 35.542500 | Jezzine / جزين | South / الجنوب | LBN62117
+- وادي جزين / الوادي جزين | Wadi Jezzine | 33.550786, 35.579256 | Jezzine / جزين | South / الجنوب | LBN62089
+- زغرين جزين / الزغرين جزين | Zaghrine Jezzine / Mazraat Zighrine Jezzine | 33.425467, 35.557411 | Jezzine / جزين | South / الجنوب | LBN62111
+- زحلتا / الزحلتا | Zhalta / Zhilta | 33.511931, 35.547253 | Jezzine / جزين | South / الجنوب | LBN62112
+- عبرا / العبرا | Aabra / AAbra Saida | 33.566808, 35.405736 | Saida / صيدا | South / الجنوب | LBN61001
+- عدّوسية / العدّوسية | Aaddoussiye / Aadoussiyeh / Aadoussiye | 33.471439, 35.342842 | Saida / صيدا | South / الجنوب | LBN61002
+- عدلون / العدلون | Aadloun | 33.405394, 35.272833 | Saida / صيدا | South / الجنوب | LBN61003
+- عنقون / العنقون | Aanqoun | 33.498981, 35.427681 | Saida / صيدا | South / الجنوب | LBN61004
+- العاقبية / عاقبية / بيسارية / البيسارية | Aaqbiye / Bissariyeh / Bissariye | 33.466155, 35.316775 | Saida / صيدا | South / الجنوب | LBN61005
+- عقتنيت / العقتنيت | Aaqtanit | 33.491083, 35.379014 | Saida / صيدا | South / الجنوب | LBN61006
+- عرنابة / العرنابة / مغدوشة / المغدوشة | Aarnaba / Maghdoucheh / Maghdouche | 33.508456, 35.401583 | Saida / صيدا | South / الجنوب | LBN61007
+- ابو الاسود / الابو الاسود / مزرعة العيتانية / المزرعة العيتانية | Abou el Assouad / Mazraat El Yahoudiyeh (Aaitaniyeh) / Mazraat El Yahoudiye (Aaitaniyé) | 33.367643, 35.260880 | Saida / صيدا | South / الجنوب | LBN61008
+- عين الدلب / العين الدلب | Ain Ed Delb / Aain Ed-Delb | 33.541103, 35.404889 | Saida / صيدا | South / الجنوب | LBN61009
+- عين الحلوة / العين الحلوة / مية ومية / المية ومية | Ain el Hiloue / Miyeh ou Miyeh / Miye ou Miyé | 33.547451, 35.384579 | Saida / صيدا | South / الجنوب | LBN61010
+- اركي / الاركي | Arkey / Erkay | 33.464267, 35.413589 | Saida / صيدا | South / الجنوب | LBN61011
+- أرزي / الأرزي | Arzay / Arzai | 33.332519, 35.297964 | Saida / صيدا | South / الجنوب | LBN61012
+- بابلية / البابلية | Babliye / Babliyeh | 33.421303, 35.342619 | Saida / صيدا | South / الجنوب | LBN61013
+- برتي / البرتي | Barti / Berti | 33.520889, 35.483361 | Saida / صيدا | South / الجنوب | LBN61015
+- بيسارية / البيسارية | Bissariyeh / Bissariye | 33.445011, 35.322778 | Saida / صيدا | South / الجنوب | LBN61014
+- بنعفول / البنعفول | Bnaafoul | 33.482064, 35.420050 | Saida / صيدا | South / الجنوب | LBN61016
+- بقسطا / البقسطا | Bqosta | 33.578678, 35.405961 | Saida / صيدا | South / الجنوب | LBN61017
+- براك التل / البراك التل / عدّوسية / العدّوسية | Brak et Tall / Aadoussiyeh / Aadoussiye / Aaddoussiye | 33.482225, 35.327872 | Saida / صيدا | South / الجنوب | LBN61018
+- برامية / البرامية | Bramiye / Bramiyeh | 33.571800, 35.388931 | Saida / صيدا | South / الجنوب | LBN61019
+- الداودية / داودية | Daoudiye / Daoudiyeh | 33.425628, 35.302158 | Saida / صيدا | South / الجنوب | LBN61020
+- درب السيم / الدرب السيم | Darb es Sim / Darb Es-Sim | 33.530511, 35.379908 | Saida / صيدا | South / الجنوب | LBN61021
+- دير تقلا / الدير تقلا | Deir Taqla / Mazraat Deir Taqla | 33.401061, 35.291672 | Saida / صيدا | South / الجنوب | LBN61022
+- الدكرمان / دكرمان / صيدا / الصيدا | Dekerman / Saida El-Qadimeh | 33.562600, 35.368700 | Saida / صيدا | South / الجنوب | LBN61110
+- ضهور درب السيم / الضهور درب السيم / درب السيم / الدرب السيم | Dhour Darb es Sim / Darb Es-Sim / Darb es Sim | 33.537936, 35.388494 | Saida / صيدا | South / الجنوب | LBN61098
+- أشرفية المية ومية / الأشرفية المية ومية / مية ومية / المية ومية | El Achrafiye / Miyeh ou Miyeh / Miye ou Miyé | 33.538260, 35.399972 | Saida / صيدا | South / الجنوب | LBN61024
+- محمودية / المحمودية / مزرعة العيتانية / المزرعة العيتانية | El Mahmoudiye / Mazraat El Yahoudiyeh (Aaitaniyeh) / Mazraat El Yahoudiye (Aaitaniyé) | 33.363330, 35.249376 | Saida / صيدا | South / الجنوب | LBN61025
+- روايس / الروايس / بابلية / البابلية | Er Rouayess / Babliyeh / Babliye | 33.408409, 35.312963 | Saida / صيدا | South / الجنوب | LBN61026
+- الزهراني / زهراني / غازية / الغازية | Ez Zahrani / Ghaziyeh / Ghaziye | 33.501665, 35.340320 | Saida / صيدا | South / الجنوب | LBN61027
+- غسانية / الغسانية | Ghassaniye / Ghassaniyeh | 33.416036, 35.356764 | Saida / صيدا | South / الجنوب | LBN61028
+- غازية / الغازية | Ghaziye / Ghaziyeh | 33.517475, 35.368994 | Saida / صيدا | South / الجنوب | LBN61029
+- حبابية / الحبابية / بقسطا / البقسطا | Hababiye / Bqosta | 33.579005, 35.394069 | Saida / صيدا | South / الجنوب | LBN61030
+- حجة / الحجة | Hajje / Hajjeh | 33.477325, 35.380078 | Saida / صيدا | South / الجنوب | LBN61031
+- حارة صيدا / الحارة صيدا | Haret Saida | 33.556875, 35.385889 | Saida / صيدا | South / الجنوب | LBN61032
+- حارتية / الحارتية | Hartai / Hartiyeh / Hartiye | 33.387042, 35.279825 | Saida / صيدا | South / الجنوب | LBN61033
+- هلالية صيدا / الهلالية صيدا | Hlaliye Saida / Hlaliyeh Saida | 33.566583, 35.392867 | Saida / صيدا | South / الجنوب | LBN61034
+- إنصارية / الإنصارية | Insariye / Insariyeh | 33.413397, 35.277136 | Saida / صيدا | South / الجنوب | LBN61035
+- جزيرة صيدا / الجزيرة صيدا | Jazire / Jazira Saida | 33.327364, 35.265331 | Saida / صيدا | South / الجنوب | LBN61037
+- جديدة أرزي / الجديدة أرزي / أرزي / الأرزي | Jdaide Arzai / Arzai / Arzay | 33.327279, 35.280441 | Saida / صيدا | South / الجنوب | LBN61038
+- جنجلاية / الجنجلاية / عقتنيت / العقتنيت | Jinjlaya / Aaqtanit | 33.485808, 35.397806 | Saida / صيدا | South / الجنوب | LBN61039
+- كفريا / الكفريا | Kafraiya / Saida Kefraya | 33.559417, 35.433686 | Saida / صيدا | South / الجنوب | LBN61040
+- كوثرية السياد / الكوثرية السياد | Kaouthariyet es Siyad / Kaoutariyet Es-Siyad | 33.414922, 35.385744 | Saida / صيدا | South / الجنوب | LBN61041
+- كفر بدَه / الكفر بدَه | Kfar Badde / Mazraat Kfar Beda | 33.366225, 35.269644 | Saida / صيدا | South / الجنوب | LBN61042
+- كفربيت / الكفربيت | Kfar Beit | 33.495725, 35.460325 | Saida / صيدا | South / الجنوب | LBN61043
+- كفر شلال / الكفر شلال | Kfar Chellal | 33.492635, 35.467325 | Saida / صيدا | South / الجنوب | LBN61044
+- كفرحتى / الكفرحتى | Kfar Hatta / Kfar Hatta Saida | 33.506850, 35.448831 | Saida / صيدا | South / الجنوب | LBN61045
+- كفرملكي صيدا / الكفرملكي صيدا | Kfar Melki Saida | 33.501511, 35.479111 | Saida / صيدا | South / الجنوب | LBN61046
+- خنوسية / الخنوسية / اركي / الاركي | Khannoussiye / Erkay / Arkey | 33.480058, 35.388686 | Saida / صيدا | South / الجنوب | LBN61047
+- الخرائب صيدا / خرائب صيدا | Kharayeb Saida / Khayayeb Saida | 33.343333, 35.298550 | Saida / صيدا | South / الجنوب | LBN61048
+- خرطوم / الخرطوم | Khartoum | 33.405747, 35.369967 | Saida / صيدا | South / الجنوب | LBN61049
+- خزيز / الخزيز | Khaziz / Khzaiz | 33.466822, 35.405814 | Saida / صيدا | South / الجنوب | LBN61050
+- خربة عين القناطر / الخربة عين القناطر / مزرعة العيتانية / المزرعة العيتانية | Khirbet Ain el Qanater / Mazraat El Yahoudiyeh (Aaitaniyeh) / Mazraat El Yahoudiye (Aaitaniyé) | 33.345564, 35.246925 | Saida / صيدا | South / الجنوب | LBN61051
+- خربة البصل / الخربة البصل | Khirbet Bassal / Khirbet El-Bassal | 33.473344, 35.363775 | Saida / صيدا | South / الجنوب | LBN61052
+- خربة الدوير صيدا / الخربة الدوير صيدا | Khirbet ed Daoueir / Khirbet Ed-Douair Saida | 33.429553, 35.321900 | Saida / صيدا | South / الجنوب | LBN61053
+- لوبية / اللوبية | Loubiye / Loubieh / Loubie | 33.427504, 35.287955 | Saida / صيدا | South / الجنوب | LBN61054
+- معمارية / المعمارية | Maamriye / Maamriyeh | 33.492094, 35.370172 | Saida / صيدا | South / الجنوب | LBN61055
+- معمرية الخراب / المعمرية الخراب / مروانية / المروانية | Maamriyet el Kharab / Merouaniyeh / Merouaniye | 33.457617, 35.354208 | Saida / صيدا | South / الجنوب | LBN61056
+- مغدوشة / المغدوشة | Maghdouche / Maghdoucheh | 33.522616, 35.385447 | Saida / صيدا | South / الجنوب | LBN61057
+- مجدليون / المجدليون | Majdelyoun | 33.559767, 35.410944 | Saida / صيدا | South / الجنوب | LBN61058
+- مقسم الجوهري / المقسم الجوهري / حارة صيدا / الحارة صيدا | Maqsam El JAOUHARI / Haret Saida | 33.553067, 35.383625 | Saida / صيدا | South / الجنوب | LBN61059
+- مطرية الشومر / المطرية الشومر | Matariyet ech Choumar / Matariyet Ech-Choumar | 33.339553, 35.278894 | Saida / صيدا | South / الجنوب | LBN61060
+- مزرعة العبودية / المزرعة العبودية / عقتنيت / العقتنيت | Mazraat Aabboudiye / Aaqtanit | 33.498173, 35.372990 | Saida / صيدا | South / الجنوب | LBN61061
+- مزرعة عرب الجل / المزرعة عرب الجل | Mazraat Aarab ej Jall / Aarab Ej-Jall | 33.482750, 35.454844 | Saida / صيدا | South / الجنوب | LBN61062
+- مزرعة عين القنطرة / المزرعة عين القنطرة / صرفند / الصرفند | Mazraat Ain el Qantara / Sarafand | 33.462900, 35.303369 | Saida / صيدا | South / الجنوب | LBN61063
+- مزرعة عرب سكر / المزرعة عرب سكر | Mazraat Arab Soukkar / Mazraat Aarab Soukkar | 33.482591, 35.445923 | Saida / صيدا | South / الجنوب | LBN61064
+- مزرعة عرب طبَايا / المزرعة عرب طبَايا | Mazraat Arab Tobbaya / Aarab Tabbaya | 33.487661, 35.439153 | Saida / صيدا | South / الجنوب | LBN61076
+- مزرعة إسكندرونة / المزرعة إسكندرونة / بابلية / البابلية | Mazraat Iskandarouna / Babliyeh / Babliye | 33.411733, 35.331536 | Saida / صيدا | South / الجنوب | LBN61070
+- مزرعة جمجيم / المزرعة جمجيم | Mazraat Jemjim / Mazraat Jamjim | 33.361072, 35.275325 | Saida / صيدا | South / الجنوب | LBN61071
+- مزرعة خيزران / المزرعة خيزران / صرفند / الصرفند | Mazraat Khaizarane / Sarafand | 33.443611, 35.278115 | Saida / صيدا | South / الجنوب | LBN61072
+- مزرعة كوثرية الرز / المزرعة كوثرية الرز | Mazraat Khoutaryet er Rezz / Mazraat Kaoutariyet Er-Riz | 33.372186, 35.308736 | Saida / صيدا | South / الجنوب | LBN61073
+- مزرعة مطيرية جباع / المزرعة مطيرية جباع | Mazraat Matariyet Jbaa / Mtayriyeh / Mtayriye | 33.514197, 35.401489 | Saida / صيدا | South / الجنوب | LBN61074
+- مزرعة السكنية / المزرعة السكنية / مروانية / المروانية | Mazraat Sekkaniye / Merouaniyeh / Merouaniye | 33.469564, 35.352225 | Saida / صيدا | South / الجنوب | LBN61075
+- مزرعة سيناي / المزرعة سيناي / سيناي / السيناي | Mazraat Sinai / Sinai | 33.387600, 35.360300 | Saida / صيدا | South / الجنوب | LBN61112
+- مزرعة زيتا / المزرعة زيتا / زيتا / الزيتا | Mazraat Zaita / Zeita / Zaita | 33.503408, 35.391544 | Saida / صيدا | South / الجنوب | LBN61077
+- مزرعة الجودية / المزرعة الجودية / مزرعة الواسطة / المزرعة الواسطة | Mazraat ej Joudaye / Mzaraat El-Ouasta | 33.354441, 35.261556 | Saida / صيدا | South / الجنوب | LBN61065
+- مزرعة العيتانية / المزرعة العيتانية | Mazraat el Aite Niye / Mazraat El Yahoudiyeh (Aaitaniyeh) / Mazraat El Yahoudiye (Aaitaniyé) | 33.347937, 35.246620 | Saida / صيدا | South / الجنوب | LBN61066
+- مزرعة الداودية / المزرعة الداودية / مروانية / المروانية | Mazraat el Daoudiye / Merouaniyeh / Merouaniye | 33.461675, 35.364647 | Saida / صيدا | South / الجنوب | LBN61067
+- مزرعة الحسينية / المزرعة الحسينية | Mazraat el Hsainiye / Mazraat El-Houssainiyeh / Mazraat El-Houssainiye | 33.495384, 35.353786 | Saida / صيدا | South / الجنوب | LBN61068
+- مزرعة الواسطة / المزرعة الواسطة | Mazraat el Ouasta / Mzaraat El-Ouasta | 33.346767, 35.266233 | Saida / صيدا | South / الجنوب | LBN61069
+- مزرعة اليهودية / المزرعة اليهودية / مزرعة جمجيم / المزرعة جمجيم | Mazraat el Yahoudiye / Mazraat Jamjim | 33.360400, 35.276100 | Saida / صيدا | South / الجنوب | LBN61111
+- مروانية / المروانية | Merouaniye / Merouaniyeh | 33.446286, 35.383272 | Saida / صيدا | South / الجنوب | LBN61078
+- مغيرية / المغيرية / زرارية / الزرارية | Mghairiye / Zrariyeh / Zrariye | 33.323567, 35.321324 | Saida / صيدا | South / الجنوب | LBN61079
+- المحيدلة / محيدلة | Mhaidle / Mazraat El-Mhaydaleh / Mazraat El-Mhaydale | 33.383311, 35.291197 | Saida / صيدا | South / الجنوب | LBN61080
+- مية ومية / المية ومية | Miyeh ou Miyeh / Miye ou Miyé | 33.542983, 35.396592 | Saida / صيدا | South / الجنوب | LBN61081
+- مراح كيوان / المراح كيوان / هلالية صيدا / الهلالية صيدا | Mrah Kiouane / Hlaliyeh Saida / Hlaliye Saida | 33.561308, 35.389000 | Saida / صيدا | South / الجنوب | LBN61082
+- المصيلح / مصيلح | Msaileh / Mazraat 'Mseileh | 33.478667, 35.349869 | Saida / صيدا | South / الجنوب | LBN61083
+- نجارية / النجارية | Najjaryie / Najjariyeh / Najjariye | 33.471194, 35.349789 | Saida / صيدا | South / الجنوب | LBN61084
+- الاوساميات / اوساميات | Oussamiyat / Mazraat Oussamiyat | 33.387817, 35.307086 | Saida / صيدا | South / الجنوب | LBN61086
+- قعقعية الصنوبر / القعقعية الصنوبر | Qaaqaaii es Snoubar / Qaaqaiyet Es-Snaoubar | 33.431642, 35.343897 | Saida / صيدا | South / الجنوب | LBN61087
+- قناريت / القناريت | Qennarit | 33.502813, 35.380359 | Saida / صيدا | South / الجنوب | LBN61088
+- قياعة / القياعة / هلالية صيدا / الهلالية صيدا | Qiyaa / Hlaliyeh Saida / Hlaliye Saida | 33.566742, 35.388064 | Saida / صيدا | South / الجنوب | LBN61090
+- القنيطرة / قنيطرة / بنعفول / البنعفول | Qnaitra / Bnaafoul | 33.479886, 35.399581 | Saida / صيدا | South / الجنوب | LBN61091
+- قرية صيدا / القرية صيدا | Qraiye Saida / Qraiyet Saida | 33.538578, 35.416267 | Saida / صيدا | South / الجنوب | LBN61092
+- صيدا / الصيدا | Saida / Saida El-Qadimeh | 33.562603, 35.367789 | Saida / صيدا | South / الجنوب | LBN61100
+- صيدا الدكرمان / الصيدا الدكرمان / صيدا / الصيدا | Saida Ed Dekermane / Saida Ed-Dekermane / Saida | 33.553544, 35.364883 | Saida / صيدا | South / الجنوب | LBN61036
+- سكسكية / السكسكية | Saksakiye / Saksakiyeh | 33.435739, 35.282733 | Saida / صيدا | South / الجنوب | LBN61094
+- صالحية / الصالحية | Salhiye / Salhiyet Saida | 33.559858, 35.422947 | Saida / صيدا | South / الجنوب | LBN61095
+- صرفند / الصرفند | Sarafand | 33.449825, 35.294858 | Saida / صيدا | South / الجنوب | LBN61096
+- ساري / الساري | Sari / Mazraat Sari | 33.392739, 35.275775 | Saida / صيدا | South / الجنوب | LBN61097
+- سفنتا / السفنتا | Sfenti / Sfenta | 33.507611, 35.496786 | Saida / صيدا | South / الجنوب | LBN61099
+- سيناي / السيناي / مزرعة سيناي / المزرعة سيناي | Sinai / Mazraat Sinai | 33.384653, 35.359167 | Saida / صيدا | South / الجنوب | LBN61101
+- مزرعة سنيبر / المزرعة سنيبر | Snaiber / Mazraat 'Snaiber | 33.459950, 35.331633 | Saida / صيدا | South / الجنوب | LBN61102
+- طنبوريت / الطنبوريت | Tanbourit | 33.515958, 35.412200 | Saida / صيدا | South / الجنوب | LBN61103
+- تبنا / التبنا | Tebna | 33.444714, 35.342914 | Saida / صيدا | South / الجنوب | LBN61104
+- تفاحتا / التفاحتا | Toufahta / Teffahta | 33.437553, 35.371208 | Saida / صيدا | South / الجنوب | LBN61105
+- الوسطاني / وسطاني / صيدا / الصيدا | Wastani / Saida El-Oustani / Saida | 33.571207, 35.381759 | Saida / صيدا | South / الجنوب | LBN61085
+- زغدرايا / الزغدرايا | Zaghdraiya | 33.525461, 35.401142 | Saida / صيدا | South / الجنوب | LBN61106
+- زيتا / الزيتا | Zaita / Zeita | 33.501603, 35.399792 | Saida / صيدا | South / الجنوب | LBN61108
+- زرارية / الزرارية | Zrariye / Zrariyeh | 33.342083, 35.331747 | Saida / صيدا | South / الجنوب | LBN61109
+- عباسية / العباسية | Aabbassiye / Aabbassiyet Sour | 33.298511, 35.282169 | Sour / صور | South / الجنوب | LBN63001
+- عيتيت / العيتيت | Aaitit / Aaytit | 33.227517, 35.305581 | Sour / صور | South / الجنوب | LBN63002
+- علما الشعب / العلما الشعب | Aalma ech Chaab / Aalma Ech-Chaab | 33.104056, 35.179933 | Sour / صور | South / الجنوب | LBN63003
+- عمران / العمران / قليلة / القليلة | Aamrane / Qlaileh Sour / Qlaile Sour / El Kleile | 33.193339, 35.242886 | Sour / صور | South / الجنوب | LBN63004
+- عزِّيه / العزِّيه | Aazziye / Aaziyeh / Aaziye | 33.179372, 35.226225 | Sour / صور | South / الجنوب | LBN63006
+- أبو شاش / الأبو شاش | Abou Chach / Abou Chech | 33.128092, 35.211403 | Sour / صور | South / الجنوب | LBN63007
+- عين أبو عبدالله / العين أبو عبدالله / برج رحال / البرج رحال | Ain Abu Aabdalla / Aain Abou Abdallah / Borj Rahhal | 33.317269, 35.269006 | Sour / صور | South / الجنوب | LBN63008
+- عين بعل / العين بعل | Ain Baal / Aain Baal | 33.233475, 35.269250 | Sour / صور | South / الجنوب | LBN63009
+- ارزون / الارزون | Arzoun | 33.282869, 35.376078 | Sour / صور | South / الجنوب | LBN63010
+- بافليه / البافليه | Bafliye / Bafliyeh | 33.260814, 35.366019 | Sour / صور | South / الجنوب | LBN63011
+- باريش / الباريش | Barich | 33.272880, 35.351856 | Sour / صور | South / الجنوب | LBN63012
+- باتوليه / الباتوليه | Batouliye / Batoulay | 33.225397, 35.254425 | Sour / صور | South / الجنوب | LBN63013
+- بازورية / البازورية | Bazouriye / Bazouriyeh | 33.253275, 35.270458 | Sour / صور | South / الجنوب | LBN63014
+- بدياس / البدياس | Bedias | 33.311953, 35.299208 | Sour / صور | South / الجنوب | LBN63015
+- بستيات / البستيات | Bestiyat | 33.290083, 35.356142 | Sour / صور | South / الجنوب | LBN63016
+- البياض صور / بياض صور | Biyad Sour / Biyad | 33.204122, 35.327272 | Sour / صور | South / الجنوب | LBN63017
+- برج رحال / البرج رحال | Borj Rahhal | 33.309608, 35.281572 | Sour / صور | South / الجنوب | LBN63022
+- برج الشمالي / البرج الشمالي | Borj ech Chmali / Borj Ech-Chemali | 33.261367, 35.238206 | Sour / صور | South / الجنوب | LBN63018
+- برج الهوا / البرج الهوا / عين أبو عبدالله / العين أبو عبدالله / برج رحال / البرج رحال | Borj el Haoua / Aain Abou Abdallah / Borj Rahhal | 33.320228, 35.260542 | Sour / صور | South / الجنوب | LBN63019
+- برج قبلي / البرج قبلي / برج الشمالي / البرج الشمالي | Borj el Qibli / Borj Ech-Chemali / Borj ech Chmali | 33.252815, 35.235737 | Sour / صور | South / الجنوب | LBN63021
+- برغلية / البرغلية / محيليب / المحيليب | Bourghliye / Mheilib | 33.313286, 35.239839 | Sour / صور | South / الجنوب | LBN63023
+- بستان صور / البستان صور | Boustane Sour / Boustane | 33.099661, 35.254553 | Sour / صور | South / الجنوب | LBN63025
+- بطيشية / البطيشية | Btaichiye / Btaychiyeh / Btaychiye | 33.106050, 35.207897 | Sour / صور | South / الجنوب | LBN63026
+- شعيتية / الشعيتية / شعيتية - مالكية الساحل / الشعيتية - مالكية الساحل | Chaaitiyeh / Chaaitiye / Chaaitiyeh - Malkeit es Sahel | 33.196558, 35.264600 | Sour / صور | South / الجنوب | LBN63027
+- شبريحا / الشبريحا / عباسية / العباسية / صور / الصور | Chabriha / Aabbassiyet Sour / Sour | 33.291572, 35.230800 | Sour / صور | South / الجنوب | LBN63028
+- شحور / الشحور | Chahour / Chehour | 33.299767, 35.369581 | Sour / صور | South / الجنوب | LBN63029
+- شمع / الشمع | Chamaa | 33.145444, 35.207650 | Sour / صور | South / الجنوب | LBN63030
+- شارنية / الشارنية / برج الشمالي / البرج الشمالي | Charnaiye / Borj Ech-Chemali / Borj ech Chmali | 33.270033, 35.252158 | Sour / صور | South / الجنوب | LBN63031
+- شهابية / الشهابية | Chehabiye / Chehabiyeh | 33.242628, 35.382625 | Sour / صور | South / الجنوب | LBN63032
+- شيحين / الشيحين | Chihine | 33.126208, 35.255275 | Sour / صور | South / الجنوب | LBN63033
+- دبعل / الدبعل | Debaal / Debaal Sour | 33.250736, 35.347944 | Sour / صور | South / الجنوب | LBN63034
+- ديرعامص / الديرعامص | Deir Aamess / Deir Aames | 33.200703, 35.335217 | Sour / صور | South / الجنوب | LBN63035
+- دير كيفا / الدير كيفا | Deir Kifa | 33.258422, 35.398547 | Sour / صور | South / الجنوب | LBN63036
+- دير قانون / الدير قانون / دير قانون راس العين / الدير قانون راس العين | Deir Qanoun / Deir Qanoun El-Aain / Deir Qanoun ras el aain | 33.222767, 35.245000 | Sour / صور | South / الجنوب | LBN63037
+- دير قانون النهر / الدير قانون النهر | Deir Qanoun en Nahr / Deir Qanoun En-Nahr | 33.299742, 35.312400 | Sour / صور | South / الجنوب | LBN63038
+- دردغايا / الدردغايا | Derdghaiya / Derdaghaiya | 33.280689, 35.369947 | Sour / صور | South / الجنوب | LBN63039
+- ظهيرة / الظهيرة | Dhaira / Dhayra | 33.101056, 35.225900 | Sour / صور | South / الجنوب | LBN63040
+- الشومارا / شومارا / الناقورة / ناقورة | Ech Choumara / Borj En-Naqoura / Naqoura | 33.118198, 35.145697 | Sour / صور | South / الجنوب | LBN63128
+- الديكية / ديكية / الناقورة / ناقورة | Ed Dikiye / Borj En-Naqoura / Naqoura | 33.096492, 35.111836 | Sour / صور | South / الجنوب | LBN63121
+- البصَ / بصَ / صور / الصور | El Bass / Sour | 33.271839, 35.211433 | Sour / صور | South / الجنوب | LBN63041
+- بياضة / البياضة / إسكندرونة / الإسكندرونة | El Biyada / Iskandarouna Sour | 33.162838, 35.177802 | Sour / صور | South / الجنوب | LBN63042
+- برج الناقورة / البرج الناقورة / الناقورة / ناقورة | El Borj En-Naqoura / Borj En-Naqoura / Naqoura | 33.120387, 35.132848 | Sour / صور | South / الجنوب | LBN63043
+- قليلة / القليلة | El Kleile / Qlaileh Sour / Qlaile Sour | 33.197944, 35.228231 | Sour / صور | South / الجنوب | LBN63044
+- ورداني / الورداني / قانا / القانا | El Ouardani / Qana | 33.197518, 35.290973 | Sour / صور | South / الجنوب | LBN63045
+- الرافد / رافد / مرنبا / المرنبا | Er Rafid / Marnba | 33.301269, 35.410266 | Sour / صور | South / الجنوب | LBN63046
+- حلوسية الفوقا / الحلوسية الفوقا / حلوسية / الحلوسية | Hallousiyet el Faouqa / Halloussiyeh / Halloussiye | 33.305494, 35.328636 | Sour / صور | South / الجنوب | LBN63047
+- حلوسية / الحلوسية | Halloussiye / Halloussiyeh | 33.307856, 35.325303 | Sour / صور | South / الجنوب | LBN63048
+- حمَادية / الحمَادية / عباسية / العباسية | Hammadiye / Aabbassiyet Sour / Aabbassiye | 33.288167, 35.240492 | Sour / صور | South / الجنوب | LBN63049
+- حامول / الحامول | Hamoul | 33.123042, 35.165856 | Sour / صور | South / الجنوب | LBN63050
+- حناوي / الحناوي | Hannaouiye / Hanaouay | 33.221136, 35.276569 | Sour / صور | South / الجنوب | LBN63051
+- حنية / الحنية | Hanniye / Henniyeh / Henniye | 33.186575, 35.221886 | Sour / صور | South / الجنوب | LBN63052
+- حميري / الحميري | Haumeiri / Hmairi Sour | 33.295061, 35.351475 | Sour / صور | South / الجنوب | LBN63053
+- إسكندرونة / الإسكندرونة | Iskandarouna Sour | 33.154975, 35.167664 | Sour / صور | South / الجنوب | LBN63054
+- جناتا / الجناتا | Jannata / Jennata | 33.285825, 35.318747 | Sour / صور | South / الجنوب | LBN63055
+- جبال البطم / الجبال البطم | Jbal el Botm / Jbal El-Botm | 33.176506, 35.290567 | Sour / صور | South / الجنوب | LBN63056
+- جبين / الجبين | Jebbain / Jibbayn | 33.122844, 35.234283 | Sour / صور | South / الجنوب | LBN63057
+- ججيم / الججيم | Jijim | 33.123114, 35.192475 | Sour / صور | South / الجنوب | LBN63058
+- جويا / الجويا | Jouaiya | 33.236944, 35.335331 | Sour / صور | South / الجنوب | LBN63059
+- جوار النخل / الجوار النخل / محيليب / المحيليب / برغلية / البرغلية | Jour en Nakhl / Mheilib / Bourghliye | 33.304934, 35.236136 | Sour / صور | South / الجنوب | LBN63060
+- كفرنية / الكفرنية / شحور / الشحور | Kfarnay / Chehour / Chahour | 33.300894, 35.383150 | Sour / صور | South / الجنوب | LBN63061
+- كنيسة صور / الكنيسة صور | Knisse Sour / Kneisset Sour | 33.205622, 35.261283 | Sour / صور | South / الجنوب | LBN63062
+- لبونة / اللبونة / علما الشعب / العلما الشعب | Labboune / Aalma Ech-Chaab / Aalma ech Chaab | 33.096128, 35.148300 | Sour / صور | South / الجنوب | LBN63063
+- معشوق / المعشوق / صور / الصور | Maachouq / Sour | 33.268144, 35.222594 | Sour / صور | South / الجنوب | LBN63064
+- معليَة / المعليَة / دير قانون / الدير قانون / دير قانون راس العين / الدير قانون راس العين | Maaliye / Deir Qanoun El-Aain / Deir Qanoun ras el aain | 33.203908, 35.236928 | Sour / صور | South / الجنوب | LBN63065
+- معركة / المعركة | Maarake / Maarakeh | 33.272650, 35.308094 | Sour / صور | South / الجنوب | LBN63066
+- معروب / المعروب | Maaroub | 33.285700, 35.346522 | Sour / صور | South / الجنوب | LBN63067
+- مشتى العزِية / المشتى العزِية / عزِّيه / العزِّيه | Machta El Aaziye / Aaziyeh / Aaziye | 33.182611, 35.242442 | Sour / صور | South / الجنوب | LBN63068
+- محرونه / المحرونه / مزرعة المشرف / المزرعة المشرف | Mahrouneh / Mazraat Mechref | 33.218742, 35.341742 | Sour / صور | South / الجنوب | LBN63069
+- مجدل زون / المجدل زون | Majdel Zoun / Majdelzoun | 33.151186, 35.226175 | Sour / صور | South / الجنوب | LBN63070
+- مالكية الساحل / المالكية الساحل / شعيتية / الشعيتية / شعيتية - مالكية الساحل / الشعيتية - مالكية الساحل | Malkeit es Sahel / Chaaitiyeh / Chaaitiye / Chaaitiyeh - Malkeit es Sahel | 33.210036, 35.246403 | Sour / صور | South / الجنوب | LBN63071
+- المنصوري / منصوري | Mansouri / Mansouri Sour | 33.178414, 35.205489 | Sour / صور | South / الجنوب | LBN63072
+- مرنبا / المرنبا | Marnaba / Marnba | 33.308561, 35.420203 | Sour / صور | South / الجنوب | LBN63073
+- مروحين / المروحين | Marouahine / Merouahine | 33.109417, 35.273756 | Sour / صور | South / الجنوب | LBN63074
+- المطمورة / مطمورة / ظهيرة / الظهيرة | Matmoura / Dhayra / Dhaira | 33.109780, 35.214453 | Sour / صور | South / الجنوب | LBN63075
+- مزرعة عيا / المزرعة عيا | Mazraat Aaiye / Aaiyeh / Aaiye | 33.183300, 35.306567 | Sour / صور | South / الجنوب | LBN63076
+- مزرعة عين الزرقا / المزرعة عين الزرقا / عين أبو عبدالله / العين أبو عبدالله / برج رحال / البرج رحال | Mazraat Ain ez Zarqa / Aain Abou Abdallah / Borj Rahhal | 33.336590, 35.244010 | Sour / صور | South / الجنوب | LBN63077
+- مزرعة بيوت السياد / المزرعة بيوت السياد / المنصوري / منصوري | Mazraat Biout es Siyad / Mansouri Sour / Mansouri | 33.167942, 35.192047 | Sour / صور | South / الجنوب | LBN63078
+- مزرعة بسيلة / المزرعة بسيلة / عين أبو عبدالله / العين أبو عبدالله / برج رحال / البرج رحال | Mazraat Bsaile / Aain Abou Abdallah / Borj Rahhal | 33.330039, 35.243594 | Sour / صور | South / الجنوب | LBN63079
+- مزرعة دير حنا / المزرعة دير حنا / إسكندرونة / الإسكندرونة | Mazraat Deir Hanna / Iskandarouna Sour | 33.158329, 35.177574 | Sour / صور | South / الجنوب | LBN63130
+- مزرعة المشرف / المزرعة المشرف | Mazraat Mechref | 33.208861, 35.333983 | Sour / صور | South / الجنوب | LBN63080
+- محيليب / المحيليب / برغلية / البرغلية | Mheilib / Bourghliye | 33.309000, 35.239600 | Sour / صور | South / الجنوب | LBN63118
+- المجادل / مجادل | Mjadel / Majdel | 33.229456, 35.359231 | Sour / صور | South / الجنوب | LBN63081
+- نبي قاسم / النبي قاسم / عين أبو عبدالله / العين أبو عبدالله / برج رحال / البرج رحال | Nabi Qassem / Aain Abou Abdallah / Borj Rahhal | 33.327489, 35.255991 | Sour / صور | South / الجنوب | LBN63082
+- نفاخية / النفاخية | Naffakhiye / Neftakhiyeh / Neftakhiye | 33.270944, 35.384225 | Sour / صور | South / الجنوب | LBN63083
+- الناقورة / ناقورة | Naqoura / Borj En-Naqoura | 33.118244, 35.139000 | Sour / صور | South / الجنوب | LBN63084
+- نيحا صور / النيحا صور | Niha Sour | 33.272847, 35.395658 | Sour / صور | South / الجنوب | LBN63085
+- وادي جيلو / الوادي جيلو | Ouadi Jilou / Ouadi Jilo | 33.244511, 35.308011 | Sour / صور | South / الجنوب | LBN63086
+- ام التوت / الام التوت / مروحين / المروحين | Oum Toute / Merouahine / Marouahine | 33.113230, 35.253861 | Sour / صور | South / الجنوب | LBN63087
+- قلعة مارون / القلعة مارون / دير كيفا / الدير كيفا | Qalaat Maroun / Deir Kifa | 33.262918, 35.397474 | Sour / صور | South / الجنوب | LBN63088
+- قانا / القانا | Qana | 33.208286, 35.299328 | Sour / صور | South / الجنوب | LBN63089
+- قاسمية / القاسمية / عين أبو عبدالله / العين أبو عبدالله / برج رحال / البرج رحال | Qasmiye / Aain Abou Abdallah / Borj Rahhal | 33.323381, 35.248831 | Sour / صور | South / الجنوب | LBN63090
+- الرشيدية / رشيدية / صور / الصور | Rachidiye / Sour | 33.237979, 35.217570 | Sour / صور | South / الجنوب | LBN63092
+- راس العين / الراس العين / صور / الصور | Ras el Ain / Sour | 33.229780, 35.215946 | Sour / صور | South / الجنوب | LBN63093
+- رشكنانيه / الرشكنانيه | Rechkananey / Recheknanay | 33.190169, 35.322908 | Sour / صور | South / الجنوب | LBN63095
+- رمادية / الرمادية | Rmadiyeh / Rmadiye | 33.198628, 35.275125 | Sour / صور | South / الجنوب | LBN63096
+- سلعا / السلعا | Salaa / Selaa Sour | 33.254044, 35.379628 | Sour / صور | South / الجنوب | LBN63098
+- سماعية / السماعية / دير قانون / الدير قانون / دير قانون راس العين / الدير قانون راس العين | Sammaaiye / Deir Qanoun El-Aain / Deir Qanoun ras el aain | 33.221781, 35.235275 | Sour / صور | South / الجنوب | LBN63099
+- صديقين / الصديقين | Siddiqine / Sadiqine | 33.189808, 35.309247 | Sour / صور | South / الجنوب | LBN63100
+- صور / الصور | Sour | 33.274117, 35.192517 | Sour / صور | South / الجنوب | LBN63110
+- صريفا / الصريفا | Srifa | 33.281661, 35.396242 | Sour / صور | South / الجنوب | LBN63102
+- الطيبة صور / طيبة صور / دير قانون / الدير قانون / دير قانون راس العين / الدير قانون راس العين | Taibe Sour / Deir Qanoun El-Aain / Deir Qanoun ras el aain | 33.220503, 35.229786 | Sour / صور | South / الجنوب | LBN63103
+- طير دبّه / الطير دبّه | Tair Debba / Tayr Debbeh / Tayr Debbe | 33.274064, 35.277611 | Sour / صور | South / الجنوب | LBN63104
+- طير فلسيه / الطير فلسيه | Tair Filsay / Tayr Falsay | 33.308958, 35.346983 | Sour / صور | South / الجنوب | LBN63105
+- طير حرفا / الطير حرفا | Tair Harfa / Tayr Harfa | 33.126956, 35.218200 | Sour / صور | South / الجنوب | LBN63106
+- طير سمحات / الطير سمحات | Tair Semhat / Mazraat Tayr Semhat | 33.299753, 35.397081 | Sour / صور | South / الجنوب | LBN63107
+- طير زبنا / الطير زبنا / صور / الصور | Tair Zebna / Sour | 33.272200, 35.203300 | Sour / صور | South / الجنوب | LBN63120
+- طويري / الطويري | Touairi / Touayri | 33.274025, 35.413697 | Sour / صور | South / الجنوب | LBN63108
+- طورا / الطورا | Toura | 33.293569, 35.296731 | Sour / صور | South / الجنوب | LBN63109
+- يارين / اليارين | Yarine | 33.106392, 35.231336 | Sour / صور | South / الجنوب | LBN63111
+- يانوح صور / اليانوح صور | Ynouh / Yanouh Sour | 33.260186, 35.302919 | Sour / صور | South / الجنوب | LBN63112
+- زبقين / الزبقين | Zabqine / Zebqine | 33.165225, 35.266861 | Sour / صور | South / الجنوب | LBN63113
+- زهيرية / الزهيرية / قليلة / القليلة | Zahriye / Qlaileh Sour / Qlaile Sour / El Kleile | 33.207523, 35.216650 | Sour / صور | South / الجنوب | LBN63114
+- مزرعة الزلوطية / المزرعة الزلوطية | Zalloutiye / Mazraat Ez-Zalloutiyeh | 33.111897, 35.246081 | Sour / صور | South / الجنوب | LBN63115

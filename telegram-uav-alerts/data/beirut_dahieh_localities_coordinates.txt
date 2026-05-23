@@ -1,0 +1,67 @@
+# RED ALERT LEBANON - Beirut + Dahieh localities coordinates
+# Source: Derived from uploaded Lebanon localities XLSX rows where available + manual Arabic aliases for resolver normalization.
+# Scope: Beirut Governorate + key Beirut suburbs/Dahieh areas in Baabda District.
+# Format: Arabic aliases | English aliases | lat, lon | district | governorate | pcode
+# Note: Arabic aliases include official/common Arabic names plus variants with/without leading ال where useful. Do not give added ال variant higher score than exact name.
+
+- بيروت / البيروت | Beirut / Beyrouth | 33.893800, 35.501800 | Beirut / بيروت | Beirut / بيروت | CUSTOM_BEIRUT_CITY
+- الضاحية الجنوبية / الضاحية / ضاحية بيروت الجنوبية / الداحية / الداحية الجنوبية | Dahieh / Southern Suburbs / Beirut Southern Suburbs / Dahiyeh / Dahiye | 33.850600, 35.507600 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | CUSTOM_DAHIEH_GENERAL
+- حارة حريك / الحارة حريك / حريك / الحريك | Haret Hreik / Haret Hraik / Haret Horaeik | 33.852900, 35.508797 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320058
+- الغبيري / غبيري / الغبيري الشياح | Ghobeiry / Ghobeire / Ghobayri / Chiah | 33.861126, 35.510240 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320049
+- برج البراجنة / البرج البراجنة / برج البراجنه / البراجنة / البراجنه | Bourj el Barajneh / Borj el Brajne / Burj Al Barajneh | 33.843231, 35.503264 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320015
+- المريجة / مريجة / المريجة برج البراجنة | Mraije / Mreijeh / Mraije Borge el Baragenat | 33.837978, 35.510426 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320077
+- الليلكي / ليلكي / اللايلكي / لايلكي | Lailake / Laylaki / Laylake / Lailaki | 33.832144, 35.516364 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320072
+- تحويطة الغدير / التحويطة الغدير / تحويطة الغدير / التحيطة الغدير | Tahouitet el Ghadir / Tahwitat Al Ghadir / Tahouitat-el-Ghadir | 33.828719, 35.495319 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320095
+- الشياح / شياح | Chiah / Chiayah / Chiyah | 33.863369, 35.518419 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320024
+- الأوزاعي / اوزاعي / أوزاعي / الاوزاعي | El Ouzaai / Ouzai / Ouzaai / Al Ouzai | 33.848016, 35.484735 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320040
+- بئر حسن / البئر حسن / بير حسن | Bir Hassan / Beer Hassan | 33.860953, 35.490887 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320013
+- الجناح / جناح | Jnah / Jnah Beirut | 33.866037, 35.487796 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320063
+- المدينة الرياضية / المدينه الرياضية / مدينة كميل شمعون الرياضية | Cite Sportive / Sports City / Camille Chamoun Sports City | 33.867040, 35.494675 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320027
+- عين الرمانة / العين الرمانة / عين الرمانه | Ain er Roummane / Ain El Remmaneh / Ain El Roummaneh | 33.867860, 35.520215 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320004
+- الحدث / حدت / الحَدَث | Hadath / Hadace / El Hadath | 33.844679, 35.522434 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320093
+- بعبدا / البعبدا | Baabda | 33.834941, 35.545514 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320009
+- فرن الشباك / الفرن الشباك / فورن الشباك | Furn ech Chebak / Forn El Chobbek / Furn El Chebbak | 33.872778, 35.520833 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | LBN320048
+- الطيونة / طيونة / التيوينه | Tayyouneh / Tayouneh / Teyouneh | 33.870800, 35.514500 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | CUSTOM_TAYYOUNEH
+- صبرا / الصبرا | Sabra | 33.873900, 35.493300 | Beirut / بيروت | Beirut / بيروت | CUSTOM_SABRA
+- شاتيلا / الشاتيلا | Chatila / Shatila | 33.867900, 35.500100 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | CUSTOM_CHATILA
+- الكفاءات / كفاءات | Kafaat / Al Kafaat | 33.835700, 35.520200 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | CUSTOM_KAFAAT
+- صفير / الصفير / حي الصفير | Sfeir / Safir / Hay el Sfeir | 33.841700, 35.512900 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | CUSTOM_SFEIR
+- الرويس / رويس / حي الرويس | Roueiss / Rweiss / Ruwais | 33.853600, 35.507400 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | CUSTOM_ROUEISS
+- بئر العبد / البئر العبد / بير العبد | Bir el Abed / Beer el Abed | 33.850500, 35.502500 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | CUSTOM_BIR_EL_ABED
+- حي السلم / الحي السلم / السلم / حَيّ السلم | Hay el Sellom / Hay Al Sellom / Hay El-Sellom | 33.820800, 35.485700 | Baabda / بعبدا | Mount Lebanon / جبل لبنان | CUSTOM_HAY_EL_SELLOM
+- الكولا / كولا | Cola / Kola | 33.879200, 35.492900 | Beirut / بيروت | Beirut / بيروت | CUSTOM_COLA
+- الطريق الجديدة / طريق الجديدة / الطريق الجديده | Tariq El Jdide / Tariq El Jdideh / Tariq Al Jadideh | 33.873788, 35.502193 | Beirut / بيروت | Beirut / بيروت | LBN11054
+- المزرعة / مزرعة بيروت | Mazraa / Mazra'a | 33.878703, 35.502908 | Beirut / بيروت | Beirut / بيروت | LBN11037
+- رأس النبع / الراس النبع / راس النبع | Ras El Nabaa / Ras Al Nabeh | 33.881453, 35.506863 | Beirut / بيروت | Beirut / بيروت | LBN11048
+- برج أبي حيدر / البرج أبي حيدر / برج ابي حيدر | Bourj Abi Haidar / Burj Abi Haidar | 33.882855, 35.498565 | Beirut / بيروت | Beirut / بيروت | LBN11010
+- البسطة الفوقا / بسطة الفوقا / البسطا الفوقا | Basta Faouka / Basta Fawka | 33.883405, 35.501487 | Beirut / بيروت | Beirut / بيروت | LBN11007
+- البسطة التحتا / بسطة التحتا / البسطا التحتا | Basta Tahta / Basta Tahta | 33.889023, 35.502618 | Beirut / بيروت | Beirut / بيروت | LBN11060
+- الباشورة / باشورة | Bachoura / Bashoura | 33.890572, 35.502900 | Beirut / بيروت | Beirut / بيروت | LBN11006
+- المصيطبة / مصيطبة / المزرعة المصيطبة | Moussaitbe / Moussaytbeh / Msaytbeh | 33.884142, 35.493108 | Beirut / بيروت | Beirut / بيروت | LBN11040
+- مار الياس / المار الياس | Mar Elias | 33.882305, 35.491534 | Beirut / بيروت | Beirut / بيروت | LBN11032
+- تلة الخياط / التلة الخياط / تلّة الخياط | Tallet el Khayat / Tallet Al Khayat | 33.884993, 35.487021 | Beirut / بيروت | Beirut / بيروت | LBN11053
+- الظريف / الزريف / الظريف بيروت | El Zarif / Zarif / Zareef | 33.890825, 35.491177 | Beirut / بيروت | Beirut / بيروت | LBN11026
+- الصنايع / الصنائع / صنايع | Sanayeh / Sanaye | 33.893361, 35.489636 | Beirut / بيروت | Beirut / بيروت | LBN11051
+- الحمراء / حمرا / الحمرا | Hamra / El Hamra | 33.896312, 35.481959 | Beirut / بيروت | Beirut / بيروت | LBN11018
+- رأس بيروت / الراس بيروت / راس بيروت | Ras Beirut / Ras Beyrouth | 33.894594, 35.478189 | Beirut / بيروت | Beirut / بيروت | LBN11047
+- عين المريسة / العين المريسة / عين مريسة | Ain Mreisse / Ain el Mreisseh / Ain El Mreisse | 33.900039, 35.485097 | Beirut / بيروت | Beirut / بيروت | LBN11003
+- المنارة / منارة / المناره | Manara / El Manara | 33.892900, 35.471300 | Beirut / بيروت | Beirut / بيروت | LBN11078
+- الروشة / روشة / الروشه | Raoucheh / Raouche / Rawche | 33.887700, 35.473400 | Beirut / بيروت | Beirut / بيروت | LBN11087
+- قريطم / القريطم | Qoraitem / Koreitem | 33.891766, 35.476941 | Beirut / بيروت | Beirut / بيروت | LBN11045
+- عين التينة / العين التينة / عين التينه | Ain El Tine / Ain el Tineh | 33.887895, 35.474884 | Beirut / بيروت | Beirut / بيروت | LBN11004
+- الأشرفية / الاشرفية / أشرفية / اشرفية | Achrafiye / Achrafieh / Ashrafieh | 33.885175, 35.519117 | Beirut / بيروت | Beirut / بيروت | LBN11002
+- العدلية / العدليه / عدلية | Aadlyeh / Adlieh / Adliyeh | 33.878312, 35.520059 | Beirut / بيروت | Beirut / بيروت | LBN11001
+- سيوفي / السيوفي | Sioufi / Sioufi Achrafieh | 33.883800, 35.526800 | Beirut / بيروت | Beirut / بيروت | LBN11088
+- مار متر / المار متر | Mar Mitr / Mar Mitr Achrafieh | 33.890694, 35.520098 | Beirut / بيروت | Beirut / بيروت | LBN11034
+- فرن الحايك / الفرن الحايك / فرن الحايك الأشرفية | Fourn el Hayek / Furn el Hayek | 33.889315, 35.512327 | Beirut / بيروت | Beirut / بيروت | LBN11027
+- الرميل / رميل | Remeil / Rmeil | 33.894665, 35.517292 | Beirut / بيروت | Beirut / بيروت | LBN11049
+- مار مخايل / المار مخايل | Mar Mikhael / Mar Mkhayel | 33.900100, 35.523400 | Beirut / بيروت | Beirut / بيروت | LBN11079
+- الجميزة / جميزة / الجميزه | Gemmayze / Gemmayzeh | 33.895100, 35.509500 | Beirut / بيروت | Beirut / بيروت | LBN11066
+- الصيفي / صيفي | Saife / Saifi / Saifeh | 33.891517, 35.507786 | Beirut / بيروت | Beirut / بيروت | LBN11050
+- زقاق البلاط / الزقاق البلاط | Zoqaq el Blat / Zoukak el Blatt | 33.891806, 35.497924 | Beirut / بيروت | Beirut / بيروت | LBN11058
+- القنطاري / قنطاري | Qantari / Kantari | 33.895340, 35.495610 | Beirut / بيروت | Beirut / بيروت | LBN11044
+- ميناء الحصن / الميناء الحصن / مينت الحصن | Minet el Hosn / Minet el-Hosn | 33.899630, 35.495529 | Beirut / بيروت | Beirut / بيروت | LBN11039
+- وسط بيروت / الوسط بيروت / بيروت الوسطى / وسط البلد | Beirut Central District / BCD / Downtown Beirut | 33.905200, 35.506300 | Beirut / بيروت | Beirut / بيروت | LBN11061
+- المرفأ / مرفأ بيروت / مرفأ | Marfaa / Beirut Port / Port | 33.898900, 35.512400 | Beirut / بيروت | Beirut / بيروت | LBN11081
+- المدوّر / مدور / المدور | Medawar / Medouar | 33.898147, 35.527267 | Beirut / بيروت | Beirut / بيروت | LBN11038
+- الكرنتينا / كرنتينا | Karantina / Quarantina / Qarantina | 33.901200, 35.533500 | Beirut / بيروت | Beirut / بيروت | CUSTOM_KARANTINA

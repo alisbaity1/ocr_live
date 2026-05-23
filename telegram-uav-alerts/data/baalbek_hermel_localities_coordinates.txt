@@ -1,0 +1,7 @@
+# Baalbek-Hermel localities coordinates
+# Format: Arabic aliases | English aliases | lat, lon | district | governorate | pcode
+
+- بعلبك / البعلبك | Baalbek | 34.006111, 36.211944 | Baalbek / بعلبك | Baalbek-Hermel / بعلبك الهرمل | BLK001
+- الهرمل / الهرمل | Hermel | 34.394444, 36.384444 | Hermel / الهرمل | Baalbek-Hermel / بعلبك الهرمل | BLK002
+- بريتال / البريتال | Brital | 33.965556, 36.320000 | Baalbek / بعلبك | Baalbek-Hermel / بعلبك الهرمل | BLK003
+- النبي شيت / النبي شيت | Nabi Chit | 33.950556, 36.109444 | Baalbek / بعلبك | Baalbek-Hermel / بعلبك الهرمل | BLK004

@@ -1,0 +1,8 @@
+# Bekaa localities coordinates
+# Format: Arabic aliases | English aliases | lat, lon | district | governorate | pcode
+
+- زحلة / الزحلة | Zahle | 33.846250, 35.902031 | Zahle / زحلة | Bekaa / البقاع | BKA001
+- شتورة / الشتورة | Chtaura / Shtoura | 33.820278, 35.843611 | Zahle / زحلة | Bekaa / البقاع | BKA002
+- تعلبايا / التعلبايا | Taalabaya / Taalbaya | 33.812222, 35.857222 | Zahle / زحلة | Bekaa / البقاع | BKA003
+- سعدنايل / السعدنايل | Saadnayel | 33.817778, 35.851944 | Zahle / زحلة | Bekaa / البقاع | BKA004
+- قب الياس / القبالياس | Qab Elias | 33.825833, 35.786111 | Zahle / زحلة | Bekaa / البقاع | BKA005
