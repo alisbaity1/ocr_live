@@ -48,6 +48,7 @@ class Settings:
 
     ocr_primary: str
     ocr_fallback: str
+    ocr_min_keep_confidence: int
     tesseract_cmd: str | None
     tessdata_prefix: str | None
     enable_openai_fallback: bool
@@ -59,6 +60,7 @@ class Settings:
     allow_no_location_alerts: bool
     duplicate_window_minutes: int
     save_images: bool
+    debug_location_pipeline: bool
     log_level: str
     image_dir: Path = field(default=ROOT_DIR / "runtime" / "images")
     log_dir: Path = field(default=ROOT_DIR / "logs")
@@ -87,6 +89,7 @@ def load_settings(env_file: str | Path | None = None) -> Settings:
         db_password=os.getenv("DB_PASSWORD", ""),
         ocr_primary=os.getenv("OCR_PRIMARY", "tesseract"),
         ocr_fallback=os.getenv("OCR_FALLBACK", "easyocr"),
+        ocr_min_keep_confidence=_int_env("OCR_MIN_KEEP_CONFIDENCE", 45),
         tesseract_cmd=os.getenv("TESSERACT_CMD") or None,
         tessdata_prefix=os.getenv("TESSDATA_PREFIX") or None,
         enable_openai_fallback=_bool_env("ENABLE_OPENAI_FALLBACK", False),
@@ -97,5 +100,6 @@ def load_settings(env_file: str | Path | None = None) -> Settings:
         allow_no_location_alerts=_bool_env("ALLOW_NO_LOCATION_ALERTS", False),
         duplicate_window_minutes=_int_env("DUPLICATE_WINDOW_MINUTES", 20),
         save_images=_bool_env("SAVE_IMAGES", True),
+        debug_location_pipeline=_bool_env("DEBUG_LOCATION_PIPELINE", False),
         log_level=os.getenv("LOG_LEVEL", "INFO").upper(),
     )

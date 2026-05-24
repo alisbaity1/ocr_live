@@ -14,6 +14,7 @@ from app.processor import AlertProcessor, IncomingMessage, build_test_incoming
 from app.publisher.telegram_publisher import TelegramPublisher
 from app.telegram_client import TelegramIngestion, create_client
 from app.utils.logging import configure_logging
+from app.utils.singleton import singleton_lock
 
 logger = logging.getLogger(__name__)
 
@@ -21,14 +22,18 @@ logger = logging.getLogger(__name__)
 async def run_service() -> None:
     settings = load_settings()
     configure_logging(settings.log_level, settings.log_dir)
-    session_factory = create_session_factory(settings)
-    register_source_channels(session_factory, settings.telegram_source_channels)
-    client = create_client(settings)
-    await client.start()
-    publisher = TelegramPublisher(client, settings.telegram_destination_channel)
-    processor = AlertProcessor(settings, session_factory, publisher)
-    ingestion = TelegramIngestion(settings, client, processor)
-    await ingestion.start()
+    lock_path = settings.image_dir.parent / "telegram-uav-alerts.pid"
+    with singleton_lock(lock_path) as acquired:
+        if not acquired:
+            return
+        session_factory = create_session_factory(settings)
+        register_source_channels(session_factory, settings.telegram_source_channels)
+        client = create_client(settings)
+        await client.start()
+        publisher = TelegramPublisher(client, settings.telegram_destination_channel)
+        processor = AlertProcessor(settings, session_factory, publisher)
+        ingestion = TelegramIngestion(settings, client, processor)
+        await ingestion.start()
 
 
 async def test_text(text: str) -> None:

@@ -87,12 +87,19 @@ class AlertProcessor:
                 and (
                     "bottom_strip_candidate_only" in ocr_result.notes
                     or "bottom_strip_high_confidence_only" in ocr_result.notes
+                    or "bottom_strip_candidate_collected" in ocr_result.notes
                 )
-                and len(ocr_result.text or "") <= 1200
+                and len(ocr_result.text or "") <= 5000
             )
             if classification.alert_type != "not_relevant" or should_resolve_image:
                 resolver = LocationResolver(repo.load_enabled_locations(), repo.load_aliases())
-                extractor = LocationExtractor(resolver, self.settings.min_location_confidence)
+                extractor = LocationExtractor(
+                    resolver,
+                    self.settings.min_location_confidence,
+                    fuzzy_threshold=88 if incoming.image_path else 94,
+                    debug=self.settings.debug_location_pipeline,
+                    debug_source=f"{incoming.source_channel}:{incoming.telegram_message_id}",
+                )
                 locations = extractor.extract(merged_text)
             else:
                 locations = []
@@ -170,6 +177,8 @@ class AlertProcessor:
             incoming.telegram_date,
             no_location=not publishable_locations,
         )
+        if self.settings.debug_location_pipeline:
+            self._write_publish_debug(incoming, publishable_locations, text)
         if repo.recently_published_duplicate(
             self.settings.telegram_destination_channel,
             text,
@@ -194,6 +203,25 @@ class AlertProcessor:
             logger.exception("publish failed", extra={"_error": str(exc)})
             repo.add_publish_status(classified_id, self.settings.telegram_destination_channel, text, "failed", error=str(exc))
             return ProcessResult("failed", "publish_failed", classification, publishable_locations, text)
+
+    @staticmethod
+    def _write_publish_debug(incoming: IncomingMessage, locations: list[ResolvedLocation], text: str) -> None:
+        import json
+
+        try:
+            debug_dir = Path("runtime") / "debug" / "pipeline"
+            debug_dir.mkdir(parents=True, exist_ok=True)
+            safe_source = incoming.source_channel.replace("@", "").replace("/", "_")
+            path = debug_dir / f"{safe_source}_{incoming.telegram_message_id}_publish.json"
+            payload = {
+                "source": incoming.source_channel,
+                "telegram_message_id": incoming.telegram_message_id,
+                "final_publish_locations": [loc.name_ar for loc in locations],
+                "published_text": text,
+            }
+            path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+        except Exception:
+            pass
 
 
 def build_test_incoming(text: str, image_path: str | None = None) -> IncomingMessage:

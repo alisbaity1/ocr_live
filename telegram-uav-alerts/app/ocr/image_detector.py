@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+from pathlib import Path
 
 import cv2
 import numpy as np
@@ -53,53 +54,107 @@ def crop_bottom_white_strip(image: np.ndarray) -> ImageRegion | None:
     return ImageRegion("bottom_strip", crop, f"bottom white label strip y={start}:{end_y}")
 
 
-def split_bottom_strip_cells(region: ImageRegion) -> list[ImageRegion]:
+def split_bottom_strip_cells(
+    region: ImageRegion,
+    debug_dir: str | Path | None = None,
+    image_stem: str = "image",
+) -> list[ImageRegion]:
     image = region.image
     height, width = image.shape[:2]
     if height < 35 or width < 160:
         return []
 
     gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
-    dark = cv2.inRange(gray, 0, 185)
+    dark = cv2.inRange(gray, 0, 190)
     vertical = cv2.dilate(dark, np.ones((9, 1), np.uint8), iterations=1)
     vertical = cv2.morphologyEx(
         vertical,
         cv2.MORPH_OPEN,
-        np.ones((max(10, int(height * 0.35)), 1), np.uint8),
+        np.ones((max(8, int(height * 0.25)), 1), np.uint8),
     )
     column_fraction = (vertical > 0).mean(axis=0)
-    separator_columns = np.where(column_fraction > 0.18)[0]
-    if separator_columns.size == 0:
-        return []
+    separator_columns = np.where(column_fraction > 0.10)[0]
 
+    groups = _group_columns(separator_columns, max_gap=8)
+    separators: set[int] = set()
+    for start, end in groups:
+        group_width = end - start + 1
+        if group_width <= max(36, int(width * 0.035)):
+            center = (start + end) // 2
+            if 20 < center < width - 20:
+                separators.add(center)
+
+    boundaries = _boundaries_from_separators(width, sorted(separators))
+    boundaries = _split_wide_cells_with_whitespace(gray, boundaries)
+    cells = _cells_from_boundaries(image, boundaries)
+    _save_cell_debug(image, cells, boundaries, debug_dir, image_stem)
+    return cells
+
+
+def _group_columns(columns: np.ndarray, max_gap: int) -> list[tuple[int, int]]:
+    if columns.size == 0:
+        return []
     groups: list[tuple[int, int]] = []
-    start = int(separator_columns[0])
+    start = int(columns[0])
     previous = start
-    for value in separator_columns[1:]:
+    for value in columns[1:]:
         value = int(value)
-        if value - previous > 8:
+        if value - previous > max_gap:
             groups.append((start, previous))
             start = value
         previous = value
     groups.append((start, previous))
+    return groups
 
-    separators: list[int] = []
-    for start, end in groups:
-        group_width = end - start + 1
-        if group_width <= 26:
-            separators.append((start + end) // 2)
 
-    separators = sorted(set(x for x in separators if 30 < x < width - 30))
-    boundaries = [0, *separators, width]
+def _boundaries_from_separators(width: int, separators: list[int]) -> list[int]:
+    separators = sorted(set(x for x in separators if 20 < x < width - 20))
+    return [0, *separators, width]
+
+
+def _split_wide_cells_with_whitespace(gray: np.ndarray, boundaries: list[int]) -> list[int]:
+    height, width = gray.shape[:2]
+    dynamic_min_width = max(42, min(76, int(width * 0.055)))
+    output = set(boundaries)
+    for left, right in zip(boundaries, boundaries[1:]):
+        cell_width = right - left
+        if cell_width < max(240, int(width * 0.24)):
+            continue
+        crop = gray[:, left:right]
+        dark = cv2.inRange(crop, 0, 205)
+        # Remove very thin vertical separator artifacts; the remaining projection approximates text ink.
+        opened = cv2.morphologyEx(dark, cv2.MORPH_OPEN, np.ones((2, 2), np.uint8))
+        projection = (opened > 0).mean(axis=0)
+        smooth = np.convolve(projection, np.ones(11) / 11, mode="same")
+        gap_columns = np.where(smooth < 0.012)[0]
+        gaps = _group_columns(gap_columns, max_gap=4)
+        candidates: list[tuple[int, int, int]] = []
+        for gap_start, gap_end in gaps:
+            gap_width = gap_end - gap_start + 1
+            center = left + ((gap_start + gap_end) // 2)
+            if gap_width < 18:
+                continue
+            if center - left < dynamic_min_width or right - center < dynamic_min_width:
+                continue
+            candidates.append((gap_width, abs(center - (left + right) // 2), center))
+        if candidates:
+            candidates.sort(key=lambda item: (-item[0], item[1]))
+            output.add(candidates[0][2])
+    return sorted(output)
+
+
+def _cells_from_boundaries(image: np.ndarray, boundaries: list[int]) -> list[ImageRegion]:
+    height, width = image.shape[:2]
+    dynamic_min_width = max(38, min(70, int(width * 0.045)))
     cells: list[ImageRegion] = []
     for idx, (left, right) in enumerate(zip(boundaries, boundaries[1:])):
         cell_width = right - left
-        if cell_width < 70:
+        if cell_width < dynamic_min_width:
             continue
-        pad = 12
+        pad = min(8, max(3, int(cell_width * 0.04)))
         x1 = max(0, left + pad)
         x2 = min(width, right - pad)
-        if x2 - x1 < 55:
+        if x2 - x1 < max(30, dynamic_min_width - 10):
             continue
         cells.append(
             ImageRegion(
@@ -109,6 +164,28 @@ def split_bottom_strip_cells(region: ImageRegion) -> list[ImageRegion]:
             )
         )
     return cells
+
+
+def _save_cell_debug(
+    image: np.ndarray,
+    cells: list[ImageRegion],
+    boundaries: list[int],
+    debug_dir: str | Path | None,
+    image_stem: str,
+) -> None:
+    if not debug_dir:
+        return
+    try:
+        target = Path(debug_dir)
+        target.mkdir(parents=True, exist_ok=True)
+        visual = image.copy()
+        for boundary in boundaries:
+            cv2.line(visual, (boundary, 0), (boundary, image.shape[0] - 1), (0, 0, 255), 2)
+        for idx, cell in enumerate(cells):
+            cv2.imwrite(str(target / f"{image_stem}_cell_{idx}.jpg"), cell.image)
+        cv2.imwrite(str(target / f"{image_stem}_cells.jpg"), visual)
+    except Exception:
+        pass
 
 
 def crop_without_logo(image: np.ndarray) -> ImageRegion:

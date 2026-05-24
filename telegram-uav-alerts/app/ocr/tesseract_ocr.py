@@ -27,14 +27,14 @@ def configure_tesseract(settings: Settings) -> None:
         os.environ["TESSDATA_PREFIX"] = settings.tessdata_prefix
 
 
-def run_tesseract(image, lang: str = "ara+eng", config: str = "--psm 6") -> OcrEngineResult:
+def run_tesseract(image, lang: str = "ara+eng", config: str = "--psm 6", timeout: int = 10) -> OcrEngineResult:
     try:
         data = pytesseract.image_to_data(
             image,
             lang=lang,
             config=config,
             output_type=pytesseract.Output.DICT,
-            timeout=10,
+            timeout=timeout,
         )
     except Exception as exc:
         logger.warning("tesseract failed", extra={"_error": str(exc)})
