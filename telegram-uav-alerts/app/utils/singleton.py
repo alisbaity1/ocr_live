@@ -67,9 +67,15 @@ def _pid_running_windows(pid: int) -> bool:
     try:
         process_query_limited_information = 0x1000
         handle = ctypes.windll.kernel32.OpenProcess(process_query_limited_information, False, pid)
-        if handle:
+        if not handle:
+            return False
+        exit_code = ctypes.c_ulong()
+        still_active = 259
+        try:
+            if not ctypes.windll.kernel32.GetExitCodeProcess(handle, ctypes.byref(exit_code)):
+                return False
+            return exit_code.value == still_active
+        finally:
             ctypes.windll.kernel32.CloseHandle(handle)
-            return True
-        return False
     except Exception:
         return False

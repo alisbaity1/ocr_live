@@ -1,0 +1,392 @@
+{
+  "image_mode": "map_circle",
+  "circle_count": 5,
+  "resolved_locations": [
+    {
+      "circle_id": 2,
+      "location_id": 497,
+      "official_name_ar": "قاسمية",
+      "score": 0.928,
+      "label_text": "قاسمية"
+    }
+  ],
+  "unresolved_circles": [
+    1,
+    3,
+    4,
+    5
+  ],
+  "ambiguous_circles": [],
+  "raw_ocr_labels": [
+    {
+      "raw_text": "sii",
+      "normalized_text": "sii",
+      "bbox": [
+        480,
+        114,
+        488,
+        123
+      ],
+      "center_x": 484.0,
+      "center_y": 118.5,
+      "ocr_confidence": 35.0,
+      "language_hint": "en",
+      "engine": "tesseract:upscaled_2x:eng:--psm 11:token"
+    },
+    {
+      "raw_text": "كوي",
+      "normalized_text": "كوي",
+      "bbox": [
+        495,
+        114,
+        528,
+        125
+      ],
+      "center_x": 511.5,
+      "center_y": 119.5,
+      "ocr_confidence": 38.0,
+      "language_hint": "ar",
+      "engine": "tesseract:original:ara+eng:--psm 11:token"
+    },
+    {
+      "raw_text": "hill",
+      "normalized_text": "hill",
+      "bbox": [
+        470,
+        112,
+        490,
+        132
+      ],
+      "center_x": 480.0,
+      "center_y": 122.0,
+      "ocr_confidence": 36.0,
+      "language_hint": "en",
+      "engine": "tesseract:circle_1_upscaled_2x:eng:--psm 11:token"
+    },
+    {
+      "raw_text": "sii كوترية‎",
+      "normalized_text": "sii كوتريه",
+      "bbox": [
+        480,
+        112,
+        513,
+        132
+      ],
+      "center_x": 496.5,
+      "center_y": 122.0,
+      "ocr_confidence": 45.0,
+      "language_hint": "ar",
+      "engine": "grouped_line_0:n2"
+    },
+    {
+      "raw_text": "كوترية‎ sii",
+      "normalized_text": "كوتريه sii",
+      "bbox": [
+        480,
+        112,
+        513,
+        132
+      ],
+      "center_x": 496.5,
+      "center_y": 122.0,
+      "ocr_confidence": 45.0,
+      "language_hint": "ar",
+      "engine": "grouped_line_0:n2"
+    },
+    {
+      "raw_text": "كوترية‎",
+      "normalized_text": "كوتريه",
+      "bbox": [
+        493,
+        112,
+        513,
+        132
+      ],
+      "center_x": 503.0,
+      "center_y": 122.0,
+      "ocr_confidence": 55.0,
+      "language_hint": "ar",
+      "engine": "tesseract:circle_1_upscaled_2x:ara+eng:--psm 11:token"
+    },
+    {
+      "raw_text": "مزرعة",
+      "normalized_text": "مزرعه",
+      "bbox": [
+        516,
+        112,
+        536,
+        132
+      ],
+      "center_x": 526.0,
+      "center_y": 122.0,
+      "ocr_confidence": 39.0,
+      "language_hint": "ar",
+      "engine": "tesseract:circle_1_upscaled_2x:ara+eng:--psm 11:token"
+    },
+    {
+      "raw_text": "مطرية‎",
+      "normalized_text": "مطريه",
+      "bbox": [
+        468,
+        204,
+        504,
+        216
+      ],
+      "center_x": 486.0,
+      "center_y": 210.0,
+      "ocr_confidence": 46.0,
+      "language_hint": "ar",
+      "engine": "tesseract:circle_1_upscaled_2x:ara+eng:--psm 11:token"
+    },
+    {
+      "raw_text": "قاسمية",
+      "normalized_text": "قاسميه",
+      "bbox": [
+        384,
+        235,
+        410,
+        243
+      ],
+      "center_x": 397.0,
+      "center_y": 239.0,
+      "ocr_confidence": 54.0,
+      "language_hint": "ar",
+      "engine": "tesseract:circle_2_upscaled_2x:ara+eng:--psm 11:token"
+    },
+    {
+      "raw_text": "رخال",
+      "normalized_text": "رخال",
+      "bbox": [
+        444,
+        281,
+        462,
+        290
+      ],
+      "center_x": 453.0,
+      "center_y": 285.5,
+      "ocr_confidence": 65.0,
+      "language_hint": "ar",
+      "engine": "tesseract:circle_2_upscaled_2x:ara+eng:--psm 11:token"
+    },
+    {
+      "raw_text": "حال",
+      "normalized_text": "حال",
+      "bbox": [
+        446,
+        285,
+        459,
+        288
+      ],
+      "center_x": 452.5,
+      "center_y": 286.5,
+      "ocr_confidence": 46.0,
+      "language_hint": "ar",
+      "engine": "tesseract:upscaled_2x:ara+eng:--psm 11:token"
+    },
+    {
+      "raw_text": "لاا",
+      "normalized_text": "لاا",
+      "bbox": [
+        469,
+        351,
+        479,
+        355
+      ],
+      "center_x": 474.0,
+      "center_y": 353.0,
+      "ocr_confidence": 52.0,
+      "language_hint": "ar",
+      "engine": "tesseract:circle_3_upscaled_2x:ara+eng:--psm 11:token"
+    },
+    {
+      "raw_text": "Type",
+      "normalized_text": "type",
+      "bbox": [
+        252,
+        388,
+        285,
+        407
+      ],
+      "center_x": 268.5,
+      "center_y": 397.5,
+      "ocr_confidence": 62.0,
+      "language_hint": "en",
+      "engine": "tesseract:circle_5_upscaled_2x:eng:--psm 11:token"
+    }
+  ],
+  "selected_candidates": [
+    {
+      "circle_id": 2,
+      "label_text": "قاسمية",
+      "label_bbox": [
+        384,
+        235,
+        410,
+        243
+      ],
+      "location": {
+        "location_id": 497,
+        "name_ar": "قاسمية",
+        "name_en": "Qasmiye"
+      },
+      "score": 0.928,
+      "ocr_confidence": 54.0,
+      "resolver_confidence": 100.0,
+      "distance_ratio": 0.127,
+      "bbox_inside_ratio": 1.0,
+      "reason": "exact_alias_match:txt_primary_ar"
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "circle_id": 1,
+      "label_text": "sii",
+      "bbox": [
+        480,
+        114,
+        488,
+        123
+      ],
+      "ocr_confidence": 35.0,
+      "reason": "outside_circle_geometry",
+      "distance_ratio": 1.178,
+      "bbox_inside_ratio": 0.0
+    },
+    {
+      "circle_id": 1,
+      "label_text": "كوي",
+      "bbox": [
+        495,
+        114,
+        528,
+        125
+      ],
+      "ocr_confidence": 38.0,
+      "reason": "outside_circle_geometry",
+      "distance_ratio": 1.235,
+      "bbox_inside_ratio": 0.0
+    },
+    {
+      "circle_id": 1,
+      "label_text": "hill",
+      "bbox": [
+        470,
+        112,
+        490,
+        132
+      ],
+      "ocr_confidence": 36.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.12,
+      "bbox_inside_ratio": 0.333
+    },
+    {
+      "circle_id": 1,
+      "label_text": "sii كوترية‎",
+      "bbox": [
+        480,
+        112,
+        513,
+        132
+      ],
+      "ocr_confidence": 45.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.116,
+      "bbox_inside_ratio": 0.333
+    },
+    {
+      "circle_id": 1,
+      "label_text": "كوترية‎ sii",
+      "bbox": [
+        480,
+        112,
+        513,
+        132
+      ],
+      "ocr_confidence": 45.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.116,
+      "bbox_inside_ratio": 0.333
+    },
+    {
+      "circle_id": 1,
+      "label_text": "كوترية‎",
+      "bbox": [
+        493,
+        112,
+        513,
+        132
+      ],
+      "ocr_confidence": 55.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.14,
+      "bbox_inside_ratio": 0.333
+    },
+    {
+      "circle_id": 1,
+      "label_text": "مطرية‎",
+      "bbox": [
+        468,
+        204,
+        504,
+        216
+      ],
+      "ocr_confidence": 46.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.602,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 3,
+      "label_text": "رخال",
+      "bbox": [
+        444,
+        281,
+        462,
+        290
+      ],
+      "ocr_confidence": 65.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.094,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 3,
+      "label_text": "حال",
+      "bbox": [
+        446,
+        285,
+        459,
+        288
+      ],
+      "ocr_confidence": 46.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.087,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 5,
+      "label_text": "Type",
+      "bbox": [
+        252,
+        388,
+        285,
+        407
+      ],
+      "ocr_confidence": 62.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.188,
+      "bbox_inside_ratio": 0.2
+    }
+  ],
+  "overall_confidence": 0.928,
+  "shadow_mode": true,
+  "notes": "map_circle_shadow_mode",
+  "timings": {
+    "circle_detection_ms": 0,
+    "map_ocr_ms": 5194,
+    "resolution_ms": 6,
+    "scoring_ms": 1,
+    "total_ms": 5205
+  }
+}

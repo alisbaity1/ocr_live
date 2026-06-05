@@ -1,0 +1,1437 @@
+{
+  "image_mode": "map_circle",
+  "circle_count": 2,
+  "resolved_locations": [
+    {
+      "circle_id": 2,
+      "location_id": 44,
+      "official_name_ar": "تبنين",
+      "score": 0.888,
+      "label_text": "Tibnine"
+    },
+    {
+      "circle_id": 2,
+      "location_id": 544,
+      "official_name_ar": "حي السلم",
+      "score": 0.86,
+      "label_text": "=ل سلم"
+    },
+    {
+      "circle_id": 2,
+      "location_id": 41,
+      "official_name_ar": "سلطانية",
+      "score": 0.86,
+      "label_text": "السلطانية"
+    },
+    {
+      "circle_id": 1,
+      "location_id": 432,
+      "official_name_ar": "شحور",
+      "score": 0.86,
+      "label_text": "شحور"
+    },
+    {
+      "circle_id": 2,
+      "location_id": 79,
+      "official_name_ar": "كفرصير",
+      "score": 0.84,
+      "label_text": "كفرصير سيرالفدبية"
+    }
+  ],
+  "unresolved_circles": [],
+  "ambiguous_circles": [
+    2
+  ],
+  "raw_ocr_labels": [
+    {
+      "raw_text": "dye",
+      "normalized_text": "dye",
+      "bbox": [
+        439,
+        605,
+        458,
+        623
+      ],
+      "center_x": 448.5,
+      "center_y": 614.0,
+      "ocr_confidence": 47.0,
+      "language_hint": "en",
+      "engine": "tesseract:circle_2_upscaled_2x:eng:--psm 11:token"
+    },
+    {
+      "raw_text": "صير",
+      "normalized_text": "صير",
+      "bbox": [
+        439,
+        605,
+        460,
+        623
+      ],
+      "center_x": 449.5,
+      "center_y": 614.0,
+      "ocr_confidence": 84.0,
+      "language_hint": "ar",
+      "engine": "tesseract:circle_2_upscaled_2x:ara+eng:--psm 11:token"
+    },
+    {
+      "raw_text": "صير كقر",
+      "normalized_text": "صير كقر",
+      "bbox": [
+        439,
+        605,
+        481,
+        623
+      ],
+      "center_x": 460.0,
+      "center_y": 614.0,
+      "ocr_confidence": 84.0,
+      "language_hint": "ar",
+      "engine": "grouped_line_0:n2"
+    },
+    {
+      "raw_text": "كقر صير",
+      "normalized_text": "كقر صير",
+      "bbox": [
+        439,
+        605,
+        481,
+        623
+      ],
+      "center_x": 460.0,
+      "center_y": 614.0,
+      "ocr_confidence": 84.0,
+      "language_hint": "ar",
+      "engine": "grouped_line_0:n2"
+    },
+    {
+      "raw_text": "كقر",
+      "normalized_text": "كقر",
+      "bbox": [
+        464,
+        605,
+        481,
+        623
+      ],
+      "center_x": 472.5,
+      "center_y": 614.0,
+      "ocr_confidence": 84.0,
+      "language_hint": "ar",
+      "engine": "tesseract:circle_2_upscaled_2x:ara+eng:--psm 11:token"
+    },
+    {
+      "raw_text": "صير كقر بيه",
+      "normalized_text": "صير كقر بيه",
+      "bbox": [
+        439,
+        605,
+        558,
+        624
+      ],
+      "center_x": 498.5,
+      "center_y": 614.5,
+      "ocr_confidence": 72.33333333333333,
+      "language_hint": "ar",
+      "engine": "grouped_line_0:n3"
+    },
+    {
+      "raw_text": "بيه كقر صير",
+      "normalized_text": "بيه كقر صير",
+      "bbox": [
+        439,
+        605,
+        558,
+        624
+      ],
+      "center_x": 498.5,
+      "center_y": 614.5,
+      "ocr_confidence": 72.33333333333333,
+      "language_hint": "ar",
+      "engine": "grouped_line_0:n3"
+    },
+    {
+      "raw_text": "كقر بيه",
+      "normalized_text": "كقر بيه",
+      "bbox": [
+        464,
+        605,
+        558,
+        624
+      ],
+      "center_x": 511.0,
+      "center_y": 614.5,
+      "ocr_confidence": 66.5,
+      "language_hint": "ar",
+      "engine": "grouped_line_0:n2"
+    },
+    {
+      "raw_text": "بيه كقر",
+      "normalized_text": "بيه كقر",
+      "bbox": [
+        464,
+        605,
+        558,
+        624
+      ],
+      "center_x": 511.0,
+      "center_y": 614.5,
+      "ocr_confidence": 66.5,
+      "language_hint": "ar",
+      "engine": "grouped_line_0:n2"
+    },
+    {
+      "raw_text": "كفرصير سيرالفدبية",
+      "normalized_text": "كفرصير سيرالفدبيه",
+      "bbox": [
+        379,
+        603,
+        484,
+        629
+      ],
+      "center_x": 431.5,
+      "center_y": 616.0,
+      "ocr_confidence": 47.72967910241311,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_2"
+    },
+    {
+      "raw_text": "الغربية",
+      "normalized_text": "الغربيه",
+      "bbox": [
+        386,
+        612,
+        414,
+        624
+      ],
+      "center_x": 400.0,
+      "center_y": 618.0,
+      "ocr_confidence": 87.0,
+      "language_hint": "ar",
+      "engine": "tesseract:circle_2_upscaled_2x:ara+eng:--psm 11:token"
+    },
+    {
+      "raw_text": "الغربية سين",
+      "normalized_text": "الغربيه سين",
+      "bbox": [
+        386,
+        612,
+        435,
+        624
+      ],
+      "center_x": 410.5,
+      "center_y": 618.0,
+      "ocr_confidence": 72.0,
+      "language_hint": "ar",
+      "engine": "grouped_line_0:n2"
+    },
+    {
+      "raw_text": "سين الغربية",
+      "normalized_text": "سين الغربيه",
+      "bbox": [
+        386,
+        612,
+        435,
+        624
+      ],
+      "center_x": 410.5,
+      "center_y": 618.0,
+      "ocr_confidence": 72.0,
+      "language_hint": "ar",
+      "engine": "grouped_line_0:n2"
+    },
+    {
+      "raw_text": "سين",
+      "normalized_text": "سين",
+      "bbox": [
+        409,
+        616,
+        435,
+        624
+      ],
+      "center_x": 422.0,
+      "center_y": 620.0,
+      "ocr_confidence": 57.0,
+      "language_hint": "ar",
+      "engine": "tesseract:upscaled_2x:ara+eng:--psm 11:token"
+    },
+    {
+      "raw_text": "سير",
+      "normalized_text": "سير",
+      "bbox": [
+        416,
+        616,
+        434,
+        624
+      ],
+      "center_x": 425.0,
+      "center_y": 620.0,
+      "ocr_confidence": 92.0,
+      "language_hint": "ar",
+      "engine": "tesseract:circle_2_upscaled_2x:ara+eng:--psm 11:token"
+    },
+    {
+      "raw_text": "بيه",
+      "normalized_text": "بيه",
+      "bbox": [
+        546,
+        622,
+        558,
+        624
+      ],
+      "center_x": 552.0,
+      "center_y": 623.0,
+      "ocr_confidence": 49.0,
+      "language_hint": "ar",
+      "engine": "tesseract:circle_2_upscaled_2x:ara+eng:--psm 11:token"
+    },
+    {
+      "raw_text": "aad",
+      "normalized_text": "aad",
+      "bbox": [
+        424,
+        652,
+        441,
+        658
+      ],
+      "center_x": 432.5,
+      "center_y": 655.0,
+      "ocr_confidence": 31.0,
+      "language_hint": "en",
+      "engine": "tesseract:circle_2_upscaled_2x:eng:--psm 11:token"
+    },
+    {
+      "raw_text": "act",
+      "normalized_text": "act",
+      "bbox": [
+        588,
+        646,
+        610,
+        668
+      ],
+      "center_x": 599.0,
+      "center_y": 657.0,
+      "ocr_confidence": 40.0,
+      "language_hint": "en",
+      "engine": "tesseract:circle_2_upscaled_2x:eng:--psm 11:token"
+    },
+    {
+      "raw_text": "شحور",
+      "normalized_text": "شحور",
+      "bbox": [
+        398,
+        649,
+        435,
+        671
+      ],
+      "center_x": 416.5,
+      "center_y": 660.0,
+      "ocr_confidence": 99.4089663028717,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_2"
+    },
+    {
+      "raw_text": "شرو act",
+      "normalized_text": "شرو act",
+      "bbox": [
+        498,
+        646,
+        610,
+        678
+      ],
+      "center_x": 554.0,
+      "center_y": 662.0,
+      "ocr_confidence": 45.0,
+      "language_hint": "ar",
+      "engine": "grouped_line_1:n2"
+    },
+    {
+      "raw_text": "act شرو",
+      "normalized_text": "act شرو",
+      "bbox": [
+        498,
+        646,
+        610,
+        678
+      ],
+      "center_x": 554.0,
+      "center_y": 662.0,
+      "ocr_confidence": 45.0,
+      "language_hint": "ar",
+      "engine": "grouped_line_1:n2"
+    },
+    {
+      "raw_text": "aad فدون",
+      "normalized_text": "aad فدون",
+      "bbox": [
+        424,
+        652,
+        517,
+        677
+      ],
+      "center_x": 470.5,
+      "center_y": 664.5,
+      "ocr_confidence": 59.804640393909885,
+      "language_hint": "ar",
+      "engine": "grouped_line_1:n2"
+    },
+    {
+      "raw_text": "فدون aad",
+      "normalized_text": "فدون aad",
+      "bbox": [
+        424,
+        652,
+        517,
+        677
+      ],
+      "center_x": 470.5,
+      "center_y": 664.5,
+      "ocr_confidence": 59.804640393909885,
+      "language_hint": "ar",
+      "engine": "grouped_line_1:n2"
+    },
+    {
+      "raw_text": "فدون",
+      "normalized_text": "فدون",
+      "bbox": [
+        485,
+        655,
+        517,
+        677
+      ],
+      "center_x": 501.0,
+      "center_y": 666.0,
+      "ocr_confidence": 88.60928078781977,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_2"
+    },
+    {
+      "raw_text": "شرو",
+      "normalized_text": "شرو",
+      "bbox": [
+        498,
+        655,
+        512,
+        678
+      ],
+      "center_x": 505.0,
+      "center_y": 666.5,
+      "ocr_confidence": 50.0,
+      "language_hint": "ar",
+      "engine": "tesseract:circle_2_upscaled_2x:ara+eng:--psm 11:token"
+    },
+    {
+      "raw_text": "ير سريان ,",
+      "normalized_text": "ير سريان",
+      "bbox": [
+        577,
+        657,
+        625,
+        683
+      ],
+      "center_x": 601.0,
+      "center_y": 670.0,
+      "ocr_confidence": 18.443512513274797,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_2"
+    },
+    {
+      "raw_text": "معر",
+      "normalized_text": "معر",
+      "bbox": [
+        323,
+        695,
+        349,
+        715
+      ],
+      "center_x": 336.0,
+      "center_y": 705.0,
+      "ocr_confidence": 16.644003987312317,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_2"
+    },
+    {
+      "raw_text": "القنطرذ",
+      "normalized_text": "القنطرذ",
+      "bbox": [
+        531,
+        695,
+        575,
+        717
+      ],
+      "center_x": 553.0,
+      "center_y": 706.0,
+      "ocr_confidence": 46.44878159790775,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_2"
+    },
+    {
+      "raw_text": "رية",
+      "normalized_text": "ريه",
+      "bbox": [
+        485,
+        699,
+        501,
+        714
+      ],
+      "center_x": 493.0,
+      "center_y": 706.5,
+      "ocr_confidence": 61.77676247418393,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_2"
+    },
+    {
+      "raw_text": "الم",
+      "normalized_text": "الم",
+      "bbox": [
+        558,
+        702,
+        571,
+        712
+      ],
+      "center_x": 564.5,
+      "center_y": 707.0,
+      "ocr_confidence": 46.0,
+      "language_hint": "ar",
+      "engine": "tesseract:upscaled_2x:ara+eng:--psm 11:token"
+    },
+    {
+      "raw_text": "رية RAN",
+      "normalized_text": "ريه ran",
+      "bbox": [
+        485,
+        699,
+        562,
+        736
+      ],
+      "center_x": 523.5,
+      "center_y": 717.5,
+      "ocr_confidence": 57.38838123709196,
+      "language_hint": "ar",
+      "engine": "grouped_line_3:n2"
+    },
+    {
+      "raw_text": "RAN رية",
+      "normalized_text": "ran ريه",
+      "bbox": [
+        485,
+        699,
+        562,
+        736
+      ],
+      "center_x": 523.5,
+      "center_y": 717.5,
+      "ocr_confidence": 57.38838123709196,
+      "language_hint": "ar",
+      "engine": "grouped_line_3:n2"
+    },
+    {
+      "raw_text": "RAN",
+      "normalized_text": "ran",
+      "bbox": [
+        528,
+        706,
+        562,
+        736
+      ],
+      "center_x": 545.0,
+      "center_y": 721.0,
+      "ocr_confidence": 53.0,
+      "language_hint": "en",
+      "engine": "tesseract:circle_2_upscaled_2x:eng:--psm 11:token"
+    },
+    {
+      "raw_text": "كبفا",
+      "normalized_text": "كبفا",
+      "bbox": [
+        438,
+        723,
+        463,
+        739
+      ],
+      "center_x": 450.5,
+      "center_y": 731.0,
+      "ocr_confidence": 66.11615915610237,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_2"
+    },
+    {
+      "raw_text": "las",
+      "normalized_text": "las",
+      "bbox": [
+        440,
+        725,
+        456,
+        738
+      ],
+      "center_x": 448.0,
+      "center_y": 731.5,
+      "ocr_confidence": 85.0,
+      "language_hint": "en",
+      "engine": "tesseract:upscaled_2x:eng:--psm 11:token"
+    },
+    {
+      "raw_text": "ديدكيفا",
+      "normalized_text": "ديدكيفا",
+      "bbox": [
+        437,
+        722,
+        479,
+        742
+      ],
+      "center_x": 458.0,
+      "center_y": 732.0,
+      "ocr_confidence": 43.50430290663518,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_1"
+    },
+    {
+      "raw_text": "قبريخاً \"",
+      "normalized_text": "قبريخا",
+      "bbox": [
+        533,
+        739,
+        571,
+        761
+      ],
+      "center_x": 552.0,
+      "center_y": 750.0,
+      "ocr_confidence": 19.165236416616434,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_2"
+    },
+    {
+      "raw_text": "للش",
+      "normalized_text": "للش",
+      "bbox": [
+        437,
+        748,
+        454,
+        761
+      ],
+      "center_x": 445.5,
+      "center_y": 754.5,
+      "ocr_confidence": 71.40779521735647,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_1"
+    },
+    {
+      "raw_text": "=ل سلم",
+      "normalized_text": "ل سلم",
+      "bbox": [
+        522,
+        776,
+        562,
+        802
+      ],
+      "center_x": 542.0,
+      "center_y": 789.0,
+      "ocr_confidence": 50.11540264603125,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_2"
+    },
+    {
+      "raw_text": "الئل",
+      "normalized_text": "اليل",
+      "bbox": [
+        471,
+        810,
+        495,
+        828
+      ],
+      "center_x": 483.0,
+      "center_y": 819.0,
+      "ocr_confidence": 36.0,
+      "language_hint": "ar",
+      "engine": "tesseract:upscaled_2x:ara+eng:--psm 11:token"
+    },
+    {
+      "raw_text": "السلطانية",
+      "normalized_text": "السلطانيه",
+      "bbox": [
+        445,
+        811,
+        497,
+        831
+      ],
+      "center_x": 471.0,
+      "center_y": 821.0,
+      "ocr_confidence": 45.873002239070594,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_2"
+    },
+    {
+      "raw_text": "دير عامص السلطانية",
+      "normalized_text": "دير عامص السلطانيه",
+      "bbox": [
+        341,
+        811,
+        497,
+        848
+      ],
+      "center_x": 419.0,
+      "center_y": 829.5,
+      "ocr_confidence": 66.01759203960141,
+      "language_hint": "ar",
+      "engine": "grouped_line_7:n2"
+    },
+    {
+      "raw_text": "السلطانية دير عامص",
+      "normalized_text": "السلطانيه دير عامص",
+      "bbox": [
+        341,
+        811,
+        497,
+        848
+      ],
+      "center_x": 419.0,
+      "center_y": 829.5,
+      "ocr_confidence": 66.01759203960141,
+      "language_hint": "ar",
+      "engine": "grouped_line_7:n2"
+    },
+    {
+      "raw_text": "دير عامص",
+      "normalized_text": "دير عامص",
+      "bbox": [
+        341,
+        824,
+        399,
+        848
+      ],
+      "center_x": 370.0,
+      "center_y": 836.0,
+      "ocr_confidence": 86.16218184013223,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_2"
+    },
+    {
+      "raw_text": "عامصض",
+      "normalized_text": "عامصض",
+      "bbox": [
+        346,
+        830,
+        406,
+        842
+      ],
+      "center_x": 376.0,
+      "center_y": 836.0,
+      "ocr_confidence": 65.0,
+      "language_hint": "ar",
+      "engine": "tesseract:circle_2_upscaled_2x:ara+eng:--psm 11:token"
+    },
+    {
+      "raw_text": "دير",
+      "normalized_text": "دير",
+      "bbox": [
+        380,
+        828,
+        394,
+        844
+      ],
+      "center_x": 387.0,
+      "center_y": 836.0,
+      "ocr_confidence": 45.0,
+      "language_hint": "ar",
+      "engine": "tesseract:circle_2_upscaled_2x:ara+eng:--psm 11:token"
+    },
+    {
+      "raw_text": "دير Tibnine",
+      "normalized_text": "دير tibnine",
+      "bbox": [
+        380,
+        828,
+        505,
+        855
+      ],
+      "center_x": 442.5,
+      "center_y": 841.5,
+      "ocr_confidence": 72.4987879652843,
+      "language_hint": "ar",
+      "engine": "grouped_line_8:n2"
+    },
+    {
+      "raw_text": "Tibnine دير",
+      "normalized_text": "tibnine دير",
+      "bbox": [
+        380,
+        828,
+        505,
+        855
+      ],
+      "center_x": 442.5,
+      "center_y": 841.5,
+      "ocr_confidence": 72.4987879652843,
+      "language_hint": "ar",
+      "engine": "grouped_line_8:n2"
+    },
+    {
+      "raw_text": "Tibnine",
+      "normalized_text": "tibnine",
+      "bbox": [
+        449,
+        833,
+        505,
+        855
+      ],
+      "center_x": 477.0,
+      "center_y": 844.0,
+      "ocr_confidence": 99.99757593056859,
+      "language_hint": "en",
+      "engine": "easyocr:circle_2"
+    },
+    {
+      "raw_text": "برعشيت",
+      "normalized_text": "برعشيت",
+      "bbox": [
+        494,
+        861,
+        547,
+        886
+      ],
+      "center_x": 520.5,
+      "center_y": 873.5,
+      "ocr_confidence": 58.90505318775443,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_2"
+    },
+    {
+      "raw_text": "برعشيت Mei",
+      "normalized_text": "برعشيت mei",
+      "bbox": [
+        494,
+        861,
+        625,
+        891
+      ],
+      "center_x": 559.5,
+      "center_y": 876.0,
+      "ocr_confidence": 78.29775812692776,
+      "language_hint": "ar",
+      "engine": "grouped_line_9:n2"
+    },
+    {
+      "raw_text": "Mei برعشيت",
+      "normalized_text": "mei برعشيت",
+      "bbox": [
+        494,
+        861,
+        625,
+        891
+      ],
+      "center_x": 559.5,
+      "center_y": 876.0,
+      "ocr_confidence": 78.29775812692776,
+      "language_hint": "ar",
+      "engine": "grouped_line_9:n2"
+    },
+    {
+      "raw_text": "Mei",
+      "normalized_text": "mei",
+      "bbox": [
+        593,
+        873,
+        625,
+        891
+      ],
+      "center_x": 609.0,
+      "center_y": 882.0,
+      "ocr_confidence": 97.69046306610107,
+      "language_hint": "en",
+      "engine": "easyocr:circle_2"
+    }
+  ],
+  "selected_candidates": [
+    {
+      "circle_id": 1,
+      "label_text": "شحور",
+      "label_bbox": [
+        398,
+        649,
+        435,
+        671
+      ],
+      "location": {
+        "location_id": 432,
+        "name_ar": "شحور",
+        "name_en": "Chahour"
+      },
+      "score": 0.86,
+      "ocr_confidence": 99.41,
+      "resolver_confidence": 100.0,
+      "distance_ratio": 1.27,
+      "bbox_inside_ratio": 0.0,
+      "reason": "exact_alias_match:txt_primary_ar"
+    },
+    {
+      "circle_id": 2,
+      "label_text": "كفرصير سيرالفدبية",
+      "label_bbox": [
+        379,
+        603,
+        484,
+        629
+      ],
+      "location": {
+        "location_id": 79,
+        "name_ar": "كفرصير",
+        "name_en": "Kfar Sir"
+      },
+      "score": 0.84,
+      "ocr_confidence": 47.73,
+      "resolver_confidence": 100.0,
+      "distance_ratio": 1.257,
+      "bbox_inside_ratio": 0.0,
+      "reason": "near_circle_label:exact_alias_match:txt_primary_ar"
+    },
+    {
+      "circle_id": 2,
+      "label_text": "=ل سلم",
+      "label_bbox": [
+        522,
+        776,
+        562,
+        802
+      ],
+      "location": {
+        "location_id": 544,
+        "name_ar": "حي السلم",
+        "name_en": "Hay el Sellom"
+      },
+      "score": 0.86,
+      "ocr_confidence": 50.12,
+      "resolver_confidence": 92.0,
+      "distance_ratio": 0.8,
+      "bbox_inside_ratio": 1.0,
+      "reason": "near_circle_label:exact_alias_match:txt_generated_al"
+    },
+    {
+      "circle_id": 2,
+      "label_text": "السلطانية",
+      "label_bbox": [
+        445,
+        811,
+        497,
+        831
+      ],
+      "location": {
+        "location_id": 41,
+        "name_ar": "سلطانية",
+        "name_en": "Soultaniye"
+      },
+      "score": 0.86,
+      "ocr_confidence": 45.87,
+      "resolver_confidence": 98.0,
+      "distance_ratio": 0.777,
+      "bbox_inside_ratio": 1.0,
+      "reason": "near_circle_label:exact_alias_match:txt_exact_ar"
+    },
+    {
+      "circle_id": 2,
+      "label_text": "Tibnine",
+      "label_bbox": [
+        449,
+        833,
+        505,
+        855
+      ],
+      "location": {
+        "location_id": 44,
+        "name_ar": "تبنين",
+        "name_en": "Tebnine"
+      },
+      "score": 0.888,
+      "ocr_confidence": 100.0,
+      "resolver_confidence": 98.0,
+      "distance_ratio": 0.997,
+      "bbox_inside_ratio": 0.667,
+      "reason": "near_circle_label:exact_alias_match:txt_exact_en"
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "circle_id": 1,
+      "label_text": "كبفا",
+      "bbox": [
+        438,
+        723,
+        463,
+        739
+      ],
+      "ocr_confidence": 66.12,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.789,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 1,
+      "label_text": "las",
+      "bbox": [
+        440,
+        725,
+        456,
+        738
+      ],
+      "ocr_confidence": 85.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.743,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 1,
+      "label_text": "ديدكيفا",
+      "bbox": [
+        437,
+        722,
+        479,
+        742
+      ],
+      "ocr_confidence": 43.5,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.927,
+      "bbox_inside_ratio": 0.6
+    },
+    {
+      "circle_id": 1,
+      "label_text": "للش",
+      "bbox": [
+        437,
+        748,
+        454,
+        761
+      ],
+      "ocr_confidence": 71.41,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.844,
+      "bbox_inside_ratio": 0.933
+    },
+    {
+      "circle_id": 2,
+      "label_text": "dye",
+      "bbox": [
+        439,
+        605,
+        458,
+        623
+      ],
+      "ocr_confidence": 47.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.233,
+      "bbox_inside_ratio": 0.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "صير",
+      "bbox": [
+        439,
+        605,
+        460,
+        623
+      ],
+      "ocr_confidence": 84.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.231,
+      "bbox_inside_ratio": 0.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "صير كقر",
+      "bbox": [
+        439,
+        605,
+        481,
+        623
+      ],
+      "ocr_confidence": 84.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.215,
+      "bbox_inside_ratio": 0.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "كقر صير",
+      "bbox": [
+        439,
+        605,
+        481,
+        623
+      ],
+      "ocr_confidence": 84.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.215,
+      "bbox_inside_ratio": 0.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "كقر",
+      "bbox": [
+        464,
+        605,
+        481,
+        623
+      ],
+      "ocr_confidence": 84.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.208,
+      "bbox_inside_ratio": 0.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "صير كقر بيه",
+      "bbox": [
+        439,
+        605,
+        558,
+        624
+      ],
+      "ocr_confidence": 72.33,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.225,
+      "bbox_inside_ratio": 0.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "بيه كقر صير",
+      "bbox": [
+        439,
+        605,
+        558,
+        624
+      ],
+      "ocr_confidence": 72.33,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.225,
+      "bbox_inside_ratio": 0.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "كقر بيه",
+      "bbox": [
+        464,
+        605,
+        558,
+        624
+      ],
+      "ocr_confidence": 66.5,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.253,
+      "bbox_inside_ratio": 0.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "بيه كقر",
+      "bbox": [
+        464,
+        605,
+        558,
+        624
+      ],
+      "ocr_confidence": 66.5,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.253,
+      "bbox_inside_ratio": 0.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "سين",
+      "bbox": [
+        409,
+        616,
+        435,
+        624
+      ],
+      "ocr_confidence": 57.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.255,
+      "bbox_inside_ratio": 0.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "سير",
+      "bbox": [
+        416,
+        616,
+        434,
+        624
+      ],
+      "ocr_confidence": 92.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.243,
+      "bbox_inside_ratio": 0.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "aad",
+      "bbox": [
+        424,
+        652,
+        441,
+        658
+      ],
+      "ocr_confidence": 31.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.908,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "شرو act",
+      "bbox": [
+        498,
+        646,
+        610,
+        678
+      ],
+      "ocr_confidence": 45.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.068,
+      "bbox_inside_ratio": 0.467
+    },
+    {
+      "circle_id": 2,
+      "label_text": "act شرو",
+      "bbox": [
+        498,
+        646,
+        610,
+        678
+      ],
+      "ocr_confidence": 45.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.068,
+      "bbox_inside_ratio": 0.467
+    },
+    {
+      "circle_id": 2,
+      "label_text": "aad فدون",
+      "bbox": [
+        424,
+        652,
+        517,
+        677
+      ],
+      "ocr_confidence": 59.8,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.725,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "فدون aad",
+      "bbox": [
+        424,
+        652,
+        517,
+        677
+      ],
+      "ocr_confidence": 59.8,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.725,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "فدون",
+      "bbox": [
+        485,
+        655,
+        517,
+        677
+      ],
+      "ocr_confidence": 88.61,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.754,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "شرو",
+      "bbox": [
+        498,
+        655,
+        512,
+        678
+      ],
+      "ocr_confidence": 50.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.763,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "القنطرذ",
+      "bbox": [
+        531,
+        695,
+        575,
+        717
+      ],
+      "ocr_confidence": 46.45,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.821,
+      "bbox_inside_ratio": 0.933
+    },
+    {
+      "circle_id": 2,
+      "label_text": "رية",
+      "bbox": [
+        485,
+        699,
+        501,
+        714
+      ],
+      "ocr_confidence": 61.78,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.367,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "الم",
+      "bbox": [
+        558,
+        702,
+        571,
+        712
+      ],
+      "ocr_confidence": 46.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.92,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "رية RAN",
+      "bbox": [
+        485,
+        699,
+        562,
+        736
+      ],
+      "ocr_confidence": 57.39,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.518,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "RAN رية",
+      "bbox": [
+        485,
+        699,
+        562,
+        736
+      ],
+      "ocr_confidence": 57.39,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.518,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "RAN",
+      "bbox": [
+        528,
+        706,
+        562,
+        736
+      ],
+      "ocr_confidence": 53.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.701,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "كبفا",
+      "bbox": [
+        438,
+        723,
+        463,
+        739
+      ],
+      "ocr_confidence": 66.12,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.245,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "las",
+      "bbox": [
+        440,
+        725,
+        456,
+        738
+      ],
+      "ocr_confidence": 85.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.266,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "ديدكيفا",
+      "bbox": [
+        437,
+        722,
+        479,
+        742
+      ],
+      "ocr_confidence": 43.5,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.175,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "للش",
+      "bbox": [
+        437,
+        748,
+        454,
+        761
+      ],
+      "ocr_confidence": 71.41,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.31,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "الئل",
+      "bbox": [
+        471,
+        810,
+        495,
+        828
+      ],
+      "ocr_confidence": 36.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.761,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "دير",
+      "bbox": [
+        380,
+        828,
+        394,
+        844
+      ],
+      "ocr_confidence": 45.0,
+      "reason": "generic_or_road_label",
+      "distance_ratio": 1.244,
+      "bbox_inside_ratio": 0.0
+    }
+  ],
+  "overall_confidence": 0.862,
+  "shadow_mode": false,
+  "notes": "map_circle_active",
+  "timings": {
+    "circle_detection_ms": 0,
+    "map_ocr_ms": 44584,
+    "resolution_ms": 43,
+    "scoring_ms": 49,
+    "total_ms": 44706
+  }
+}

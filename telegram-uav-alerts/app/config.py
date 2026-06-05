@@ -59,6 +59,18 @@ class Settings:
     min_location_confidence: int
     allow_no_location_alerts: bool
     duplicate_window_minutes: int
+    map_circle_enabled: bool
+    map_circle_shadow_mode: bool
+    map_circle_min_location_score: float
+    map_circle_min_score_gap: float
+    map_circle_process_timeout_seconds: int
+    map_circle_expansion_ratio: float
+    map_circle_enable_easyocr_fallback: bool
+    map_circle_max_ocr_tokens: int
+    map_circle_max_grouped_phrases: int
+    map_circle_max_fuzzy_candidates_per_phrase: int
+    map_circle_allow_partial_publish: bool
+    map_circle_save_debug: bool
     save_images: bool
     debug_location_pipeline: bool
     log_level: str
@@ -99,6 +111,18 @@ def load_settings(env_file: str | Path | None = None) -> Settings:
         min_location_confidence=_int_env("MIN_LOCATION_CONFIDENCE", 75),
         allow_no_location_alerts=_bool_env("ALLOW_NO_LOCATION_ALERTS", False),
         duplicate_window_minutes=_int_env("DUPLICATE_WINDOW_MINUTES", 20),
+        map_circle_enabled=_bool_env("MAP_CIRCLE_ENABLED", True),
+        map_circle_shadow_mode=_bool_env("MAP_CIRCLE_SHADOW_MODE", True),
+        map_circle_min_location_score=float(os.getenv("MAP_CIRCLE_MIN_LOCATION_SCORE", "0.84") or "0.84"),
+        map_circle_min_score_gap=float(os.getenv("MAP_CIRCLE_MIN_SCORE_GAP", "0.07") or "0.07"),
+        map_circle_process_timeout_seconds=_int_env("MAP_CIRCLE_PROCESS_TIMEOUT_SECONDS", 30),
+        map_circle_expansion_ratio=float(os.getenv("MAP_CIRCLE_EXPANSION_RATIO", "1.30") or "1.30"),
+        map_circle_enable_easyocr_fallback=_bool_env("MAP_CIRCLE_ENABLE_EASYOCR_FALLBACK", True),
+        map_circle_max_ocr_tokens=_int_env("MAP_CIRCLE_MAX_OCR_TOKENS", 250),
+        map_circle_max_grouped_phrases=_int_env("MAP_CIRCLE_MAX_GROUPED_PHRASES", 500),
+        map_circle_max_fuzzy_candidates_per_phrase=_int_env("MAP_CIRCLE_MAX_FUZZY_CANDIDATES_PER_PHRASE", 100),
+        map_circle_allow_partial_publish=_bool_env("MAP_CIRCLE_ALLOW_PARTIAL_PUBLISH", True),
+        map_circle_save_debug=_bool_env("MAP_CIRCLE_SAVE_DEBUG", False),
         save_images=_bool_env("SAVE_IMAGES", True),
         debug_location_pipeline=_bool_env("DEBUG_LOCATION_PIPELINE", False),
         log_level=os.getenv("LOG_LEVEL", "INFO").upper(),

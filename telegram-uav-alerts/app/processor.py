@@ -11,7 +11,9 @@ from app.ai.classifier import AlertClassifier, ClassificationResult
 from app.ai.location_extractor import LocationExtractor
 from app.config import Settings
 from app.db.repository import Repository
+from app.locations.generic_tokens import suppress_generic_standalone_locations
 from app.locations.resolver import LocationResolver, ResolvedLocation
+from app.ocr.map_circle_extractor import MapCircleExtractionResult, MapCircleExtractor
 from app.ocr.ocr_pipeline import OcrPipeline, OcrPipelineResult
 from app.publisher.formatter import format_alert
 from app.publisher.telegram_publisher import TelegramPublisher
@@ -62,6 +64,7 @@ class AlertProcessor:
         merged_text = "\n".join(part for part in [incoming.text, ocr_result.text] if part)
         classification = self.classifier.classify(merged_text)
         msg_hash = message_hash(incoming.text, ocr_result.text, incoming.image_path)
+        is_map_circle_image = bool(incoming.image_path) and "image_mode=map_circle" in ocr_result.notes
 
         session = self.session_factory()
         try:
@@ -82,6 +85,31 @@ class AlertProcessor:
                 ocr_result.confidence,
                 ocr_result.notes,
             )
+            resolver: LocationResolver | None = None
+            map_circle_result: MapCircleExtractionResult | None = None
+            map_circle_locations: list[ResolvedLocation] = []
+            if is_map_circle_image and self.settings.map_circle_enabled:
+                resolver = LocationResolver(repo.load_enabled_locations(), repo.load_aliases())
+                map_circle_result = MapCircleExtractor(self.settings, resolver).run(
+                    incoming.image_path,
+                    debug_source=f"{incoming.source_channel}:{incoming.telegram_message_id}",
+                )
+                map_circle_locations = [
+                    item.location
+                    for item in map_circle_result.resolved_locations
+                    if item.score >= self.settings.map_circle_min_location_score
+                ]
+                repo.add_ocr_result(
+                    message.id,
+                    "map_circle",
+                    "\n".join(label.raw_text for label in map_circle_result.raw_ocr_labels),
+                    map_circle_result.overall_confidence * 100,
+                    (
+                        f"image_mode=map_circle; circle_count={map_circle_result.circle_count}; "
+                        f"resolved={len(map_circle_locations)}; unresolved={map_circle_result.unresolved_circles}; "
+                        f"ambiguous={map_circle_result.ambiguous_circles}; shadow_mode={map_circle_result.shadow_mode}"
+                    ),
+                )
             should_resolve_image = (
                 bool(incoming.image_path)
                 and (
@@ -92,7 +120,7 @@ class AlertProcessor:
                 and len(ocr_result.text or "") <= 5000
             )
             if classification.alert_type != "not_relevant" or should_resolve_image:
-                resolver = LocationResolver(repo.load_enabled_locations(), repo.load_aliases())
+                resolver = resolver or LocationResolver(repo.load_enabled_locations(), repo.load_aliases())
                 extractor = LocationExtractor(
                     resolver,
                     self.settings.min_location_confidence,
@@ -110,6 +138,31 @@ class AlertProcessor:
                     confidence=max(80.0, ocr_result.confidence),
                     reason="red_alert_image_with_confirmed_locations",
                     summary=classification.summary or "Red Alert image with confirmed DB locations",
+                )
+            if (
+                map_circle_result
+                and map_circle_locations
+                and not self.settings.map_circle_shadow_mode
+                and self.settings.map_circle_allow_partial_publish
+            ):
+                locations = self._merge_locations(locations, map_circle_locations)
+                if classification.alert_type == "not_relevant":
+                    classification = ClassificationResult(
+                        alert_type="uav",
+                        is_valid_alert=True,
+                        confidence=max(80.0, map_circle_result.overall_confidence * 100),
+                        reason="map_circle_image_with_confirmed_locations",
+                        summary=classification.summary or "Map-circle alert image with confirmed DB locations",
+                    )
+            elif map_circle_result and map_circle_locations:
+                logger.info(
+                    "map-circle result kept in shadow mode",
+                    extra={
+                        "_source": incoming.source_channel,
+                        "_telegram_message_id": incoming.telegram_message_id,
+                        "_locations": [loc.name_ar for loc in map_circle_locations],
+                        "_shadow_mode": self.settings.map_circle_shadow_mode,
+                    },
                 )
             classified = repo.add_classification(
                 message.id,
@@ -222,6 +275,15 @@ class AlertProcessor:
             path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
         except Exception:
             pass
+
+    @staticmethod
+    def _merge_locations(left: list[ResolvedLocation], right: list[ResolvedLocation]) -> list[ResolvedLocation]:
+        merged: dict[int, ResolvedLocation] = {}
+        for location in [*left, *right]:
+            previous = merged.get(location.location_id)
+            if previous is None or location.confidence > previous.confidence:
+                merged[location.location_id] = location
+        return sorted(suppress_generic_standalone_locations(list(merged.values())), key=lambda item: item.name_ar)
 
 
 def build_test_incoming(text: str, image_path: str | None = None) -> IncomingMessage:

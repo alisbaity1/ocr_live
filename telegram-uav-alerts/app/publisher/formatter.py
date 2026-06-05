@@ -18,4 +18,11 @@ def format_alert(
             lines.append(f"• {strip_tashkeel(location.name_ar)}")
     elif no_location:
         lines.append("• منطقة لبنانية غير مؤكدة")
+    if _is_local_source(source_channel):
+        lines.extend(["", "L"])
     return "\n".join(lines).strip()
+
+
+def _is_local_source(source_channel: str) -> bool:
+    normalized = (source_channel or "").strip().lower().lstrip("@")
+    return normalized == "local-test" or normalized.startswith("testlocal")

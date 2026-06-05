@@ -1,0 +1,2 @@
+{"level": "INFO", "logger": "telethon.network.mtprotosender", "message": "Connecting to 149.154.167.91:443/TcpFull...", "time": "2026-06-02T04:09:59+0300"}
+{"level": "INFO", "logger": "telethon.network.mtprotosender", "message": "Connection to 149.154.167.91:443/TcpFull complete!", "time": "2026-06-02T04:09:59+0300"}

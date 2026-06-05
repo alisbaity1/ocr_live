@@ -36,6 +36,40 @@ async def run_service() -> None:
         await ingestion.start()
 
 
+async def login() -> None:
+    settings = load_settings()
+    configure_logging(settings.log_level, settings.log_dir)
+    client = create_client(settings)
+    await client.start()
+    try:
+        me = await client.get_me()
+        print("Telegram login OK")
+        print(f"id={getattr(me, 'id', None)}")
+        print(f"phone={getattr(me, 'phone', None)}")
+        print(f"username={getattr(me, 'username', None)}")
+    finally:
+        await client.disconnect()
+
+
+async def whoami() -> None:
+    settings = load_settings()
+    configure_logging(settings.log_level, settings.log_dir)
+    client = create_client(settings)
+    await client.connect()
+    try:
+        if not await client.is_user_authorized():
+            print("Telegram session is not authorized")
+            return
+        me = await client.get_me()
+        print(f"id={getattr(me, 'id', None)}")
+        print(f"phone={getattr(me, 'phone', None)}")
+        print(f"username={getattr(me, 'username', None)}")
+        print(f"first_name={getattr(me, 'first_name', None)}")
+        print(f"last_name={getattr(me, 'last_name', None)}")
+    finally:
+        await client.disconnect()
+
+
 async def test_text(text: str) -> None:
     settings = load_settings()
     configure_logging(settings.log_level, settings.log_dir)
@@ -113,6 +147,8 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Telegram UAV Alert Extractor")
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("run")
+    sub.add_parser("login")
+    sub.add_parser("whoami")
     image_parser = sub.add_parser("test-image")
     image_parser.add_argument("path")
     text_parser = sub.add_parser("test-text")
@@ -122,6 +158,10 @@ def main() -> None:
     args = parser.parse_args()
     if args.command == "run":
         asyncio.run(run_service())
+    elif args.command == "login":
+        asyncio.run(login())
+    elif args.command == "whoami":
+        asyncio.run(whoami())
     elif args.command == "test-image":
         asyncio.run(test_image(args.path))
     elif args.command == "test-text":

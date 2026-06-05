@@ -1,0 +1,510 @@
+{
+  "image_mode": "map_circle",
+  "circle_count": 5,
+  "resolved_locations": [],
+  "unresolved_circles": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "ambiguous_circles": [],
+  "raw_ocr_labels": [
+    {
+      "raw_text": "SSH",
+      "normalized_text": "ssh",
+      "bbox": [
+        235,
+        21,
+        249,
+        30
+      ],
+      "center_x": 242.0,
+      "center_y": 25.5,
+      "ocr_confidence": 51.0,
+      "language_hint": "en",
+      "engine": "tesseract:circle_1_upscaled_2x:eng:--psm 11:token"
+    },
+    {
+      "raw_text": "تهاحنا",
+      "normalized_text": "تهاحنا",
+      "bbox": [
+        315,
+        52,
+        347,
+        70
+      ],
+      "center_x": 331.0,
+      "center_y": 61.0,
+      "ocr_confidence": 53.790116859373214,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_1"
+    },
+    {
+      "raw_text": "تهاحنا iets",
+      "normalized_text": "تهاحنا iets",
+      "bbox": [
+        315,
+        52,
+        379,
+        76
+      ],
+      "center_x": 347.0,
+      "center_y": 64.0,
+      "ocr_confidence": 41.39505842968661,
+      "language_hint": "ar",
+      "engine": "grouped_line_1:n2"
+    },
+    {
+      "raw_text": "iets تهاحنا",
+      "normalized_text": "iets تهاحنا",
+      "bbox": [
+        315,
+        52,
+        379,
+        76
+      ],
+      "center_x": 347.0,
+      "center_y": 64.0,
+      "ocr_confidence": 41.39505842968661,
+      "language_hint": "ar",
+      "engine": "grouped_line_1:n2"
+    },
+    {
+      "raw_text": "iets",
+      "normalized_text": "iets",
+      "bbox": [
+        358,
+        63,
+        379,
+        76
+      ],
+      "center_x": 368.5,
+      "center_y": 69.5,
+      "ocr_confidence": 29.0,
+      "language_hint": "en",
+      "engine": "tesseract:circle_1_upscaled_2x:eng:--psm 11:token"
+    },
+    {
+      "raw_text": "الل",
+      "normalized_text": "الل",
+      "bbox": [
+        181,
+        74,
+        202,
+        80
+      ],
+      "center_x": 191.5,
+      "center_y": 77.0,
+      "ocr_confidence": 55.0,
+      "language_hint": "ar",
+      "engine": "tesseract:circle_1_upscaled_2x:ara+eng:--psm 11:token"
+    },
+    {
+      "raw_text": "Laid",
+      "normalized_text": "laid",
+      "bbox": [
+        336,
+        125,
+        366,
+        136
+      ],
+      "center_x": 351.0,
+      "center_y": 130.5,
+      "ocr_confidence": 43.0,
+      "language_hint": "en",
+      "engine": "tesseract:original:eng:--psm 11:token"
+    },
+    {
+      "raw_text": "حجنا",
+      "normalized_text": "حجنا",
+      "bbox": [
+        213,
+        125,
+        241,
+        138
+      ],
+      "center_x": 227.0,
+      "center_y": 131.5,
+      "ocr_confidence": 64.0,
+      "language_hint": "ar",
+      "engine": "tesseract:circle_1_upscaled_2x:ara+eng:--psm 11:token"
+    },
+    {
+      "raw_text": "Say",
+      "normalized_text": "say",
+      "bbox": [
+        203,
+        139,
+        231,
+        148
+      ],
+      "center_x": 217.0,
+      "center_y": 143.5,
+      "ocr_confidence": 49.0,
+      "language_hint": "en",
+      "engine": "tesseract:circle_1_upscaled_2x:eng:--psm 11:token"
+    },
+    {
+      "raw_text": "Aik",
+      "normalized_text": "aik",
+      "bbox": [
+        179,
+        164,
+        198,
+        175
+      ],
+      "center_x": 188.5,
+      "center_y": 169.5,
+      "ocr_confidence": 51.0,
+      "language_hint": "en",
+      "engine": "tesseract:circle_1_upscaled_2x:eng:--psm 11:token"
+    },
+    {
+      "raw_text": "الفسانية .",
+      "normalized_text": "الفسانيه",
+      "bbox": [
+        224,
+        265,
+        271,
+        286
+      ],
+      "center_x": 247.5,
+      "center_y": 275.5,
+      "ocr_confidence": 86.33403075128723,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_3"
+    },
+    {
+      "raw_text": "Pig",
+      "normalized_text": "pig",
+      "bbox": [
+        651,
+        269,
+        667,
+        286
+      ],
+      "center_x": 659.0,
+      "center_y": 277.5,
+      "ocr_confidence": 48.0,
+      "language_hint": "en",
+      "engine": "tesseract:circle_2_upscaled_2x:eng:--psm 11:token"
+    },
+    {
+      "raw_text": "wes",
+      "normalized_text": "wes",
+      "bbox": [
+        637,
+        301,
+        683,
+        321
+      ],
+      "center_x": 660.0,
+      "center_y": 311.0,
+      "ocr_confidence": 38.0,
+      "language_hint": "en",
+      "engine": "tesseract:circle_2_upscaled_2x:eng:--psm 11:token"
+    },
+    {
+      "raw_text": "wes",
+      "normalized_text": "wes",
+      "bbox": [
+        423,
+        361,
+        442,
+        369
+      ],
+      "center_x": 432.5,
+      "center_y": 365.0,
+      "ocr_confidence": 35.0,
+      "language_hint": "en",
+      "engine": "tesseract:circle_4_upscaled_2x:eng:--psm 11:token"
+    },
+    {
+      "raw_text": "ينح",
+      "normalized_text": "ينح",
+      "bbox": [
+        304,
+        376,
+        334,
+        385
+      ],
+      "center_x": 319.0,
+      "center_y": 380.5,
+      "ocr_confidence": 58.0,
+      "language_hint": "ar",
+      "engine": "tesseract:circle_5_upscaled_2x:ara+eng:--psm 11:token"
+    },
+    {
+      "raw_text": "كوتربه السباد",
+      "normalized_text": "كوتربه السباد",
+      "bbox": [
+        476,
+        376,
+        540,
+        398
+      ],
+      "center_x": 508.0,
+      "center_y": 387.0,
+      "ocr_confidence": 15.195831399805346,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_4"
+    },
+    {
+      "raw_text": "خرطوم",
+      "normalized_text": "خرطوم",
+      "bbox": [
+        335,
+        408,
+        373,
+        428
+      ],
+      "center_x": 354.0,
+      "center_y": 418.0,
+      "ocr_confidence": 33.71348924012968,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_5"
+    }
+  ],
+  "selected_candidates": [],
+  "rejected_candidates": [
+    {
+      "circle_id": 1,
+      "label_text": "SSH",
+      "bbox": [
+        235,
+        21,
+        249,
+        30
+      ],
+      "ocr_confidence": 51.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.806,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 1,
+      "label_text": "تهاحنا",
+      "bbox": [
+        315,
+        52,
+        347,
+        70
+      ],
+      "ocr_confidence": 53.79,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.7,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 1,
+      "label_text": "تهاحنا iets",
+      "bbox": [
+        315,
+        52,
+        379,
+        76
+      ],
+      "ocr_confidence": 41.4,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.895,
+      "bbox_inside_ratio": 0.6
+    },
+    {
+      "circle_id": 1,
+      "label_text": "iets تهاحنا",
+      "bbox": [
+        315,
+        52,
+        379,
+        76
+      ],
+      "ocr_confidence": 41.4,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.895,
+      "bbox_inside_ratio": 0.6
+    },
+    {
+      "circle_id": 1,
+      "label_text": "iets",
+      "bbox": [
+        358,
+        63,
+        379,
+        76
+      ],
+      "ocr_confidence": 29.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.164,
+      "bbox_inside_ratio": 0.2
+    },
+    {
+      "circle_id": 1,
+      "label_text": "الل",
+      "bbox": [
+        181,
+        74,
+        202,
+        80
+      ],
+      "ocr_confidence": 55.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.135,
+      "bbox_inside_ratio": 0.2
+    },
+    {
+      "circle_id": 1,
+      "label_text": "Laid",
+      "bbox": [
+        336,
+        125,
+        366,
+        136
+      ],
+      "ocr_confidence": 43.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.176,
+      "bbox_inside_ratio": 0.133
+    },
+    {
+      "circle_id": 1,
+      "label_text": "حجنا",
+      "bbox": [
+        213,
+        125,
+        241,
+        138
+      ],
+      "ocr_confidence": 64.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.992,
+      "bbox_inside_ratio": 0.6
+    },
+    {
+      "circle_id": 1,
+      "label_text": "Say",
+      "bbox": [
+        203,
+        139,
+        231,
+        148
+      ],
+      "ocr_confidence": 49.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.195,
+      "bbox_inside_ratio": 0.067
+    },
+    {
+      "circle_id": 2,
+      "label_text": "Pig",
+      "bbox": [
+        651,
+        269,
+        667,
+        286
+      ],
+      "ocr_confidence": 48.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.213,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "wes",
+      "bbox": [
+        637,
+        301,
+        683,
+        321
+      ],
+      "ocr_confidence": 38.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.383,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 3,
+      "label_text": "الفسانية .",
+      "bbox": [
+        224,
+        265,
+        271,
+        286
+      ],
+      "ocr_confidence": 86.33,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.775,
+      "bbox_inside_ratio": 0.933
+    },
+    {
+      "circle_id": 4,
+      "label_text": "wes",
+      "bbox": [
+        423,
+        361,
+        442,
+        369
+      ],
+      "ocr_confidence": 35.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.794,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 4,
+      "label_text": "كوتربه السباد",
+      "bbox": [
+        476,
+        376,
+        540,
+        398
+      ],
+      "ocr_confidence": 15.2,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.756,
+      "bbox_inside_ratio": 0.933
+    },
+    {
+      "circle_id": 5,
+      "label_text": "ينح",
+      "bbox": [
+        304,
+        376,
+        334,
+        385
+      ],
+      "ocr_confidence": 58.0,
+      "reason": "outside_circle_geometry",
+      "distance_ratio": 1.176,
+      "bbox_inside_ratio": 0.0
+    },
+    {
+      "circle_id": 5,
+      "label_text": "خرطوم",
+      "bbox": [
+        335,
+        408,
+        373,
+        428
+      ],
+      "ocr_confidence": 33.71,
+      "reason": "below_score_threshold",
+      "distance_ratio": 0.754,
+      "bbox_inside_ratio": 1.0,
+      "score": 0.834,
+      "location_id": 347,
+      "location_name_ar": "خرطوم"
+    }
+  ],
+  "overall_confidence": 0.0,
+  "shadow_mode": false,
+  "notes": "map_circle_active",
+  "timings": {
+    "circle_detection_ms": 256,
+    "map_ocr_ms": 23550,
+    "resolution_ms": 13,
+    "scoring_ms": 3,
+    "total_ms": 23827
+  }
+}

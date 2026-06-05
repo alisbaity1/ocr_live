@@ -9,7 +9,8 @@ import cv2
 
 from app.config import Settings
 from app.ocr.fallback_ocr import FallbackResult, run_easyocr, run_openai_vision
-from app.ocr.image_detector import detect_text_regions, split_bottom_strip_cells
+from app.ocr.image_detector import ImageRegion, crop_without_logo, detect_text_regions, split_bottom_strip_cells
+from app.ocr.image_format_detector import detect_image_format
 from app.ocr.preprocess import preprocess_variants
 from app.ocr.tesseract_ocr import OcrEngineResult, configure_tesseract, run_tesseract
 from app.locations.ocr_aliases import apply_ocr_aliases
@@ -47,7 +48,18 @@ class OcrPipeline:
         engines: set[str] = {"tesseract"}
         notes = [f"dimensions={width}x{height}"]
         debug_dir = self._debug_cell_dir(image_path) if self.settings.debug_location_pipeline else None
-        for region in detect_text_regions(image):
+        format_debug_dir = self._debug_format_dir(image_path) if self.settings.debug_location_pipeline else None
+        image_format = detect_image_format(image, debug_dir=format_debug_dir)
+        notes.append(image_format.notes)
+        if image_format.mode == "map_circle":
+            return OcrPipelineResult(
+                "",
+                image_format.confidence * 100,
+                "map_circle_detector",
+                "; ".join(notes),
+            )
+        regions = self._regions_for_format(image, image_format)
+        for region in regions:
             notes.append(region.notes)
             region_results = self._run_tesseract_region(region.image, region.name, notes)
             all_results.extend(region_results)
@@ -107,6 +119,14 @@ class OcrPipeline:
             self._write_debug_text(image_path, "merged_ocr", merged)
         logger.info("ocr complete", extra={"_confidence": confidence, "_engine": engine})
         return OcrPipelineResult(merged, confidence, engine, "; ".join(notes))
+
+    @staticmethod
+    def _regions_for_format(image, image_format) -> list[ImageRegion]:
+        if image_format.mode == "footer" and image_format.footer:
+            return [image_format.footer]
+        if image_format.mode == "unknown":
+            return [crop_without_logo(image)]
+        return detect_text_regions(image)
 
     def _run_tesseract_region(self, region_image, region_name: str, notes: list[str]) -> list[OcrEngineResult]:
         results: list[OcrEngineResult] = []
@@ -177,6 +197,10 @@ class OcrPipeline:
     @staticmethod
     def _debug_cell_dir(image_path: str) -> Path:
         return Path("runtime") / "debug" / "cells" / Path(image_path).stem
+
+    @staticmethod
+    def _debug_format_dir(image_path: str) -> Path:
+        return Path("runtime") / "debug" / "format" / Path(image_path).stem
 
     @staticmethod
     def _write_debug_text(image_path: str, name: str, text: str) -> None:

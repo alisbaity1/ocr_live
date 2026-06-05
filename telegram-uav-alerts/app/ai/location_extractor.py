@@ -6,6 +6,7 @@ import re
 from app.locations.resolver import LocationResolver, ResolvedLocation
 from app.locations.ocr_aliases import apply_ocr_aliases
 from app.locations.ocr_corrections import apply_ocr_corrections
+from app.locations.generic_tokens import suppress_generic_standalone_locations
 from app.utils.arabic_text import normalize_arabic
 
 
@@ -56,6 +57,7 @@ class LocationExtractor:
             sorted(resolved.values(), key=lambda item: (-item.confidence, item.name_ar)),
             "\n".join(texts),
         )
+        final = suppress_generic_standalone_locations(final)
         if self.debug:
             self._write_debug_report("\n".join(texts), chunks, unresolved, list(resolved.values()), final, correction_notes)
         return final

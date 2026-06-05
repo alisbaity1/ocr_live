@@ -1,0 +1,1219 @@
+{
+  "image_mode": "map_circle",
+  "circle_count": 9,
+  "resolved_locations": [
+    {
+      "circle_id": 6,
+      "location_id": 301,
+      "official_name_ar": "عدلون",
+      "score": 1.0,
+      "label_text": "Aadloun"
+    },
+    {
+      "circle_id": 7,
+      "location_id": 396,
+      "official_name_ar": "ساري",
+      "score": 0.931,
+      "label_text": "سارى ."
+    }
+  ],
+  "unresolved_circles": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    9
+  ],
+  "ambiguous_circles": [],
+  "raw_ocr_labels": [
+    {
+      "raw_text": "الممن",
+      "normalized_text": "الممن",
+      "bbox": [
+        480,
+        102,
+        509,
+        118
+      ],
+      "center_x": 494.5,
+      "center_y": 110.0,
+      "ocr_confidence": 15.380474919001012,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_1"
+    },
+    {
+      "raw_text": "آلام ك",
+      "normalized_text": "الام ك",
+      "bbox": [
+        415,
+        178,
+        436,
+        190
+      ],
+      "center_x": 425.5,
+      "center_y": 184.0,
+      "ocr_confidence": 23.32709894519022,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_4"
+    },
+    {
+      "raw_text": "ا0م",
+      "normalized_text": "ا0م",
+      "bbox": [
+        421,
+        180,
+        435,
+        188
+      ],
+      "center_x": 428.0,
+      "center_y": 184.0,
+      "ocr_confidence": 20.519606564414,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_3"
+    },
+    {
+      "raw_text": "NaS",
+      "normalized_text": "nas",
+      "bbox": [
+        406,
+        181,
+        433,
+        188
+      ],
+      "center_x": 419.5,
+      "center_y": 184.5,
+      "ocr_confidence": 36.0,
+      "language_hint": "en",
+      "engine": "tesseract:circle_5_upscaled_2x:eng:--psm 11:token"
+    },
+    {
+      "raw_text": "آلامر ا",
+      "normalized_text": "الامر ا",
+      "bbox": [
+        417,
+        181,
+        435,
+        189
+      ],
+      "center_x": 426.0,
+      "center_y": 185.0,
+      "ocr_confidence": 16.29118119372011,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_5"
+    },
+    {
+      "raw_text": "داودبة",
+      "normalized_text": "داودبه",
+      "bbox": [
+        435,
+        205,
+        459,
+        217
+      ],
+      "center_x": 447.0,
+      "center_y": 211.0,
+      "ocr_confidence": 22.31600678903557,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_5"
+    },
+    {
+      "raw_text": "اودبة",
+      "normalized_text": "اودبه",
+      "bbox": [
+        435,
+        207,
+        457,
+        217
+      ],
+      "center_x": 446.0,
+      "center_y": 212.0,
+      "ocr_confidence": 39.80996936808297,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_6"
+    },
+    {
+      "raw_text": "نداوديه",
+      "normalized_text": "نداوديه",
+      "bbox": [
+        434,
+        204,
+        463,
+        220
+      ],
+      "center_x": 448.5,
+      "center_y": 212.0,
+      "ocr_confidence": 20.368624511683265,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_4"
+    },
+    {
+      "raw_text": "نداوديه thie",
+      "normalized_text": "نداوديه thie",
+      "bbox": [
+        434,
+        204,
+        486,
+        220
+      ],
+      "center_x": 460.0,
+      "center_y": 212.0,
+      "ocr_confidence": 28.684312255841633,
+      "language_hint": "ar",
+      "engine": "grouped_line_2:n2"
+    },
+    {
+      "raw_text": "thie نداوديه",
+      "normalized_text": "thie نداوديه",
+      "bbox": [
+        434,
+        204,
+        486,
+        220
+      ],
+      "center_x": 460.0,
+      "center_y": 212.0,
+      "ocr_confidence": 28.684312255841633,
+      "language_hint": "ar",
+      "engine": "grouped_line_2:n2"
+    },
+    {
+      "raw_text": "امس اودبة",
+      "normalized_text": "امس اودبه",
+      "bbox": [
+        408,
+        207,
+        457,
+        225
+      ],
+      "center_x": 432.5,
+      "center_y": 216.0,
+      "ocr_confidence": 21.827123459511107,
+      "language_hint": "ar",
+      "engine": "grouped_line_2:n2"
+    },
+    {
+      "raw_text": "اودبة امس",
+      "normalized_text": "اودبه امس",
+      "bbox": [
+        408,
+        207,
+        457,
+        225
+      ],
+      "center_x": 432.5,
+      "center_y": 216.0,
+      "ocr_confidence": 21.827123459511107,
+      "language_hint": "ar",
+      "engine": "grouped_line_2:n2"
+    },
+    {
+      "raw_text": "thie",
+      "normalized_text": "thie",
+      "bbox": [
+        470,
+        216,
+        486,
+        220
+      ],
+      "center_x": 478.0,
+      "center_y": 218.0,
+      "ocr_confidence": 37.0,
+      "language_hint": "en",
+      "engine": "tesseract:upscaled_2x:eng:--psm 11:token"
+    },
+    {
+      "raw_text": "امس",
+      "normalized_text": "امس",
+      "bbox": [
+        408,
+        213,
+        429,
+        225
+      ],
+      "center_x": 418.5,
+      "center_y": 219.0,
+      "ocr_confidence": 3.8442775509392435,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_4"
+    },
+    {
+      "raw_text": "Aadloun",
+      "normalized_text": "aadloun",
+      "bbox": [
+        366,
+        270,
+        421,
+        290
+      ],
+      "center_x": 393.5,
+      "center_y": 280.0,
+      "ocr_confidence": 98.31162744889949,
+      "language_hint": "en",
+      "engine": "easyocr:circle_7"
+    },
+    {
+      "raw_text": "سارى .",
+      "normalized_text": "ساري",
+      "bbox": [
+        377,
+        302,
+        409,
+        318
+      ],
+      "center_x": 393.0,
+      "center_y": 310.0,
+      "ocr_confidence": 50.42261805636713,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_6"
+    },
+    {
+      "raw_text": "لمحبدلة",
+      "normalized_text": "لمحبدله",
+      "bbox": [
+        420,
+        330,
+        457,
+        346
+      ],
+      "center_x": 438.5,
+      "center_y": 338.0,
+      "ocr_confidence": 41.41827831623885,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_6"
+    },
+    {
+      "raw_text": "به الرز",
+      "normalized_text": "به الرز",
+      "bbox": [
+        421,
+        363,
+        446,
+        378
+      ],
+      "center_x": 433.5,
+      "center_y": 370.5,
+      "ocr_confidence": 14.54045033046508,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_7"
+    },
+    {
+      "raw_text": "مومر",
+      "normalized_text": "مومر",
+      "bbox": [
+        389,
+        458,
+        403,
+        463
+      ],
+      "center_x": 396.0,
+      "center_y": 460.5,
+      "ocr_confidence": 69.0,
+      "language_hint": "ar",
+      "engine": "tesseract:circle_8_upscaled_2x:ara+eng:--psm 11:token"
+    },
+    {
+      "raw_text": "عبد الله",
+      "normalized_text": "عبد الله",
+      "bbox": [
+        329,
+        514,
+        361,
+        528
+      ],
+      "center_x": 345.0,
+      "center_y": 521.0,
+      "ocr_confidence": 38.23596229147416,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_8"
+    },
+    {
+      "raw_text": "غبد الله",
+      "normalized_text": "غبد الله",
+      "bbox": [
+        329,
+        515,
+        360,
+        528
+      ],
+      "center_x": 344.5,
+      "center_y": 521.5,
+      "ocr_confidence": 21.811265925194625,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_9"
+    },
+    {
+      "raw_text": "بان",
+      "normalized_text": "بان",
+      "bbox": [
+        318,
+        530,
+        330,
+        536
+      ],
+      "center_x": 324.0,
+      "center_y": 533.0,
+      "ocr_confidence": 21.95271812822186,
+      "language_hint": "ar",
+      "engine": "easyocr:circle_8"
+    }
+  ],
+  "selected_candidates": [
+    {
+      "circle_id": 6,
+      "label_text": "Aadloun",
+      "label_bbox": [
+        366,
+        270,
+        421,
+        290
+      ],
+      "location": {
+        "location_id": 301,
+        "name_ar": "عدلون",
+        "name_en": "Aadloun"
+      },
+      "score": 1.0,
+      "ocr_confidence": 98.31,
+      "resolver_confidence": 100.0,
+      "distance_ratio": 0.304,
+      "bbox_inside_ratio": 1.0,
+      "reason": "exact_alias_match:txt_primary_en"
+    },
+    {
+      "circle_id": 7,
+      "label_text": "سارى .",
+      "label_bbox": [
+        377,
+        302,
+        409,
+        318
+      ],
+      "location": {
+        "location_id": 396,
+        "name_ar": "ساري",
+        "name_en": "Sari"
+      },
+      "score": 0.931,
+      "ocr_confidence": 50.42,
+      "resolver_confidence": 100.0,
+      "distance_ratio": 0.422,
+      "bbox_inside_ratio": 1.0,
+      "reason": "exact_alias_match:txt_primary_ar"
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "circle_id": 1,
+      "label_text": "الممن",
+      "bbox": [
+        480,
+        102,
+        509,
+        118
+      ],
+      "ocr_confidence": 15.38,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.172,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "الممن",
+      "bbox": [
+        480,
+        102,
+        509,
+        118
+      ],
+      "ocr_confidence": 15.38,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.212,
+      "bbox_inside_ratio": 0.133
+    },
+    {
+      "circle_id": 2,
+      "label_text": "آلام ك",
+      "bbox": [
+        415,
+        178,
+        436,
+        190
+      ],
+      "ocr_confidence": 23.33,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.734,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "ا0م",
+      "bbox": [
+        421,
+        180,
+        435,
+        188
+      ],
+      "ocr_confidence": 20.52,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.7,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "NaS",
+      "bbox": [
+        406,
+        181,
+        433,
+        188
+      ],
+      "ocr_confidence": 36.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.829,
+      "bbox_inside_ratio": 0.867
+    },
+    {
+      "circle_id": 2,
+      "label_text": "آلامر ا",
+      "bbox": [
+        417,
+        181,
+        435,
+        189
+      ],
+      "ocr_confidence": 16.29,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.741,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 2,
+      "label_text": "داودبة",
+      "bbox": [
+        435,
+        205,
+        459,
+        217
+      ],
+      "ocr_confidence": 22.32,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.023,
+      "bbox_inside_ratio": 0.533
+    },
+    {
+      "circle_id": 2,
+      "label_text": "اودبة",
+      "bbox": [
+        435,
+        207,
+        457,
+        217
+      ],
+      "ocr_confidence": 39.81,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.045,
+      "bbox_inside_ratio": 0.467
+    },
+    {
+      "circle_id": 2,
+      "label_text": "نداوديه",
+      "bbox": [
+        434,
+        204,
+        463,
+        220
+      ],
+      "ocr_confidence": 20.37,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.039,
+      "bbox_inside_ratio": 0.467
+    },
+    {
+      "circle_id": 2,
+      "label_text": "نداوديه thie",
+      "bbox": [
+        434,
+        204,
+        486,
+        220
+      ],
+      "ocr_confidence": 28.68,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.041,
+      "bbox_inside_ratio": 0.267
+    },
+    {
+      "circle_id": 2,
+      "label_text": "thie نداوديه",
+      "bbox": [
+        434,
+        204,
+        486,
+        220
+      ],
+      "ocr_confidence": 28.68,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.041,
+      "bbox_inside_ratio": 0.267
+    },
+    {
+      "circle_id": 2,
+      "label_text": "امس اودبة",
+      "bbox": [
+        408,
+        207,
+        457,
+        225
+      ],
+      "ocr_confidence": 21.83,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.183,
+      "bbox_inside_ratio": 0.2
+    },
+    {
+      "circle_id": 2,
+      "label_text": "اودبة امس",
+      "bbox": [
+        408,
+        207,
+        457,
+        225
+      ],
+      "ocr_confidence": 21.83,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.183,
+      "bbox_inside_ratio": 0.2
+    },
+    {
+      "circle_id": 2,
+      "label_text": "thie",
+      "bbox": [
+        470,
+        216,
+        486,
+        220
+      ],
+      "ocr_confidence": 37.0,
+      "reason": "outside_circle_geometry",
+      "distance_ratio": 1.241,
+      "bbox_inside_ratio": 0.0
+    },
+    {
+      "circle_id": 3,
+      "label_text": "آلام ك",
+      "bbox": [
+        415,
+        178,
+        436,
+        190
+      ],
+      "ocr_confidence": 23.33,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.478,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 3,
+      "label_text": "ا0م",
+      "bbox": [
+        421,
+        180,
+        435,
+        188
+      ],
+      "ocr_confidence": 20.52,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.517,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 3,
+      "label_text": "NaS",
+      "bbox": [
+        406,
+        181,
+        433,
+        188
+      ],
+      "ocr_confidence": 36.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.402,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 3,
+      "label_text": "آلامر ا",
+      "bbox": [
+        417,
+        181,
+        435,
+        189
+      ],
+      "ocr_confidence": 16.29,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.498,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 3,
+      "label_text": "داودبة",
+      "bbox": [
+        435,
+        205,
+        459,
+        217
+      ],
+      "ocr_confidence": 22.32,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.145,
+      "bbox_inside_ratio": 0.2
+    },
+    {
+      "circle_id": 3,
+      "label_text": "اودبة",
+      "bbox": [
+        435,
+        207,
+        457,
+        217
+      ],
+      "ocr_confidence": 39.81,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.146,
+      "bbox_inside_ratio": 0.2
+    },
+    {
+      "circle_id": 3,
+      "label_text": "نداوديه",
+      "bbox": [
+        434,
+        204,
+        463,
+        220
+      ],
+      "ocr_confidence": 20.37,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.179,
+      "bbox_inside_ratio": 0.2
+    },
+    {
+      "circle_id": 3,
+      "label_text": "امس اودبة",
+      "bbox": [
+        408,
+        207,
+        457,
+        225
+      ],
+      "ocr_confidence": 21.83,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.056,
+      "bbox_inside_ratio": 0.333
+    },
+    {
+      "circle_id": 3,
+      "label_text": "اودبة امس",
+      "bbox": [
+        408,
+        207,
+        457,
+        225
+      ],
+      "ocr_confidence": 21.83,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.056,
+      "bbox_inside_ratio": 0.333
+    },
+    {
+      "circle_id": 3,
+      "label_text": "امس",
+      "bbox": [
+        408,
+        213,
+        429,
+        225
+      ],
+      "ocr_confidence": 3.84,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.013,
+      "bbox_inside_ratio": 0.533
+    },
+    {
+      "circle_id": 4,
+      "label_text": "آلام ك",
+      "bbox": [
+        415,
+        178,
+        436,
+        190
+      ],
+      "ocr_confidence": 23.33,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.369,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 4,
+      "label_text": "ا0م",
+      "bbox": [
+        421,
+        180,
+        435,
+        188
+      ],
+      "ocr_confidence": 20.52,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.399,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 4,
+      "label_text": "NaS",
+      "bbox": [
+        406,
+        181,
+        433,
+        188
+      ],
+      "ocr_confidence": 36.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.308,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 4,
+      "label_text": "آلامر ا",
+      "bbox": [
+        417,
+        181,
+        435,
+        189
+      ],
+      "ocr_confidence": 16.29,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.36,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 4,
+      "label_text": "داودبة",
+      "bbox": [
+        435,
+        205,
+        459,
+        217
+      ],
+      "ocr_confidence": 22.32,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.669,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 4,
+      "label_text": "اودبة",
+      "bbox": [
+        435,
+        207,
+        457,
+        217
+      ],
+      "ocr_confidence": 39.81,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.658,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 4,
+      "label_text": "نداوديه",
+      "bbox": [
+        434,
+        204,
+        463,
+        220
+      ],
+      "ocr_confidence": 20.37,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.703,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 4,
+      "label_text": "نداوديه thie",
+      "bbox": [
+        434,
+        204,
+        486,
+        220
+      ],
+      "ocr_confidence": 28.68,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.917,
+      "bbox_inside_ratio": 0.6
+    },
+    {
+      "circle_id": 4,
+      "label_text": "thie نداوديه",
+      "bbox": [
+        434,
+        204,
+        486,
+        220
+      ],
+      "ocr_confidence": 28.68,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.917,
+      "bbox_inside_ratio": 0.6
+    },
+    {
+      "circle_id": 4,
+      "label_text": "امس اودبة",
+      "bbox": [
+        408,
+        207,
+        457,
+        225
+      ],
+      "ocr_confidence": 21.83,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.474,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 4,
+      "label_text": "اودبة امس",
+      "bbox": [
+        408,
+        207,
+        457,
+        225
+      ],
+      "ocr_confidence": 21.83,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.474,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 4,
+      "label_text": "thie",
+      "bbox": [
+        470,
+        216,
+        486,
+        220
+      ],
+      "ocr_confidence": 37.0,
+      "reason": "outside_circle_geometry",
+      "distance_ratio": 1.285,
+      "bbox_inside_ratio": 0.0
+    },
+    {
+      "circle_id": 4,
+      "label_text": "امس",
+      "bbox": [
+        408,
+        213,
+        429,
+        225
+      ],
+      "ocr_confidence": 3.84,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.387,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 5,
+      "label_text": "آلام ك",
+      "bbox": [
+        415,
+        178,
+        436,
+        190
+      ],
+      "ocr_confidence": 23.33,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.975,
+      "bbox_inside_ratio": 0.667
+    },
+    {
+      "circle_id": 5,
+      "label_text": "ا0م",
+      "bbox": [
+        421,
+        180,
+        435,
+        188
+      ],
+      "ocr_confidence": 20.52,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.012,
+      "bbox_inside_ratio": 0.6
+    },
+    {
+      "circle_id": 5,
+      "label_text": "NaS",
+      "bbox": [
+        406,
+        181,
+        433,
+        188
+      ],
+      "ocr_confidence": 36.0,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.886,
+      "bbox_inside_ratio": 0.8
+    },
+    {
+      "circle_id": 5,
+      "label_text": "آلامر ا",
+      "bbox": [
+        417,
+        181,
+        435,
+        189
+      ],
+      "ocr_confidence": 16.29,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.979,
+      "bbox_inside_ratio": 0.667
+    },
+    {
+      "circle_id": 5,
+      "label_text": "داودبة",
+      "bbox": [
+        435,
+        205,
+        459,
+        217
+      ],
+      "ocr_confidence": 22.32,
+      "reason": "outside_circle_geometry",
+      "distance_ratio": 1.272,
+      "bbox_inside_ratio": 0.0
+    },
+    {
+      "circle_id": 5,
+      "label_text": "اودبة",
+      "bbox": [
+        435,
+        207,
+        457,
+        217
+      ],
+      "ocr_confidence": 39.81,
+      "reason": "outside_circle_geometry",
+      "distance_ratio": 1.259,
+      "bbox_inside_ratio": 0.0
+    },
+    {
+      "circle_id": 5,
+      "label_text": "نداوديه",
+      "bbox": [
+        434,
+        204,
+        463,
+        220
+      ],
+      "ocr_confidence": 20.37,
+      "reason": "outside_circle_geometry",
+      "distance_ratio": 1.297,
+      "bbox_inside_ratio": 0.0
+    },
+    {
+      "circle_id": 5,
+      "label_text": "امس اودبة",
+      "bbox": [
+        408,
+        207,
+        457,
+        225
+      ],
+      "ocr_confidence": 21.83,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.066,
+      "bbox_inside_ratio": 0.4
+    },
+    {
+      "circle_id": 5,
+      "label_text": "اودبة امس",
+      "bbox": [
+        408,
+        207,
+        457,
+        225
+      ],
+      "ocr_confidence": 21.83,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.066,
+      "bbox_inside_ratio": 0.4
+    },
+    {
+      "circle_id": 5,
+      "label_text": "امس",
+      "bbox": [
+        408,
+        213,
+        429,
+        225
+      ],
+      "ocr_confidence": 3.84,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.871,
+      "bbox_inside_ratio": 0.933
+    },
+    {
+      "circle_id": 5,
+      "label_text": "Aadloun",
+      "bbox": [
+        366,
+        270,
+        421,
+        290
+      ],
+      "ocr_confidence": 98.31,
+      "reason": "below_score_threshold",
+      "distance_ratio": 1.273,
+      "bbox_inside_ratio": 0.067,
+      "score": 0.568,
+      "location_id": 301,
+      "location_name_ar": "عدلون"
+    },
+    {
+      "circle_id": 6,
+      "label_text": "امس اودبة",
+      "bbox": [
+        408,
+        207,
+        457,
+        225
+      ],
+      "ocr_confidence": 21.83,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.157,
+      "bbox_inside_ratio": 0.2
+    },
+    {
+      "circle_id": 6,
+      "label_text": "اودبة امس",
+      "bbox": [
+        408,
+        207,
+        457,
+        225
+      ],
+      "ocr_confidence": 21.83,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.157,
+      "bbox_inside_ratio": 0.2
+    },
+    {
+      "circle_id": 6,
+      "label_text": "امس",
+      "bbox": [
+        408,
+        213,
+        429,
+        225
+      ],
+      "ocr_confidence": 3.84,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 1.014,
+      "bbox_inside_ratio": 0.533
+    },
+    {
+      "circle_id": 8,
+      "label_text": "عبد الله",
+      "bbox": [
+        329,
+        514,
+        361,
+        528
+      ],
+      "ocr_confidence": 38.24,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.596,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 8,
+      "label_text": "غبد الله",
+      "bbox": [
+        329,
+        515,
+        360,
+        528
+      ],
+      "ocr_confidence": 21.81,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.607,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 8,
+      "label_text": "بان",
+      "bbox": [
+        318,
+        530,
+        330,
+        536
+      ],
+      "ocr_confidence": 21.95,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.971,
+      "bbox_inside_ratio": 0.867
+    },
+    {
+      "circle_id": 9,
+      "label_text": "عبد الله",
+      "bbox": [
+        329,
+        514,
+        361,
+        528
+      ],
+      "ocr_confidence": 38.24,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.608,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 9,
+      "label_text": "غبد الله",
+      "bbox": [
+        329,
+        515,
+        360,
+        528
+      ],
+      "ocr_confidence": 21.81,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.595,
+      "bbox_inside_ratio": 1.0
+    },
+    {
+      "circle_id": 9,
+      "label_text": "بان",
+      "bbox": [
+        318,
+        530,
+        330,
+        536
+      ],
+      "ocr_confidence": 21.95,
+      "reason": "no_db_alias_match",
+      "distance_ratio": 0.136,
+      "bbox_inside_ratio": 1.0
+    }
+  ],
+  "overall_confidence": 0.966,
+  "shadow_mode": false,
+  "notes": "map_circle_active",
+  "timings": {
+    "circle_detection_ms": 278,
+    "map_ocr_ms": 35316,
+    "resolution_ms": 40,
+    "scoring_ms": 14,
+    "total_ms": 35653
+  }
+}

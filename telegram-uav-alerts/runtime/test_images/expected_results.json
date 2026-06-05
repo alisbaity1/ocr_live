@@ -1,0 +1,15 @@
+{
+  "598.jpg": {
+    "expected_mode": "footer",
+    "expected_locations_ar": ["صور", "البصَ", "معشوق", "برج الشمالي"],
+    "must_not_include": ["برج"]
+  },
+  "599.jpg": {
+    "expected_mode": "map_circle",
+    "expected_locations_ar": []
+  },
+  "600.jpg": {
+    "expected_mode": "map_circle",
+    "expected_locations_ar": ["بعبدا"]
+  }
+}

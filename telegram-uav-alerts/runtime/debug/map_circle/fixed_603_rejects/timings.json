@@ -1,0 +1,7 @@
+{
+  "circle_detection_ms": 256,
+  "map_ocr_ms": 23550,
+  "resolution_ms": 13,
+  "scoring_ms": 3,
+  "total_ms": 23827
+}

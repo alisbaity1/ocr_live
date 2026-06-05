@@ -1,0 +1,38 @@
+C:\xampp\htdocs\ocr_live\.venv\Lib\site-packages\torch\utils\data\dataloader.py:752: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+C:\xampp\htdocs\ocr_live\.venv\Lib\site-packages\torch\utils\data\dataloader.py:752: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\xampp\htdocs\ocr_live\telegram-uav-alerts\app\main.py", line 174, in <module>
+    main()
+    ~~~~^^
+  File "C:\xampp\htdocs\ocr_live\telegram-uav-alerts\app\main.py", line 160, in main
+    asyncio.run(run_service())
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\asyncio\runners.py", line 204, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\asyncio\runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\asyncio\base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "C:\xampp\htdocs\ocr_live\telegram-uav-alerts\app\main.py", line 36, in run_service
+    await ingestion.start()
+  File "C:\xampp\htdocs\ocr_live\telegram-uav-alerts\app\telegram_client.py", line 50, in start
+    await self.client.run_until_disconnected()
+  File "C:\xampp\htdocs\ocr_live\.venv\Lib\site-packages\telethon\client\updates.py", line 47, in _run_until_disconnected
+    raise self._updates_error
+  File "C:\xampp\htdocs\ocr_live\.venv\Lib\site-packages\telethon\client\updates.py", line 317, in _update_loop
+    diff = await self(get_diff)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\ocr_live\.venv\Lib\site-packages\telethon\client\users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\ocr_live\.venv\Lib\site-packages\telethon\client\users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.AuthKeyDuplicatedError: The authorization key (session file) was used under two different IP addresses simultaneously, and can no longer be used. Use the same session exclusively, or use different sessions (caused by GetDifferenceRequest)
